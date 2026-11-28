@@ -132,18 +132,6 @@
         "Tampa Bay Buccaneers": 23.5
       }
     },
-    "45d4d87e236a38e2feb11f57820ff03f": {
-      "matchup": "Air Force Falcons @ New Mexico Lobos",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-27T21:30:00Z",
-      "game_total": 42.5,
-      "team_totals": {
-        "Air Force Falcons": 16.5,
-        "New Mexico Lobos": 23.5
-      }
-    },
     "e6a3c909a8cfc7b2c666252e246418c7": {
       "matchup": "Minnesota Golden Gophers @ Wisconsin Badgers",
       "sport": "americanfootball_ncaaf",
