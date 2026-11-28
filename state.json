@@ -144,66 +144,6 @@
         "Tampa Bay Buccaneers": 23.5
       }
     },
-    "e0b30f1dada22d4a2565ce663bc0741a": {
-      "matchup": "Buffalo Bulls @ Akron Zips",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-27T17:00:00Z",
-      "game_total": 50.0,
-      "team_totals": {
-        "Akron Zips": 20.5,
-        "Buffalo Bulls": 29.5
-      }
-    },
-    "8fc8552ec633bb09ca2bcb9b15cb6896": {
-      "matchup": "Nebraska Cornhuskers @ Iowa Hawkeyes",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-27T17:00:00Z",
-      "game_total": 40.0,
-      "team_totals": {
-        "Iowa Hawkeyes": 22.5,
-        "Nebraska Cornhuskers": 17.5
-      }
-    },
-    "5b00e6b226dce4274d819d5d1818e703": {
-      "matchup": "Mississippi State Bulldogs @ Ole Miss Rebels",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-27T17:00:00Z",
-      "game_total": 56.5,
-      "team_totals": {
-        "Mississippi State Bulldogs": 18.5,
-        "Ole Miss Rebels": 37.5
-      }
-    },
-    "58cd1284193cd30679325c8494f546e6": {
-      "matchup": "Toledo Rockets @ Ohio Bobcats",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-27T17:00:00Z",
-      "game_total": 48.0,
-      "team_totals": {
-        "Ohio Bobcats": 23.5,
-        "Toledo Rockets": 26.5
-      }
-    },
-    "1f0a9e7f76830b196133518ae01bb113": {
-      "matchup": "Tulsa Golden Hurricane @ UTSA Roadrunners",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-27T17:00:00Z",
-      "game_total": 58.5,
-      "team_totals": {
-        "Tulsa Golden Hurricane": 28.5,
-        "UTSA Roadrunners": 29.5
-      }
-    },
     "a72c11afb95ca2c2eb057c7f2a8e376b": {
       "matchup": "Appalachian State Mountaineers @ South Alabama Jaguars",
       "sport": "americanfootball_ncaaf",
