@@ -1,17 +1,5 @@
 {
   "pregame": {
-    "44a3bcf5bd002583ddef2207a92dd977": {
-      "matchup": "Denver Broncos @ Pittsburgh Steelers",
-      "sport": "americanfootball_nfl",
-      "label": "NFL",
-      "group": "big",
-      "commence_time": "2026-11-27T20:00:00Z",
-      "game_total": 38.0,
-      "team_totals": {
-        "Denver Broncos": 20.5,
-        "Pittsburgh Steelers": 18.5
-      }
-    },
     "6a05021bdb6bab24b9bb381ffff10f0c": {
       "matchup": "Atlanta Falcons @ Minnesota Vikings",
       "sport": "americanfootball_nfl",
@@ -142,54 +130,6 @@
       "team_totals": {
         "Carolina Panthers": 20.5,
         "Tampa Bay Buccaneers": 23.5
-      }
-    },
-    "a72c11afb95ca2c2eb057c7f2a8e376b": {
-      "matchup": "Appalachian State Mountaineers @ South Alabama Jaguars",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-27T20:00:00Z",
-      "game_total": 56.5,
-      "team_totals": {
-        "Appalachian State Mountaineers": 27.5,
-        "South Alabama Jaguars": 29.5
-      }
-    },
-    "6a08fbc3f2fce16533f36dccc4dce347": {
-      "matchup": "Florida Gators @ Florida State Seminoles",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-27T20:30:00Z",
-      "game_total": 53.5,
-      "team_totals": {
-        "Florida Gators": 28.5,
-        "Florida State Seminoles": 23.5
-      }
-    },
-    "a750f21dccb9df459196adc8dcf5ffe4": {
-      "matchup": "Temple Owls @ Memphis Tigers",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-27T20:30:00Z",
-      "game_total": 65.5,
-      "team_totals": {
-        "Memphis Tigers": 41.5,
-        "Temple Owls": 23.5
-      }
-    },
-    "5fc40a6a68f1652a38d2844a90358df2": {
-      "matchup": "North Dakota State Bison @ San Jose State Spartans",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-27T20:30:00Z",
-      "game_total": 40.0,
-      "team_totals": {
-        "North Dakota State Bison": 24.5,
-        "San Jose State Spartans": 14.5
       }
     },
     "45d4d87e236a38e2feb11f57820ff03f": {
