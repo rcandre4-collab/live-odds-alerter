@@ -1,36 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-11-29T18:20:52Z",
+ "updated_at": "2026-11-29T20:37:00Z",
  "verdicts": {
-  "4c69ecf41bb2d36dfeedeae23acc5b86": {
-   "matchup": "Texas Longhorns @ Texas A&M Aggies",
-   "league": "NCAAF",
-   "commence_time": "2026-11-28T00:30:00Z",
-   "generated_at": "2026-11-28T00:11:23Z",
-   "source": "pregame-hour-analysis 2026-11-27 18:59 EST",
-   "elements": {
-    "game_total": {
-     "direction": "under",
-     "strong": true,
-     "signals": {
-      "models": "under",
-      "ai": "under",
-      "money": "not found",
-      "experts": "under"
-     }
-    },
-    "team_total:Texas A&M Aggies": {
-     "direction": "under",
-     "strong": true,
-     "signals": {
-      "models": "under",
-      "ai": "under",
-      "money": "not found",
-      "experts": "under"
-     }
-    }
-   }
-  },
   "7e42ee2b96752d8e1bc6fab8c0ad998f": {
    "matchup": "UAB Blazers @ North Texas Mean Green",
    "league": "NCAAF",
@@ -113,6 +84,63 @@
       "ai": "under",
       "money": "over",
       "experts": "under"
+     }
+    }
+   }
+  },
+  "c64ceba13ede564e8658693e3171e7f9": {
+   "matchup": "New England Patriots @ Los Angeles Chargers",
+   "league": "NFL",
+   "commence_time": "2026-11-29T21:05:00Z",
+   "generated_at": "2026-11-29T20:37:00Z",
+   "source": "pregame-hour-analysis 2026-11-29 3:29 PM EST",
+   "elements": {
+    "game_total": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "over",
+      "money": "over",
+      "experts": "mixed"
+     }
+    }
+   }
+  },
+  "69a1dbe9de3d3212c3a7a55be5d204ab": {
+   "matchup": "Washington Commanders @ Arizona Cardinals",
+   "league": "NFL",
+   "commence_time": "2026-11-29T21:25:00Z",
+   "generated_at": "2026-11-29T20:37:00Z",
+   "source": "pregame-hour-analysis 2026-11-29 3:29 PM EST",
+   "elements": {
+    "game_total": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "over",
+      "money": "over",
+      "experts": "mixed"
+     }
+    }
+   }
+  },
+  "d68dced0b26726890b9c79bd19a5ffe5": {
+   "matchup": "Seattle Seahawks @ San Francisco 49ers",
+   "league": "NFL",
+   "commence_time": "2026-11-29T21:25:00Z",
+   "generated_at": "2026-11-29T20:37:00Z",
+   "source": "pregame-hour-analysis 2026-11-29 3:29 PM EST",
+   "elements": {
+    "game_total": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "over",
+      "money": "over",
+      "experts": "mixed"
      }
     }
    }
