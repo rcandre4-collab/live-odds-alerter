@@ -132,42 +132,6 @@
         "Tampa Bay Buccaneers": 23.5
       }
     },
-    "7e42ee2b96752d8e1bc6fab8c0ad998f": {
-      "matchup": "UAB Blazers @ North Texas Mean Green",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-28T21:00:00Z",
-      "game_total": 47.0,
-      "team_totals": {
-        "North Texas Mean Green": 25.5,
-        "UAB Blazers": 22.5
-      }
-    },
-    "0ebe196ce469f86aba61ded8de5fe9a8": {
-      "matchup": "Michigan State Spartans @ Rutgers Scarlet Knights",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-28T21:15:00Z",
-      "game_total": 48.0,
-      "team_totals": {
-        "Michigan State Spartans": 25.5,
-        "Rutgers Scarlet Knights": 21.5
-      }
-    },
-    "f77049eaeb5b3c0945c4bc2790dda6e6": {
-      "matchup": "Oklahoma Sooners @ Missouri Tigers",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-28T21:15:00Z",
-      "game_total": 41.5,
-      "team_totals": {
-        "Missouri Tigers": 20.5,
-        "Oklahoma Sooners": 20.5
-      }
-    },
     "fc256824e407a09580ec73661749dc2e": {
       "matchup": "Boise State Broncos @ Colorado State Rams",
       "sport": "americanfootball_ncaaf",
@@ -351,24 +315,6 @@
       "label": "NCAAF",
       "group": "big",
       "commence_time": "2026-12-05T17:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "0ec17339099086ffb11555b508e8dcd8": {
-      "matchup": "Austin Peay Governors @ Illinois State Redbirds",
-      "sport": "americanfootball_ncaaf_fcs",
-      "label": "NCAAF FCS",
-      "group": "big",
-      "commence_time": "2026-11-28T21:01:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "ce637e4a9adbe5310db2440a8c3f1547": {
-      "matchup": "LIU Sharks @ Northern Arizona Lumberjacks",
-      "sport": "americanfootball_ncaaf_fcs",
-      "label": "NCAAF FCS",
-      "group": "big",
-      "commence_time": "2026-11-28T21:01:00Z",
       "game_total": null,
       "team_totals": {}
     }
