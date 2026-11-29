@@ -132,30 +132,6 @@
         "Tampa Bay Buccaneers": 23.5
       }
     },
-    "e6a3c909a8cfc7b2c666252e246418c7": {
-      "matchup": "Minnesota Golden Gophers @ Wisconsin Badgers",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-28T00:30:00Z",
-      "game_total": 37.5,
-      "team_totals": {
-        "Minnesota Golden Gophers": 14.5,
-        "Wisconsin Badgers": 22.5
-      }
-    },
-    "4c69ecf41bb2d36dfeedeae23acc5b86": {
-      "matchup": "Texas Longhorns @ Texas A&M Aggies",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-28T00:30:00Z",
-      "game_total": 40.5,
-      "team_totals": {
-        "Texas A&M Aggies": 14.5,
-        "Texas Longhorns": 26.5
-      }
-    },
     "bee4ea7a231be77b1ee52ddf3755592f": {
       "matchup": "West Virginia Mountaineers @ Utah Utes",
       "sport": "americanfootball_ncaaf",
