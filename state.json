@@ -132,42 +132,6 @@
         "Tampa Bay Buccaneers": 23.5
       }
     },
-    "fc256824e407a09580ec73661749dc2e": {
-      "matchup": "Boise State Broncos @ Colorado State Rams",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-28T23:00:00Z",
-      "game_total": 77.0,
-      "team_totals": {
-        "Boise State Broncos": 49.5,
-        "Colorado State Rams": 27.5
-      }
-    },
-    "2e180a350fe1c67db1b12cf36a1c1324": {
-      "matchup": "Kansas Jayhawks @ Oklahoma State Cowboys",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-28T23:15:00Z",
-      "game_total": 66.0,
-      "team_totals": {
-        "Kansas Jayhawks": 29.5,
-        "Oklahoma State Cowboys": 37.5
-      }
-    },
-    "6f8b860fa7f8ce3ef4dd841450840e5f": {
-      "matchup": "San Diego State Aztecs @ Washington State Cougars",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-28T23:30:00Z",
-      "game_total": 46.0,
-      "team_totals": {
-        "San Diego State Aztecs": 23.5,
-        "Washington State Cougars": 21.5
-      }
-    },
     "7f3768e75aa0ea31e6a30cff6cf631be": {
       "matchup": "Purdue Boilermakers @ Indiana Hoosiers",
       "sport": "americanfootball_ncaaf",
