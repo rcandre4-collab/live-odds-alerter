@@ -132,102 +132,6 @@
         "Tampa Bay Buccaneers": 23.5
       }
     },
-    "559227d3ba70769111dd09490258af44": {
-      "matchup": "Army Black Knights @ Rice Owls",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-28T19:00:00Z",
-      "game_total": 48.5,
-      "team_totals": {
-        "Army Black Knights": 27.5,
-        "Rice Owls": 20.5
-      }
-    },
-    "7ce20f289047e13b13c4a6517b10a4c2": {
-      "matchup": "Coastal Carolina Chanticleers @ James Madison Dukes",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-28T19:00:00Z",
-      "game_total": 54.5,
-      "team_totals": {
-        "Coastal Carolina Chanticleers": 20.5,
-        "James Madison Dukes": 35.5
-      }
-    },
-    "e82b8ac931ff74f03744aa4ae6072a51": {
-      "matchup": "UCF Knights @ Colorado Buffaloes",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-28T19:00:00Z",
-      "game_total": 49.5,
-      "team_totals": {
-        "Colorado Buffaloes": 26.5,
-        "UCF Knights": 24.5
-      }
-    },
-    "6530923d9380b559b3c0b49b4f770e5f": {
-      "matchup": "Sam Houston State Bearkats @ Florida International Panthers",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-28T19:00:00Z",
-      "game_total": 41.5,
-      "team_totals": {
-        "Florida International Panthers": 26.5,
-        "Sam Houston State Bearkats": 14.5
-      }
-    },
-    "c424e58ad3ce3e391a33c0495aa52690": {
-      "matchup": "Louisiana Ragin Cajuns @ Georgia State Panthers",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-28T19:00:00Z",
-      "game_total": 56.0,
-      "team_totals": {
-        "Georgia State Panthers": 25.5,
-        "Louisiana Ragin Cajuns": 30.5
-      }
-    },
-    "61a2b3c7f905b33b86e1ea178a885325": {
-      "matchup": "Kansas State Wildcats @ Iowa State Cyclones",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-28T19:00:00Z",
-      "game_total": 53.0,
-      "team_totals": {
-        "Iowa State Cyclones": 29.5,
-        "Kansas State Wildcats": 24.5
-      }
-    },
-    "a0fe49c990d1497e1cb34eb9c2b73ef1": {
-      "matchup": "Liberty Flames @ Missouri State Bears",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-28T19:00:00Z",
-      "game_total": 53.0,
-      "team_totals": {
-        "Liberty Flames": 33.5,
-        "Missouri State Bears": 17.5
-      }
-    },
-    "200466f41d944b2706e404635298ebf6": {
-      "matchup": "New Mexico State Aggies @ Middle Tennessee Blue Raiders",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-28T19:00:00Z",
-      "game_total": 51.5,
-      "team_totals": {
-        "Middle Tennessee Blue Raiders": 27.5,
-        "New Mexico State Aggies": 24.5
-      }
-    },
     "5f57756fa0d07d889a7a6727b6f5da2d": {
       "matchup": "Troy Trojans @ Arkansas State Red Wolves",
       "sport": "americanfootball_ncaaf",
@@ -603,24 +507,6 @@
       "label": "NCAAF",
       "group": "big",
       "commence_time": "2026-12-05T17:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "be50754434a73067345e9ab98fad4972": {
-      "matchup": "Dayton Flyers @ Tennessee Tech Golden Eagles",
-      "sport": "americanfootball_ncaaf_fcs",
-      "label": "NCAAF FCS",
-      "group": "big",
-      "commence_time": "2026-11-28T19:01:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "5a0be3dccdc1d67121da33bb4eae4be8": {
-      "matchup": "Grambling State Tigers @ Southern University Jaguars",
-      "sport": "americanfootball_ncaaf_fcs",
-      "label": "NCAAF FCS",
-      "group": "big",
-      "commence_time": "2026-11-28T19:01:00Z",
       "game_total": null,
       "team_totals": {}
     },
