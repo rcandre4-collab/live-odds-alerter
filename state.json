@@ -132,18 +132,6 @@
         "Tampa Bay Buccaneers": 23.5
       }
     },
-    "bee4ea7a231be77b1ee52ddf3755592f": {
-      "matchup": "West Virginia Mountaineers @ Utah Utes",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-28T02:00:00Z",
-      "game_total": 68.5,
-      "team_totals": {
-        "Utah Utes": 44.5,
-        "West Virginia Mountaineers": 23.5
-      }
-    },
     "c074c1d28d172e0eb521dbb9d530462f": {
       "matchup": "Central Michigan Chippewas @ Ball State Cardinals",
       "sport": "americanfootball_ncaaf",
