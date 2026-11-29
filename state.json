@@ -132,66 +132,6 @@
         "Tampa Bay Buccaneers": 23.5
       }
     },
-    "c8b7cbe64e2914e579ab55c34db57da2": {
-      "matchup": "LSU Tigers @ Arkansas Razorbacks",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-28T17:45:00Z",
-      "game_total": 49.0,
-      "team_totals": {
-        "Arkansas Razorbacks": 16.5,
-        "LSU Tigers": 30.5
-      }
-    },
-    "2981442fcc9375220d0f7959bcd9c084": {
-      "matchup": "Florida Atlantic Owls @ East Carolina Pirates",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-28T18:00:00Z",
-      "game_total": 55.5,
-      "team_totals": {
-        "East Carolina Pirates": 28.5,
-        "Florida Atlantic Owls": 27.5
-      }
-    },
-    "1dc37c1023af4b0f098c76640445ae2e": {
-      "matchup": "Kennesaw State Owls @ Western Kentucky Hilltoppers",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-28T18:00:00Z",
-      "game_total": 53.0,
-      "team_totals": {
-        "Kennesaw State Owls": 28.5,
-        "Western Kentucky Hilltoppers": 26.5
-      }
-    },
-    "b59311f602e67a25e81604f9b895a8b1": {
-      "matchup": "Marshall Thundering Herd @ UL Monroe Warhawks",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-28T18:00:00Z",
-      "game_total": 50.5,
-      "team_totals": {
-        "Marshall Thundering Herd": 27.5,
-        "UL Monroe Warhawks": 23.5
-      }
-    },
-    "a89bafbbfbc300c0005e20bfb7acfb90": {
-      "matchup": "Southern Mississippi Golden Eagles @ Old Dominion Monarchs",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-28T18:00:00Z",
-      "game_total": 51.0,
-      "team_totals": {
-        "Old Dominion Monarchs": 27.5,
-        "Southern Mississippi Golden Eagles": 23.5
-      }
-    },
     "559227d3ba70769111dd09490258af44": {
       "matchup": "Army Black Knights @ Rice Owls",
       "sport": "americanfootball_ncaaf",
@@ -663,15 +603,6 @@
       "label": "NCAAF",
       "group": "big",
       "commence_time": "2026-12-05T17:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "79d154dc2abbad4e1c65bf920efba621": {
-      "matchup": "Idaho State Bengals @ North Dakota Fighting Hawks",
-      "sport": "americanfootball_ncaaf_fcs",
-      "label": "NCAAF FCS",
-      "group": "big",
-      "commence_time": "2026-11-28T18:01:00Z",
       "game_total": null,
       "team_totals": {}
     },
