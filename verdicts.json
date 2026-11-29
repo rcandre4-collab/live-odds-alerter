@@ -1,64 +1,121 @@
 {
-  "version": 1,
-  "updated_at": "2026-11-28T20:29:06Z",
-  "verdicts": {
-    "4c69ecf41bb2d36dfeedeae23acc5b86": {
-      "matchup": "Texas Longhorns @ Texas A&M Aggies",
-      "league": "NCAAF",
-      "commence_time": "2026-11-28T00:30:00Z",
-      "generated_at": "2026-11-28T00:11:23Z",
-      "source": "pregame-hour-analysis 2026-11-27 18:59 EST",
-      "elements": {
-        "game_total": {
-          "direction": "under",
-          "strong": true,
-          "signals": {
-            "models": "under",
-            "ai": "under",
-            "money": "not found",
-            "experts": "under"
-          }
-        },
-        "team_total:Texas A&M Aggies": {
-          "direction": "under",
-          "strong": true,
-          "signals": {
-            "models": "under",
-            "ai": "under",
-            "money": "not found",
-            "experts": "under"
-          }
-        }
-      }
+ "version": 1,
+ "updated_at": "2026-11-29T18:20:52Z",
+ "verdicts": {
+  "4c69ecf41bb2d36dfeedeae23acc5b86": {
+   "matchup": "Texas Longhorns @ Texas A&M Aggies",
+   "league": "NCAAF",
+   "commence_time": "2026-11-28T00:30:00Z",
+   "generated_at": "2026-11-28T00:11:23Z",
+   "source": "pregame-hour-analysis 2026-11-27 18:59 EST",
+   "elements": {
+    "game_total": {
+     "direction": "under",
+     "strong": true,
+     "signals": {
+      "models": "under",
+      "ai": "under",
+      "money": "not found",
+      "experts": "under"
+     }
     },
-    "7e42ee2b96752d8e1bc6fab8c0ad998f": {
-      "matchup": "UAB Blazers @ North Texas Mean Green",
-      "league": "NCAAF",
-      "commence_time": "2026-11-28T21:00:00Z",
-      "generated_at": "2026-11-28T20:29:06Z",
-      "source": "pregame-hour-analysis 2026-11-28 15:29 EST",
-      "elements": {
-        "game_total": {
-          "direction": "over",
-          "strong": true,
-          "signals": {
-            "models": "over",
-            "ai": "over",
-            "money": "over",
-            "experts": "over"
-          }
-        },
-        "team_total:UAB Blazers": {
-          "direction": "over",
-          "strong": true,
-          "signals": {
-            "models": "over",
-            "ai": "over",
-            "money": "not found",
-            "experts": "over"
-          }
-        }
-      }
+    "team_total:Texas A&M Aggies": {
+     "direction": "under",
+     "strong": true,
+     "signals": {
+      "models": "under",
+      "ai": "under",
+      "money": "not found",
+      "experts": "under"
+     }
     }
+   }
+  },
+  "7e42ee2b96752d8e1bc6fab8c0ad998f": {
+   "matchup": "UAB Blazers @ North Texas Mean Green",
+   "league": "NCAAF",
+   "commence_time": "2026-11-28T21:00:00Z",
+   "generated_at": "2026-11-28T20:29:06Z",
+   "source": "pregame-hour-analysis 2026-11-28 15:29 EST",
+   "elements": {
+    "game_total": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "over",
+      "money": "over",
+      "experts": "over"
+     }
+    },
+    "team_total:UAB Blazers": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "over",
+      "money": "not found",
+      "experts": "over"
+     }
+    }
+   }
+  },
+  "6a05021bdb6bab24b9bb381ffff10f0c": {
+   "matchup": "Atlanta Falcons @ Minnesota Vikings",
+   "league": "NFL",
+   "commence_time": "2026-11-29T18:00:00Z",
+   "generated_at": "2026-11-29T17:42:00Z",
+   "source": "pregame-hour-analysis 2026-11-29 12:29 PM EST",
+   "elements": {
+    "game_total": {
+     "direction": "under",
+     "strong": true,
+     "signals": {
+      "models": "under",
+      "ai": "under",
+      "money": "over",
+      "experts": "under"
+     }
+    }
+   }
+  },
+  "60d0c074801985c1062795362a24200e": {
+   "matchup": "Baltimore Ravens @ Houston Texans",
+   "league": "NFL",
+   "commence_time": "2026-11-29T18:00:00Z",
+   "generated_at": "2026-11-29T17:42:00Z",
+   "source": "pregame-hour-analysis 2026-11-29 12:29 PM EST",
+   "elements": {
+    "game_total": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "over",
+      "money": "over",
+      "experts": "over"
+     }
+    }
+   }
+  },
+  "f7d3ae7a8fe2438cef7d7d7bc67e31db": {
+   "matchup": "New Orleans Saints @ Cincinnati Bengals",
+   "league": "NFL",
+   "commence_time": "2026-11-29T18:00:00Z",
+   "generated_at": "2026-11-29T17:42:00Z",
+   "source": "pregame-hour-analysis 2026-11-29 12:29 PM EST",
+   "elements": {
+    "game_total": {
+     "direction": "under",
+     "strong": true,
+     "signals": {
+      "models": "under",
+      "ai": "under",
+      "money": "over",
+      "experts": "under"
+     }
+    }
+   }
   }
+ }
 }
