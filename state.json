@@ -132,66 +132,6 @@
         "Tampa Bay Buccaneers": 23.5
       }
     },
-    "7f3768e75aa0ea31e6a30cff6cf631be": {
-      "matchup": "Purdue Boilermakers @ Indiana Hoosiers",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-29T00:00:00Z",
-      "game_total": 52.0,
-      "team_totals": {
-        "Indiana Hoosiers": 37.5,
-        "Purdue Boilermakers": 14.5
-      }
-    },
-    "0a1027a4edb364b492a3fee67086e8bc": {
-      "matchup": "Tennessee Volunteers @ Vanderbilt Commodores",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-29T00:00:00Z",
-      "game_total": 43.0,
-      "team_totals": {
-        "Tennessee Volunteers": 27.5,
-        "Vanderbilt Commodores": 15.5
-      }
-    },
-    "5f74ef6944e660a91381ecf388633c69": {
-      "matchup": "Auburn Tigers @ Alabama Crimson Tide",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-29T00:30:00Z",
-      "game_total": 49.5,
-      "team_totals": {
-        "Alabama Crimson Tide": 32.5,
-        "Auburn Tigers": 15.5
-      }
-    },
-    "a61934112cd5b5c35c2887f1365af5ec": {
-      "matchup": "Pittsburgh Panthers @ California Golden Bears",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-29T00:30:00Z",
-      "game_total": 47.5,
-      "team_totals": {
-        "California Golden Bears": 19.5,
-        "Pittsburgh Panthers": 28.5
-      }
-    },
-    "6474599b7377102869153e25af140533": {
-      "matchup": "Washington Huskies @ Oregon Ducks",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-29T00:30:00Z",
-      "game_total": 50.5,
-      "team_totals": {
-        "Oregon Ducks": 31.5,
-        "Washington Huskies": 17.5
-      }
-    },
     "f825e4c4d512e1c0a6db6ac7d8bc0326": {
       "matchup": "Arizona State Sun Devils @ Arizona Wildcats",
       "sport": "americanfootball_ncaaf",
