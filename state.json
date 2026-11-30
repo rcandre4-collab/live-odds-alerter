@@ -132,18 +132,6 @@
         "Tampa Bay Buccaneers": 23.5
       }
     },
-    "bf095bfbd7595f50c6a6062add4655f6": {
-      "matchup": "Sacramento State Hornets @ Hawaii Rainbow Warriors",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-29T04:00:00Z",
-      "game_total": 39.0,
-      "team_totals": {
-        "Hawaii Rainbow Warriors": 26.5,
-        "Sacramento State Hornets": 13.5
-      }
-    },
     "a91ec7ebf1a48ebc073c185bcc4feff5": {
       "matchup": "San Diego State Aztecs @ Boise State Broncos",
       "sport": "americanfootball_ncaaf",
