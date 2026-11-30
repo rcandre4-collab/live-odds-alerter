@@ -1,17 +1,5 @@
 {
   "pregame": {
-    "c64ceba13ede564e8658693e3171e7f9": {
-      "matchup": "New England Patriots @ Los Angeles Chargers",
-      "sport": "americanfootball_nfl",
-      "label": "NFL",
-      "group": "big",
-      "commence_time": "2026-11-29T21:05:00Z",
-      "game_total": 35.5,
-      "team_totals": {
-        "Los Angeles Chargers": 17.5,
-        "New England Patriots": 17.5
-      }
-    },
     "69a1dbe9de3d3212c3a7a55be5d204ab": {
       "matchup": "Washington Commanders @ Arizona Cardinals",
       "sport": "americanfootball_nfl",
