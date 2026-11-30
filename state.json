@@ -132,42 +132,6 @@
         "Tampa Bay Buccaneers": 23.5
       }
     },
-    "3ed1c65f3b2b8392d0ca7c806c559898": {
-      "matchup": "Baylor Bears @ Houston Cougars",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-29T02:30:00Z",
-      "game_total": 55.5,
-      "team_totals": {
-        "Baylor Bears": 24.5,
-        "Houston Cougars": 30.5
-      }
-    },
-    "8e7c8bc1e0c6b7514f811010faaec76d": {
-      "matchup": "Texas State Bobcats @ Utah State Aggies",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-29T02:30:00Z",
-      "game_total": 52.5,
-      "team_totals": {
-        "Texas State Bobcats": 29.5,
-        "Utah State Aggies": 22.5
-      }
-    },
-    "59c0c40d83de9865c9f8da6344349353": {
-      "matchup": "Oregon State Beavers @ Fresno State Bulldogs",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-11-29T03:00:00Z",
-      "game_total": 57.0,
-      "team_totals": {
-        "Fresno State Bulldogs": 29.5,
-        "Oregon State Beavers": 27.5
-      }
-    },
     "bf095bfbd7595f50c6a6062add4655f6": {
       "matchup": "Sacramento State Hornets @ Hawaii Rainbow Warriors",
       "sport": "americanfootball_ncaaf",
