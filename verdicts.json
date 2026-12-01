@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-01T22:59:06Z",
+ "updated_at": "2026-12-01T23:29:06Z",
  "verdicts": {
   "2cdaecba7c0bff9b58a48a82e6ee17a7": {
    "matchup": "Carolina Panthers @ Tampa Bay Buccaneers",
@@ -55,6 +55,73 @@
       "ai": "under",
       "money": "not found",
       "experts": "under"
+     }
+    }
+   }
+  },
+  "e7c2bb99add7e05e7c2e8cf67f12490f": {
+   "matchup": "Alabama A&M Bulldogs @ Chattanooga Mocs",
+   "league": "NCAAB Men",
+   "commence_time": "2026-12-02T00:00:00Z",
+   "generated_at": "2026-12-01T23:29:06Z",
+   "source": "pregame-hour-analysis 2026-12-01 18:29 EST",
+   "elements": {
+    "game_total": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "over",
+      "money": "over",
+      "experts": "mixed"
+     }
+    }
+   }
+  },
+  "ae150e852af304afadad3c6755baec1a": {
+   "matchup": "Boston Univ. Terriers @ Fordham Rams",
+   "league": "NCAAB Men",
+   "commence_time": "2026-12-02T00:00:00Z",
+   "generated_at": "2026-12-01T23:29:06Z",
+   "source": "pregame-hour-analysis 2026-12-01 18:29 EST",
+   "elements": {
+    "game_total": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "over",
+      "money": "not found",
+      "experts": "over"
+     }
+    },
+    "team_total:Boston Univ. Terriers": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "over",
+      "money": "not found",
+      "experts": "over"
+     }
+    }
+   }
+  },
+  "927a5a0cdf61f34a6c315350a7d0a534": {
+   "matchup": "Arkansas-Little Rock Trojans @ Jacksonville St Gamecocks",
+   "league": "NCAAB Men",
+   "commence_time": "2026-12-02T00:00:00Z",
+   "generated_at": "2026-12-01T23:29:06Z",
+   "source": "pregame-hour-analysis 2026-12-01 18:29 EST",
+   "elements": {
+    "game_total": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "over",
+      "money": "not found",
+      "experts": "over"
      }
     }
    }
