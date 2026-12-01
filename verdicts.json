@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-01T00:29:06Z",
+ "updated_at": "2026-12-01T22:29:06Z",
  "verdicts": {
   "2cdaecba7c0bff9b58a48a82e6ee17a7": {
    "matchup": "Carolina Panthers @ Tampa Bay Buccaneers",
@@ -17,6 +17,25 @@
       "ai": "over",
       "money": "over",
       "experts": "mixed"
+     }
+    }
+   }
+  },
+  "061b766259ea84d85e1d2c1363399d25": {
+   "matchup": "UNC Greensboro Spartans @ VMI Keydets",
+   "league": "NCAAB Men",
+   "commence_time": "2026-12-01T23:00:00Z",
+   "generated_at": "2026-12-01T22:29:06Z",
+   "source": "pregame-hour-analysis 2026-12-01 17:29 EST",
+   "elements": {
+    "game_total": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "over",
+      "money": "over",
+      "experts": "not found"
      }
     }
    }
