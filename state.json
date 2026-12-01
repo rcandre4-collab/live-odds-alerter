@@ -1,17 +1,5 @@
 {
   "pregame": {
-    "eaa993c3d62d6b5aeb6142cdd7862fd5": {
-      "matchup": "Las Vegas Raiders @ Cleveland Browns",
-      "sport": "americanfootball_nfl",
-      "label": "NFL",
-      "group": "big",
-      "commence_time": "2026-11-30T01:20:00Z",
-      "game_total": 41.5,
-      "team_totals": {
-        "Cleveland Browns": 23.5,
-        "Las Vegas Raiders": 17.5
-      }
-    },
     "2cdaecba7c0bff9b58a48a82e6ee17a7": {
       "matchup": "Carolina Panthers @ Tampa Bay Buccaneers",
       "sport": "americanfootball_nfl",
@@ -414,8 +402,11 @@
       "label": "NBA",
       "group": "big",
       "commence_time": "2026-12-02T00:10:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 236.5,
+      "team_totals": {
+        "Cleveland Cavaliers": 119.5,
+        "Indiana Pacers": 116.5
+      }
     },
     "3247d10b995acdf0f33dcc9a9a41b199": {
       "matchup": "Memphis Grizzlies @ Philadelphia 76ers",
@@ -423,8 +414,11 @@
       "label": "NBA",
       "group": "big",
       "commence_time": "2026-12-02T00:10:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 228.0,
+      "team_totals": {
+        "Memphis Grizzlies": 111.5,
+        "Philadelphia 76ers": 116.5
+      }
     },
     "9624072633d6831ccec878409de3e7f8": {
       "matchup": "Atlanta Hawks @ Miami Heat",
@@ -432,8 +426,11 @@
       "label": "NBA",
       "group": "big",
       "commence_time": "2026-12-02T00:40:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 236.5,
+      "team_totals": {
+        "Atlanta Hawks": 117.5,
+        "Miami Heat": 119.5
+      }
     },
     "0afc051c7af2551d2155356da71536b6": {
       "matchup": "New York Knicks @ Chicago Bulls",
@@ -441,8 +438,11 @@
       "label": "NBA",
       "group": "big",
       "commence_time": "2026-12-02T01:10:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 220.5,
+      "team_totals": {
+        "Chicago Bulls": 106.5,
+        "New York Knicks": 114.5
+      }
     },
     "9a5909940102f54ed4492ad19236373b": {
       "matchup": "Philadelphia 76ers @ Atlanta Hawks",
@@ -507,8 +507,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-01T22:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 149.5,
+      "team_totals": {
+        "Boston College Eagles": 70.5,
+        "Georgia Bulldogs": 78.5
+      }
     },
     "061b766259ea84d85e1d2c1363399d25": {
       "matchup": "UNC Greensboro Spartans @ VMI Keydets",
@@ -516,8 +519,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-01T23:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 150.0,
+      "team_totals": {
+        "UNC Greensboro Spartans": 73.5,
+        "VMI Keydets": 76.5
+      }
     },
     "13fd77bc8944f944f2195a3c98442bfa": {
       "matchup": "Columbia Lions @ St. John's Red Storm",
@@ -534,8 +540,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-01T23:30:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 147.0,
+      "team_totals": {
+        "Temple Owls": 68.5,
+        "Villanova Wildcats": 78.5
+      }
     },
     "e7c2bb99add7e05e7c2e8cf67f12490f": {
       "matchup": "Alabama A&M Bulldogs @ Chattanooga Mocs",
@@ -561,8 +570,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T00:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 146.5,
+      "team_totals": {
+        "Arkansas-Little Rock Trojans": 70.5,
+        "Jacksonville St Gamecocks": 74.5
+      }
     },
     "c6bdb938cad2673ad6b7259f2b775cc4": {
       "matchup": "Auburn Tigers @ Clemson Tigers",
@@ -570,8 +582,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T00:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 149.5,
+      "team_totals": {
+        "Auburn Tigers": 75.5,
+        "Clemson Tigers": 72.5
+      }
     },
     "ae150e852af304afadad3c6755baec1a": {
       "matchup": "Boston Univ. Terriers @ Fordham Rams",
@@ -588,8 +603,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T00:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 140.0,
+      "team_totals": {
+        "Brown Bears": 63.5,
+        "Rhode Island Rams": 75.5
+      }
     },
     "cdcd33d08f6e250c73b3b7250b031a0f": {
       "matchup": "The Citadel Bulldogs @ Charleston Southern Buccaneers",
@@ -606,8 +624,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T00:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 130.5,
+      "team_totals": {
+        "Drexel Dragons": 62.5,
+        "Old Dominion Monarchs": 67.5
+      }
     },
     "62757b550754233583d0b4ee5070aeec": {
       "matchup": "Richmond Spiders @ East Carolina Pirates",
@@ -615,8 +636,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T00:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 150.0,
+      "team_totals": {
+        "East Carolina Pirates": 73.5,
+        "Richmond Spiders": 75.5
+      }
     },
     "b0377bc563803c081aaf332f10cf2ed4": {
       "matchup": "Florida St Seminoles @ Tennessee Volunteers",
@@ -624,8 +648,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T00:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 150.5,
+      "team_totals": {
+        "Florida St Seminoles": 71.5,
+        "Tennessee Volunteers": 76.5
+      }
     },
     "9f34736df6494f13aa3a928ebb1494fc": {
       "matchup": "Furman Paladins @ Troy Trojans",
@@ -633,8 +660,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T00:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 147.0,
+      "team_totals": {
+        "Furman Paladins": 74.5,
+        "Troy Trojans": 71.5
+      }
     },
     "45bccbfc691a16662d89655443e9980a": {
       "matchup": "SE Louisiana Lions @ GW Revolutionaries",
@@ -651,8 +681,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T00:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 154.5,
+      "team_totals": {
+        "Georgia St Panthers": 78.5,
+        "Mercer Bears": 75.5
+      }
     },
     "78673a1c273e111fe058187b81c95201": {
       "matchup": "Iowa Hawkeyes @ Purdue Boilermakers",
@@ -660,8 +693,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T00:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 133.5,
+      "team_totals": {
+        "Iowa Hawkeyes": 66.5,
+        "Purdue Boilermakers": 67.5
+      }
     },
     "f6e78da5e4040da7af412274d1eb3792": {
       "matchup": "Jacksonville Dolphins @ UCF Knights",
@@ -678,8 +714,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T00:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 155.0,
+      "team_totals": {
+        "La Salle Explorers": 79.5,
+        "Wofford Terriers": 74.5
+      }
     },
     "4fac86247a1d456d78effd106a65c4c9": {
       "matchup": "Mercyhurst Lakers @ West Virginia Mountaineers",
@@ -705,8 +744,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T00:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 151.5,
+      "team_totals": {
+        "Missouri Tigers": 79.5,
+        "Pittsburgh Panthers": 71.5
+      }
     },
     "cdb47ae35e9e1db46b6fa73c0b5df89e": {
       "matchup": "South Carolina Gamecocks @ NC State Wolfpack",
@@ -714,8 +756,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T00:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 149.5,
+      "team_totals": {
+        "NC State Wolfpack": 78.5,
+        "South Carolina Gamecocks": 69.5
+      }
     },
     "06665a24a3abf3f2bafc432da69dc675": {
       "matchup": "Stonehill Skyhawks @ Providence Friars",
@@ -732,8 +777,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T00:30:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 153.0,
+      "team_totals": {
+        "Arkansas Razorbacks": 76.5,
+        "North Carolina Tar Heels": 75.5
+      }
     },
     "0010231d68508d3fd82deee4974d91d4": {
       "matchup": "Belmont Bruins @ Western Kentucky Hilltoppers",
@@ -741,8 +789,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T00:30:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 152.0,
+      "team_totals": {
+        "Belmont Bruins": 71.5,
+        "Western Kentucky Hilltoppers": 80.5
+      }
     },
     "718b2ae9548204e07b7a2d704bb2acf3": {
       "matchup": "New Haven Chargers @ Delaware St Hornets",
@@ -777,8 +828,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T01:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 154.0,
+      "team_totals": {
+        "Abilene Christian Wildcats": 74.5,
+        "Pepperdine Waves": 79.5
+      }
     },
     "2ffe3257cb4d006d7b80aca263dcbedf": {
       "matchup": "Alcorn St Braves @ Iowa State Cyclones",
@@ -795,8 +849,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T01:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 139.0,
+      "team_totals": {
+        "DePaul Blue Demons": 81.5,
+        "North Alabama Lions": 57.5
+      }
     },
     "ff6081051b24d5a50ff4585f1f04b297": {
       "matchup": "Rutgers Scarlet Knights @ Indiana Hoosiers",
@@ -804,8 +861,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T01:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 156.0,
+      "team_totals": {
+        "Indiana Hoosiers": 83.5,
+        "Rutgers Scarlet Knights": 72.5
+      }
     },
     "c928e6ffae6a31475999de545a6bfeec": {
       "matchup": "Northern Iowa Panthers @ Kansas Jayhawks",
@@ -813,8 +873,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T01:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 158.5,
+      "team_totals": {
+        "Kansas Jayhawks": 94.5,
+        "Northern Iowa Panthers": 63.5
+      }
     },
     "e8fff6ebc817246d6079747978928388": {
       "matchup": "Stephen F. Austin Lumberjacks @ SMU Mustangs",
@@ -831,8 +894,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T02:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 161.0,
+      "team_totals": {
+        "Air Force Falcons": 81.5,
+        "Denver Pioneers": 79.5
+      }
     },
     "9d373f87bc4772503dc041310e2d5ca4": {
       "matchup": "New Orleans Privateers @ Arizona Wildcats",
@@ -849,8 +915,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T02:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 143.5,
+      "team_totals": {
+        "Colorado Buffaloes": 75.5,
+        "UTEP Miners": 67.5
+      }
     },
     "36729573a8fa9bea01f15122ed48bfb4": {
       "matchup": "UT-Arlington Mavericks @ Colorado St Rams",
@@ -858,8 +927,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T02:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 153.5,
+      "team_totals": {
+        "Colorado St Rams": 83.5,
+        "UT-Arlington Mavericks": 69.5
+      }
     },
     "13df3ab81f93cc521483b3235e689c15": {
       "matchup": "Wake Forest Demon Deacons @ LSU Tigers",
@@ -867,8 +939,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T02:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 155.0,
+      "team_totals": {
+        "LSU Tigers": 82.5,
+        "Wake Forest Demon Deacons": 72.5
+      }
     },
     "a702871044b7b4ff1a16b326e64c4de8": {
       "matchup": "Texas Longhorns @ Louisville Cardinals",
@@ -876,8 +951,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T02:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 161.5,
+      "team_totals": {
+        "Louisville Cardinals": 82.5,
+        "Texas Longhorns": 78.5
+      }
     },
     "4cbd112fa1a3d3c8ff25496ea1d3d878": {
       "matchup": "Wisconsin Badgers @ Northwestern Wildcats",
@@ -885,8 +963,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T02:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 138.0,
+      "team_totals": {
+        "Northwestern Wildcats": 65.5,
+        "Wisconsin Badgers": 71.5
+      }
     },
     "78065557ff13ff5a157752feff11add5": {
       "matchup": "Syracuse Orange @ Oklahoma Sooners",
@@ -894,8 +975,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T02:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 148.0,
+      "team_totals": {
+        "Oklahoma Sooners": 75.5,
+        "Syracuse Orange": 71.5
+      }
     },
     "25cdb8b6eab9ab98c640237d460939ba": {
       "matchup": "Ole Miss Rebels @ Virginia Tech Hokies",
@@ -903,8 +987,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T02:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 149.5,
+      "team_totals": {
+        "Ole Miss Rebels": 74.5,
+        "Virginia Tech Hokies": 74.5
+      }
     },
     "5cec71a3b1047e2820ad4b788c0ff711": {
       "matchup": "Portland Pilots @ UC Davis Aggies",
@@ -912,8 +999,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T02:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 150.0,
+      "team_totals": {
+        "Portland Pilots": 73.5,
+        "UC Davis Aggies": 76.5
+      }
     },
     "4637c08fac960e514089e8dce0ebaac3": {
       "matchup": "Duke Blue Devils @ Florida Gators",
@@ -921,8 +1011,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T02:30:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 153.5,
+      "team_totals": {
+        "Duke Blue Devils": 74.5,
+        "Florida Gators": 78.5
+      }
     },
     "a9496b6a6ab4c16821a17a7740b46e85": {
       "matchup": "Hawai'i Rainbow Warriors @ San Diego Toreros",
@@ -930,8 +1023,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T02:30:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 141.5,
+      "team_totals": {
+        "Hawai'i Rainbow Warriors": 67.5,
+        "San Diego Toreros": 73.5
+      }
     },
     "96373e5c4048fba07b992ad29646ee87": {
       "matchup": "Hofstra Pride @ Saint Mary's Gaels",
@@ -939,8 +1035,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T02:30:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 142.5,
+      "team_totals": {
+        "Hofstra Pride": 59.5,
+        "Saint Mary's Gaels": 83.5
+      }
     },
     "c997288951258e29128dd17b3d38801e": {
       "matchup": "Norfolk St Spartans @ Seattle Redhawks",
@@ -957,8 +1056,11 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T03:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 147.0,
+      "team_totals": {
+        "Oregon Ducks": 67.5,
+        "UCLA Bruins": 79.5
+      }
     },
     "120fc94554e50c8a69e40fc70338d29d": {
       "matchup": "Valencia Basket @ Anadolu Efes",
@@ -2869,6 +2971,93 @@
       "group": "soccer",
       "commence_time": "2026-12-06T05:00:00Z",
       "game_total": 2.5,
+      "team_totals": {}
+    },
+    "2dbdfa1ac3e7b7800f68b2f5467dfe76": {
+      "matchup": "Los Angeles Clippers @ Phoenix Suns",
+      "sport": "basketball_nba",
+      "label": "NBA",
+      "group": "big",
+      "commence_time": "2026-12-02T02:10:00Z",
+      "game_total": 221.5,
+      "team_totals": {
+        "Los Angeles Clippers": 107.5,
+        "Phoenix Suns": 113.5
+      }
+    },
+    "91ed2dba95756398ec7febd3bf857aab": {
+      "matchup": "Utah Jazz @ Golden State Warriors",
+      "sport": "basketball_nba",
+      "label": "NBA",
+      "group": "big",
+      "commence_time": "2026-12-02T03:10:00Z",
+      "game_total": 215.5,
+      "team_totals": {
+        "Golden State Warriors": 109.5,
+        "Utah Jazz": 105.5
+      }
+    },
+    "88fb69b40d4a7179985fb13ef4952d2e": {
+      "matchup": "Minnesota Timberwolves @ Portland Trail Blazers",
+      "sport": "basketball_nba",
+      "label": "NBA",
+      "group": "big",
+      "commence_time": "2026-12-02T04:10:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "6c73e439d2bd96fd6a30c2acf5c7543b": {
+      "matchup": "Nybro Vikings IF @ AIK",
+      "sport": "icehockey_sweden_allsvenskan",
+      "label": "HockeyAllsvenskan Sweden",
+      "group": "hockey",
+      "commence_time": "2026-12-02T18:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "e93886291a51bbc3544722d622daf3de": {
+      "matchup": "Leksands IF @ Almtuna IS",
+      "sport": "icehockey_sweden_allsvenskan",
+      "label": "HockeyAllsvenskan Sweden",
+      "group": "hockey",
+      "commence_time": "2026-12-02T18:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "71410199942b7ef81081a6cd7cf067a7": {
+      "matchup": "BIK Karlskoga @ Kalmar HC",
+      "sport": "icehockey_sweden_allsvenskan",
+      "label": "HockeyAllsvenskan Sweden",
+      "group": "hockey",
+      "commence_time": "2026-12-02T18:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "1e2c2bc436115fc489c87acc76fc8ca5": {
+      "matchup": "V\u00e4ster\u00e5s IK @ IK Oskarshamn",
+      "sport": "icehockey_sweden_allsvenskan",
+      "label": "HockeyAllsvenskan Sweden",
+      "group": "hockey",
+      "commence_time": "2026-12-02T18:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "a7a5e333b6423ac45b17b8a2fd8ccd36": {
+      "matchup": "Visby/Roma HK @ Modo Hockey",
+      "sport": "icehockey_sweden_allsvenskan",
+      "label": "HockeyAllsvenskan Sweden",
+      "group": "hockey",
+      "commence_time": "2026-12-02T18:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "c09e6eaf3ca51a56979aa68d15d05fee": {
+      "matchup": "S\u00f6dert\u00e4lje SK @ \u00d6stersunds IK",
+      "sport": "icehockey_sweden_allsvenskan",
+      "label": "HockeyAllsvenskan Sweden",
+      "group": "hockey",
+      "commence_time": "2026-12-02T18:00:00Z",
+      "game_total": null,
       "team_totals": {}
     }
   },
