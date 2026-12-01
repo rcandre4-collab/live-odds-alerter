@@ -30,8 +30,11 @@
       "label": "NCAAF",
       "group": "big",
       "commence_time": "2026-12-05T01:00:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 58.0,
+      "team_totals": {
+        "Boise State Broncos": 37.5,
+        "San Diego State Aztecs": 20.5
+      }
     },
     "7343d0c535f8836e761813fdfa88c9f1": {
       "matchup": "Wake Forest Demon Deacons @ Miami Hurricanes",
@@ -39,7 +42,2833 @@
       "label": "NCAAF",
       "group": "big",
       "commence_time": "2026-12-05T17:00:00Z",
+      "game_total": 58.5,
+      "team_totals": {
+        "Miami Hurricanes": 30.5,
+        "Wake Forest Demon Deacons": 27.5
+      }
+    },
+    "06e52a676b516186989e3b181a37c8a7": {
+      "matchup": "Kansas City Chiefs @ Los Angeles Rams",
+      "sport": "americanfootball_nfl",
+      "label": "NFL",
+      "group": "big",
+      "commence_time": "2026-12-04T01:15:00Z",
+      "game_total": 43.5,
+      "team_totals": {
+        "Kansas City Chiefs": 22.5,
+        "Los Angeles Rams": 20.5
+      }
+    },
+    "c94419ba8fb818fc36a5b21b526aab75": {
+      "matchup": "Detroit Lions @ Atlanta Falcons",
+      "sport": "americanfootball_nfl",
+      "label": "NFL",
+      "group": "big",
+      "commence_time": "2026-12-06T18:00:00Z",
+      "game_total": 52.5,
+      "team_totals": {
+        "Atlanta Falcons": 23.5,
+        "Detroit Lions": 28.5
+      }
+    },
+    "0236f9aa68d65ea03bd1ca025b749c20": {
+      "matchup": "Jacksonville Jaguars @ Chicago Bears",
+      "sport": "americanfootball_nfl",
+      "label": "NFL",
+      "group": "big",
+      "commence_time": "2026-12-06T18:00:00Z",
+      "game_total": 48.0,
+      "team_totals": {
+        "Chicago Bears": 27.5,
+        "Jacksonville Jaguars": 22.5
+      }
+    },
+    "b447fab53534af892f98a74eae26c1c6": {
+      "matchup": "Cincinnati Bengals @ Cleveland Browns",
+      "sport": "americanfootball_nfl",
+      "label": "NFL",
+      "group": "big",
+      "commence_time": "2026-12-06T18:00:00Z",
+      "game_total": 42.0,
+      "team_totals": {
+        "Cincinnati Bengals": 25.5,
+        "Cleveland Browns": 16.5
+      }
+    },
+    "9a55467e1cd6310ae2af20d8154612e1": {
+      "matchup": "Miami Dolphins @ Denver Broncos",
+      "sport": "americanfootball_nfl",
+      "label": "NFL",
+      "group": "big",
+      "commence_time": "2026-12-06T18:00:00Z",
+      "game_total": 36.5,
+      "team_totals": {
+        "Denver Broncos": 27.5,
+        "Miami Dolphins": 10.5
+      }
+    },
+    "1ccb61b811b7aae4270df22a67e6459f": {
+      "matchup": "Green Bay Packers @ New Orleans Saints",
+      "sport": "americanfootball_nfl",
+      "label": "NFL",
+      "group": "big",
+      "commence_time": "2026-12-06T18:00:00Z",
+      "game_total": 44.0,
+      "team_totals": {
+        "Green Bay Packers": 26.5,
+        "New Orleans Saints": 19.5
+      }
+    },
+    "f8a92363386bd337975650879086cca6": {
+      "matchup": "Los Angeles Chargers @ Tampa Bay Buccaneers",
+      "sport": "americanfootball_nfl",
+      "label": "NFL",
+      "group": "big",
+      "commence_time": "2026-12-06T18:00:00Z",
       "game_total": null,
+      "team_totals": {}
+    },
+    "a5495c3360b3bb13da76ba23a675c9ef": {
+      "matchup": "San Francisco 49ers @ New York Giants",
+      "sport": "americanfootball_nfl",
+      "label": "NFL",
+      "group": "big",
+      "commence_time": "2026-12-06T18:00:00Z",
+      "game_total": 46.0,
+      "team_totals": {
+        "New York Giants": 19.5,
+        "San Francisco 49ers": 26.5
+      }
+    },
+    "ae3429e95ee704c7fd001cade20072d0": {
+      "matchup": "Washington Commanders @ Tennessee Titans",
+      "sport": "americanfootball_nfl",
+      "label": "NFL",
+      "group": "big",
+      "commence_time": "2026-12-06T18:00:00Z",
+      "game_total": 48.5,
+      "team_totals": {
+        "Tennessee Titans": 21.5,
+        "Washington Commanders": 27.5
+      }
+    },
+    "f4897f48a5351881280f7598bd826408": {
+      "matchup": "Philadelphia Eagles @ Arizona Cardinals",
+      "sport": "americanfootball_nfl",
+      "label": "NFL",
+      "group": "big",
+      "commence_time": "2026-12-06T21:05:00Z",
+      "game_total": 38.0,
+      "team_totals": {
+        "Arizona Cardinals": 17.5,
+        "Philadelphia Eagles": 20.5
+      }
+    },
+    "4116dbff75ab7957b69c2152f204b74d": {
+      "matchup": "Buffalo Bills @ New England Patriots",
+      "sport": "americanfootball_nfl",
+      "label": "NFL",
+      "group": "big",
+      "commence_time": "2026-12-06T21:25:00Z",
+      "game_total": 43.5,
+      "team_totals": {
+        "Buffalo Bills": 27.5,
+        "New England Patriots": 16.5
+      }
+    },
+    "c186c605febd6370b292469c9151cfb3": {
+      "matchup": "Carolina Panthers @ Minnesota Vikings",
+      "sport": "americanfootball_nfl",
+      "label": "NFL",
+      "group": "big",
+      "commence_time": "2026-12-06T21:25:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "26bf8e165d2d273ed0772a355f07ab16": {
+      "matchup": "Houston Texans @ Pittsburgh Steelers",
+      "sport": "americanfootball_nfl",
+      "label": "NFL",
+      "group": "big",
+      "commence_time": "2026-12-07T01:20:00Z",
+      "game_total": 41.0,
+      "team_totals": {
+        "Houston Texans": 22.5,
+        "Pittsburgh Steelers": 19.5
+      }
+    },
+    "0db4646c964ecdff19957373fe707546": {
+      "matchup": "Dallas Cowboys @ Seattle Seahawks",
+      "sport": "americanfootball_nfl",
+      "label": "NFL",
+      "group": "big",
+      "commence_time": "2026-12-08T01:15:00Z",
+      "game_total": 51.5,
+      "team_totals": {
+        "Dallas Cowboys": 22.5,
+        "Seattle Seahawks": 29.5
+      }
+    },
+    "b1917ee07022b77bfd3b3d8be9123f28": {
+      "matchup": "Jacksonville State Gamecocks @ Liberty Flames",
+      "sport": "americanfootball_ncaaf",
+      "label": "NCAAF",
+      "group": "big",
+      "commence_time": "2026-12-04T23:00:00Z",
+      "game_total": 52.0,
+      "team_totals": {
+        "Jacksonville State Gamecocks": 18.5,
+        "Liberty Flames": 33.5
+      }
+    },
+    "948338a4774b4264af4f2c4b4d603099": {
+      "matchup": "Louisiana Tech Bulldogs @ Georgia Southern Eagles",
+      "sport": "americanfootball_ncaaf",
+      "label": "NCAAF",
+      "group": "big",
+      "commence_time": "2026-12-05T00:00:00Z",
+      "game_total": 51.5,
+      "team_totals": {
+        "Georgia Southern Eagles": 27.5,
+        "Louisiana Tech Bulldogs": 23.5
+      }
+    },
+    "f88bd531ffad85e814601239984360c9": {
+      "matchup": "Texas Tech Red Raiders @ Utah Utes",
+      "sport": "americanfootball_ncaaf",
+      "label": "NCAAF",
+      "group": "big",
+      "commence_time": "2026-12-05T01:00:00Z",
+      "game_total": 61.5,
+      "team_totals": {
+        "Texas Tech Red Raiders": 29.5,
+        "Utah Utes": 31.5
+      }
+    },
+    "30ee5ae0bc59c273c7af14e8d87d3e05": {
+      "matchup": "North Dakota State Bison @ New Mexico Lobos",
+      "sport": "americanfootball_ncaaf",
+      "label": "NCAAF",
+      "group": "big",
+      "commence_time": "2026-12-05T02:00:00Z",
+      "game_total": 40.0,
+      "team_totals": {
+        "New Mexico Lobos": 23.5,
+        "North Dakota State Bison": 16.5
+      }
+    },
+    "b068208fbe9e48086225135cd7490938": {
+      "matchup": "Toledo Rockets @ Buffalo Bulls",
+      "sport": "americanfootball_ncaaf",
+      "label": "NCAAF",
+      "group": "big",
+      "commence_time": "2026-12-05T17:00:00Z",
+      "game_total": 50.0,
+      "team_totals": {
+        "Buffalo Bulls": 20.5,
+        "Toledo Rockets": 29.5
+      }
+    },
+    "10779f897a0eba5e7c3d5805ba179cdf": {
+      "matchup": "Texas Longhorns @ Georgia Bulldogs",
+      "sport": "americanfootball_ncaaf",
+      "label": "NCAAF",
+      "group": "big",
+      "commence_time": "2026-12-05T21:00:00Z",
+      "game_total": 44.5,
+      "team_totals": {
+        "Georgia Bulldogs": 27.5,
+        "Texas Longhorns": 16.5
+      }
+    },
+    "95fd102b4a525d900e4ef4991a705bba": {
+      "matchup": "UCLA Bruins @ Indiana Hoosiers",
+      "sport": "americanfootball_ncaaf",
+      "label": "NCAAF",
+      "group": "big",
+      "commence_time": "2026-12-06T01:00:00Z",
+      "game_total": 38.0,
+      "team_totals": {
+        "Indiana Hoosiers": 26.5,
+        "UCLA Bruins": 12.5
+      }
+    },
+    "12e7bc89aa0d4e8b7670d859e27b4aa2": {
+      "matchup": "North Texas Mean Green @ UTSA Roadrunners",
+      "sport": "americanfootball_ncaaf",
+      "label": "NCAAF",
+      "group": "big",
+      "commence_time": "2026-12-06T01:00:00Z",
+      "game_total": 53.0,
+      "team_totals": {
+        "North Texas Mean Green": 21.5,
+        "UTSA Roadrunners": 30.5
+      }
+    },
+    "ea19c798fc1f9c5f8c38a3a60be9448f": {
+      "matchup": "Navy Midshipmen @ Army Black Knights",
+      "sport": "americanfootball_ncaaf",
+      "label": "NCAAF",
+      "group": "big",
+      "commence_time": "2026-12-12T20:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "eb6f5b9fd456d8726a952eb835794c7d": {
+      "matchup": "North Dakota Fighting Hawks @ Mercer Bears",
+      "sport": "americanfootball_ncaaf_fcs",
+      "label": "NCAAF FCS",
+      "group": "big",
+      "commence_time": "2026-12-05T17:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "0d0ca6ac489c884b69a98f283819f535": {
+      "matchup": "Harvard Crimson @ Montana State Bobcats",
+      "sport": "americanfootball_ncaaf_fcs",
+      "label": "NCAAF FCS",
+      "group": "big",
+      "commence_time": "2026-12-05T17:01:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "54f8689804c13104929c7d7403c7ec91": {
+      "matchup": "Tennessee Tech Golden Eagles @ Youngstown St Penguins",
+      "sport": "americanfootball_ncaaf_fcs",
+      "label": "NCAAF FCS",
+      "group": "big",
+      "commence_time": "2026-12-05T17:01:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "44d0af2fdb95f24f6c2f2ee88aeba17a": {
+      "matchup": "Alabama A&M Bulldogs @ Prairie View A&M Panthers",
+      "sport": "americanfootball_ncaaf_fcs",
+      "label": "NCAAF FCS",
+      "group": "big",
+      "commence_time": "2026-12-05T19:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "669cfcf836d06d538b99650b5dfd6242": {
+      "matchup": "Austin Peay Governors @ Lamar Cardinals",
+      "sport": "americanfootball_ncaaf_fcs",
+      "label": "NCAAF FCS",
+      "group": "big",
+      "commence_time": "2026-12-05T19:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "35b3bc1852194de75065b0045dea9982": {
+      "matchup": "Lehigh Mountain Hawks @ Stephen F. Austin Lumberjacks",
+      "sport": "americanfootball_ncaaf_fcs",
+      "label": "NCAAF FCS",
+      "group": "big",
+      "commence_time": "2026-12-05T19:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "7f9c524b4a1766d51bc362af62786e27": {
+      "matchup": "Weber State Wildcats @ South Dakota State Jackrabbits",
+      "sport": "americanfootball_ncaaf_fcs",
+      "label": "NCAAF FCS",
+      "group": "big",
+      "commence_time": "2026-12-05T20:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "db521a893ac00fc7027debdc0801fede": {
+      "matchup": "Montana Grizzlies @ Tarleton State Texans",
+      "sport": "americanfootball_ncaaf_fcs",
+      "label": "NCAAF FCS",
+      "group": "big",
+      "commence_time": "2026-12-05T21:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "d67da03e037863bd897fd2475204c5f2": {
+      "matchup": "Northern Arizona Lumberjacks @ South Dakota Coyotes",
+      "sport": "americanfootball_ncaaf_fcs",
+      "label": "NCAAF FCS",
+      "group": "big",
+      "commence_time": "2026-12-06T03:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "6f9f1ab05990653e8c9b6dc806d9ecae": {
+      "matchup": "New Orleans Pelicans @ Sacramento Kings",
+      "sport": "basketball_nba",
+      "label": "NBA",
+      "group": "big",
+      "commence_time": "2026-12-01T03:10:00Z",
+      "game_total": 230.5,
+      "team_totals": {
+        "New Orleans Pelicans": 115.5,
+        "Sacramento Kings": 114.5
+      }
+    },
+    "968478b41b6e76e76d67c222a52b2506": {
+      "matchup": "Indiana Pacers @ Cleveland Cavaliers",
+      "sport": "basketball_nba",
+      "label": "NBA",
+      "group": "big",
+      "commence_time": "2026-12-02T00:10:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "3247d10b995acdf0f33dcc9a9a41b199": {
+      "matchup": "Memphis Grizzlies @ Philadelphia 76ers",
+      "sport": "basketball_nba",
+      "label": "NBA",
+      "group": "big",
+      "commence_time": "2026-12-02T00:10:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "9624072633d6831ccec878409de3e7f8": {
+      "matchup": "Atlanta Hawks @ Miami Heat",
+      "sport": "basketball_nba",
+      "label": "NBA",
+      "group": "big",
+      "commence_time": "2026-12-02T00:40:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "0afc051c7af2551d2155356da71536b6": {
+      "matchup": "New York Knicks @ Chicago Bulls",
+      "sport": "basketball_nba",
+      "label": "NBA",
+      "group": "big",
+      "commence_time": "2026-12-02T01:10:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "9a5909940102f54ed4492ad19236373b": {
+      "matchup": "Philadelphia 76ers @ Atlanta Hawks",
+      "sport": "basketball_nba",
+      "label": "NBA",
+      "group": "big",
+      "commence_time": "2026-12-05T00:10:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "efc7c7c4a8de1f77ebb8ecd5d7282038": {
+      "matchup": "San Antonio Spurs @ Dallas Mavericks",
+      "sport": "basketball_nba",
+      "label": "NBA",
+      "group": "big",
+      "commence_time": "2026-12-05T02:40:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "660e53501179ad96e6e960f9b259529e": {
+      "matchup": "Boston Celtics @ Detroit Pistons",
+      "sport": "basketball_nba",
+      "label": "NBA",
+      "group": "big",
+      "commence_time": "2026-12-06T00:40:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "c831f17ecf92e2899770e70dd077daad": {
+      "matchup": "Memphis Grizzlies @ Portland Trail Blazers",
+      "sport": "basketball_nba",
+      "label": "NBA",
+      "group": "big",
+      "commence_time": "2026-12-06T03:10:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "2b9cd2893cf06949a060f703e3140449": {
+      "matchup": "Montana Grizzlies @ Arizona St Sun Devils",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-01T02:00:00Z",
+      "game_total": 142.5,
+      "team_totals": {
+        "Arizona St Sun Devils": 81.5,
+        "Montana Grizzlies": 59.5
+      }
+    },
+    "0a6251bbd1c02694ce071d2784338bbb": {
+      "matchup": "Southern Indiana Screaming Eagles @ West Georgia Wolves",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-01T16:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "51d22203600b070da50c4e4e3eb46d2c": {
+      "matchup": "Boston College Eagles @ Georgia Bulldogs",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-01T22:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "061b766259ea84d85e1d2c1363399d25": {
+      "matchup": "UNC Greensboro Spartans @ VMI Keydets",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-01T23:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "13fd77bc8944f944f2195a3c98442bfa": {
+      "matchup": "Columbia Lions @ St. John's Red Storm",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-01T23:30:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "bd0a8ca48eca30910c28857cb55b484a": {
+      "matchup": "Villanova Wildcats @ Temple Owls",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-01T23:30:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "e7c2bb99add7e05e7c2e8cf67f12490f": {
+      "matchup": "Alabama A&M Bulldogs @ Chattanooga Mocs",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "4f5e9a330a1c3e28b2ff8c08fb327d08": {
+      "matchup": "Albany Great Danes @ Penn State Nittany Lions",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "927a5a0cdf61f34a6c315350a7d0a534": {
+      "matchup": "Arkansas-Little Rock Trojans @ Jacksonville St Gamecocks",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "c6bdb938cad2673ad6b7259f2b775cc4": {
+      "matchup": "Auburn Tigers @ Clemson Tigers",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "ae150e852af304afadad3c6755baec1a": {
+      "matchup": "Boston Univ. Terriers @ Fordham Rams",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "346d590d183d18f9374a32640d2accef": {
+      "matchup": "Brown Bears @ Rhode Island Rams",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "cdcd33d08f6e250c73b3b7250b031a0f": {
+      "matchup": "The Citadel Bulldogs @ Charleston Southern Buccaneers",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "344367b3e8a66615c9965b38e6b17f70": {
+      "matchup": "Drexel Dragons @ Old Dominion Monarchs",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "62757b550754233583d0b4ee5070aeec": {
+      "matchup": "Richmond Spiders @ East Carolina Pirates",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "b0377bc563803c081aaf332f10cf2ed4": {
+      "matchup": "Florida St Seminoles @ Tennessee Volunteers",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "9f34736df6494f13aa3a928ebb1494fc": {
+      "matchup": "Furman Paladins @ Troy Trojans",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "45bccbfc691a16662d89655443e9980a": {
+      "matchup": "SE Louisiana Lions @ GW Revolutionaries",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "999cf0770508e2d9d0ca73b9573a1e82": {
+      "matchup": "Mercer Bears @ Georgia St Panthers",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "78673a1c273e111fe058187b81c95201": {
+      "matchup": "Iowa Hawkeyes @ Purdue Boilermakers",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "f6e78da5e4040da7af412274d1eb3792": {
+      "matchup": "Jacksonville Dolphins @ UCF Knights",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "19af73ed46e49ec07ac1e25fc7df3b77": {
+      "matchup": "Wofford Terriers @ La Salle Explorers",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "4fac86247a1d456d78effd106a65c4c9": {
+      "matchup": "Mercyhurst Lakers @ West Virginia Mountaineers",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "653323096c9c830aceaab69a8544a210": {
+      "matchup": "Miss Valley St Delta Devils @ Michigan Wolverines",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "21de26383cbc54bee556f3def1b5510c": {
+      "matchup": "Pittsburgh Panthers @ Missouri Tigers",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "cdb47ae35e9e1db46b6fa73c0b5df89e": {
+      "matchup": "South Carolina Gamecocks @ NC State Wolfpack",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "06665a24a3abf3f2bafc432da69dc675": {
+      "matchup": "Stonehill Skyhawks @ Providence Friars",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "08328e5fc30175eb66300e107532bf19": {
+      "matchup": "Arkansas Razorbacks @ North Carolina Tar Heels",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T00:30:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "0010231d68508d3fd82deee4974d91d4": {
+      "matchup": "Belmont Bruins @ Western Kentucky Hilltoppers",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T00:30:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "718b2ae9548204e07b7a2d704bb2acf3": {
+      "matchup": "New Haven Chargers @ Delaware St Hornets",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T00:30:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "94156a132d851e5be25401a16de60263": {
+      "matchup": "Wagner Seahawks @ Marquette Golden Eagles",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T00:30:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "926b33998d1018cddf5938069c6f47d5": {
+      "matchup": "Tennessee Tech Golden Eagles @ Middle Tennessee Blue Raiders",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T00:30:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "72719a69c8038d00d959990c8c1d82a9": {
+      "matchup": "Pepperdine Waves @ Abilene Christian Wildcats",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T01:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "2ffe3257cb4d006d7b80aca263dcbedf": {
+      "matchup": "Alcorn St Braves @ Iowa State Cyclones",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T01:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "e91bba954f12d9880658ed930d3190c1": {
+      "matchup": "North Alabama Lions @ DePaul Blue Demons",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T01:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "ff6081051b24d5a50ff4585f1f04b297": {
+      "matchup": "Rutgers Scarlet Knights @ Indiana Hoosiers",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T01:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "c928e6ffae6a31475999de545a6bfeec": {
+      "matchup": "Northern Iowa Panthers @ Kansas Jayhawks",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T01:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "e8fff6ebc817246d6079747978928388": {
+      "matchup": "Stephen F. Austin Lumberjacks @ SMU Mustangs",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T01:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "bacd43bb65633e70b5f4608860995daa": {
+      "matchup": "Denver Pioneers @ Air Force Falcons",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T02:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "9d373f87bc4772503dc041310e2d5ca4": {
+      "matchup": "New Orleans Privateers @ Arizona Wildcats",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T02:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "59e5d96a0b390b2e0ee539327347a2cb": {
+      "matchup": "UTEP Miners @ Colorado Buffaloes",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T02:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "36729573a8fa9bea01f15122ed48bfb4": {
+      "matchup": "UT-Arlington Mavericks @ Colorado St Rams",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T02:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "13df3ab81f93cc521483b3235e689c15": {
+      "matchup": "Wake Forest Demon Deacons @ LSU Tigers",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T02:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "a702871044b7b4ff1a16b326e64c4de8": {
+      "matchup": "Texas Longhorns @ Louisville Cardinals",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T02:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "4cbd112fa1a3d3c8ff25496ea1d3d878": {
+      "matchup": "Wisconsin Badgers @ Northwestern Wildcats",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T02:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "78065557ff13ff5a157752feff11add5": {
+      "matchup": "Syracuse Orange @ Oklahoma Sooners",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T02:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "25cdb8b6eab9ab98c640237d460939ba": {
+      "matchup": "Ole Miss Rebels @ Virginia Tech Hokies",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T02:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "5cec71a3b1047e2820ad4b788c0ff711": {
+      "matchup": "Portland Pilots @ UC Davis Aggies",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T02:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "4637c08fac960e514089e8dce0ebaac3": {
+      "matchup": "Duke Blue Devils @ Florida Gators",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T02:30:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "a9496b6a6ab4c16821a17a7740b46e85": {
+      "matchup": "Hawai'i Rainbow Warriors @ San Diego Toreros",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T02:30:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "96373e5c4048fba07b992ad29646ee87": {
+      "matchup": "Hofstra Pride @ Saint Mary's Gaels",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T02:30:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "c997288951258e29128dd17b3d38801e": {
+      "matchup": "Norfolk St Spartans @ Seattle Redhawks",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T03:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "6109ba6156a70a274f6c68c981a89663": {
+      "matchup": "Oregon Ducks @ UCLA Bruins",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T03:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "120fc94554e50c8a69e40fc70338d29d": {
+      "matchup": "Valencia Basket @ Anadolu Efes",
+      "sport": "basketball_euroleague",
+      "label": "EuroLeague",
+      "group": "big",
+      "commence_time": "2026-12-03T17:30:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "00b8c7596dd7b18c072df1738fde833d": {
+      "matchup": "KK Crvena zvezda @ Fenerbahce SK",
+      "sport": "basketball_euroleague",
+      "label": "EuroLeague",
+      "group": "big",
+      "commence_time": "2026-12-03T17:45:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "cf4c707a81b0eb33eadb7432a6dea13c": {
+      "matchup": "Pallacanestro Olimpia Milano @ Hapoel Tel Aviv",
+      "sport": "basketball_euroleague",
+      "label": "EuroLeague",
+      "group": "big",
+      "commence_time": "2026-12-03T18:45:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "d896b28c29cd81f60519041d67cd1361": {
+      "matchup": "Paris Basketball @ FC Bayern M\u00fcnchen",
+      "sport": "basketball_euroleague",
+      "label": "EuroLeague",
+      "group": "big",
+      "commence_time": "2026-12-03T19:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "9fdd609365f95acc1e8ef70d8826f910": {
+      "matchup": "FC Barcelona B\u00e0squet @ Real Madrid",
+      "sport": "basketball_euroleague",
+      "label": "EuroLeague",
+      "group": "big",
+      "commence_time": "2026-12-03T19:45:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "1541d25fb5afda8a9ce685cb59af2ac6": {
+      "matchup": "KK Partizan NIS @ Virtus Segafredo Bologna",
+      "sport": "basketball_euroleague",
+      "label": "EuroLeague",
+      "group": "big",
+      "commence_time": "2026-12-03T20:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "7a79498f7d917143e130d512d0521bbe": {
+      "matchup": "Maccabi Tel Aviv @ Saski Baskonia",
+      "sport": "basketball_euroleague",
+      "label": "EuroLeague",
+      "group": "big",
+      "commence_time": "2026-12-03T20:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "019d35864041ace9e783a4c6afa43b22": {
+      "matchup": "Panathinaikos @ Be\u015fikta\u015f J.K.",
+      "sport": "basketball_euroleague",
+      "label": "EuroLeague",
+      "group": "big",
+      "commence_time": "2026-12-04T17:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "0a61deda5ba5cf557f9e60fcb2241c6c": {
+      "matchup": "Dubai Basketball @ \u017dalgiris",
+      "sport": "basketball_euroleague",
+      "label": "EuroLeague",
+      "group": "big",
+      "commence_time": "2026-12-04T18:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "c806ad81afcad6c844a1b6f9e3da693d": {
+      "matchup": "ASVEL Lyon Villeurbanne @ Olympiacos",
+      "sport": "basketball_euroleague",
+      "label": "EuroLeague",
+      "group": "big",
+      "commence_time": "2026-12-04T19:15:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "c8461965697b3ed6f4dd9fd6c4811ece": {
+      "matchup": "S.E. Melbourne Phoenix @ Adelaide 36ers",
+      "sport": "basketball_nbl",
+      "label": "NBL Australia",
+      "group": "big",
+      "commence_time": "2026-12-02T08:36:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "18f7faea53bd7c34cf9fe86fdee452c6": {
+      "matchup": "Perth Wildcats @ Brisbane Bullets",
+      "sport": "basketball_nbl",
+      "label": "NBL Australia",
+      "group": "big",
+      "commence_time": "2026-12-03T09:06:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "1e7144a085f33dbfeb61f671e3a1a02c": {
+      "matchup": "Melbourne United @ New Zealand Breakers",
+      "sport": "basketball_nbl",
+      "label": "NBL Australia",
+      "group": "big",
+      "commence_time": "2026-12-04T06:36:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "41c5bb139b8fa5d66b5f1119414e8482": {
+      "matchup": "Sydney Kings @ Illawarra Hawks",
+      "sport": "basketball_nbl",
+      "label": "NBL Australia",
+      "group": "big",
+      "commence_time": "2026-12-04T08:36:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "0c0256e4976c6cc2f31e529e734f2831": {
+      "matchup": "Montr\u00e9al Canadiens @ Utah Mammoth",
+      "sport": "icehockey_nhl",
+      "label": "NHL",
+      "group": "hockey",
+      "commence_time": "2026-12-01T02:40:00Z",
+      "game_total": 6.5,
+      "team_totals": {
+        "Montr\u00e9al Canadiens": 3.5,
+        "Utah Mammoth": 2.5
+      }
+    },
+    "18f5021e317bfc92f99f41354a3004ae": {
+      "matchup": "Calgary Flames @ Detroit Red Wings",
+      "sport": "icehockey_nhl",
+      "label": "NHL",
+      "group": "hockey",
+      "commence_time": "2026-12-02T00:10:00Z",
+      "game_total": 5.5,
+      "team_totals": {
+        "Calgary Flames": 2.5,
+        "Detroit Red Wings": 3.5
+      }
+    },
+    "8cc194f857794535b569d3138dbcb2fe": {
+      "matchup": "Florida Panthers @ New York Islanders",
+      "sport": "icehockey_nhl",
+      "label": "NHL",
+      "group": "hockey",
+      "commence_time": "2026-12-02T00:10:00Z",
+      "game_total": 5.5,
+      "team_totals": {
+        "Florida Panthers": 3.5,
+        "New York Islanders": 2.5
+      }
+    },
+    "73f5b6d09294aee7eca8a4fa6e6d4edf": {
+      "matchup": "Vancouver Canucks @ Washington Capitals",
+      "sport": "icehockey_nhl",
+      "label": "NHL",
+      "group": "hockey",
+      "commence_time": "2026-12-02T00:10:00Z",
+      "game_total": 6.5,
+      "team_totals": {
+        "Vancouver Canucks": 2.5,
+        "Washington Capitals": 4.5
+      }
+    },
+    "cc139bd079840111d83d62bc353b6f46": {
+      "matchup": "San Jose Sharks @ New Jersey Devils",
+      "sport": "icehockey_nhl",
+      "label": "NHL",
+      "group": "hockey",
+      "commence_time": "2026-12-02T00:40:00Z",
+      "game_total": 6.5,
+      "team_totals": {
+        "New Jersey Devils": 3.5,
+        "San Jose Sharks": 2.5
+      }
+    },
+    "24951cb0c4ce9bbd312763a6c8752afe": {
+      "matchup": "Colorado Avalanche @ Boston Bruins",
+      "sport": "icehockey_nhl",
+      "label": "NHL",
+      "group": "hockey",
+      "commence_time": "2026-12-02T01:10:00Z",
+      "game_total": 6.0,
+      "team_totals": {
+        "Boston Bruins": 2.5,
+        "Colorado Avalanche": 3.5
+      }
+    },
+    "b2ab1be5c7d687498cac7c541dcc4d74": {
+      "matchup": "Buffalo Sabres @ Edmonton Oilers",
+      "sport": "icehockey_nhl",
+      "label": "NHL",
+      "group": "hockey",
+      "commence_time": "2026-12-02T01:10:00Z",
+      "game_total": 6.5,
+      "team_totals": {
+        "Buffalo Sabres": 2.5,
+        "Edmonton Oilers": 3.5
+      }
+    },
+    "f20ffee436df5e851cd1a97a25a087e4": {
+      "matchup": "Dallas Stars @ Seattle Kraken",
+      "sport": "icehockey_nhl",
+      "label": "NHL",
+      "group": "hockey",
+      "commence_time": "2026-12-02T02:50:00Z",
+      "game_total": 6.0,
+      "team_totals": {
+        "Dallas Stars": 3.5,
+        "Seattle Kraken": 2.5
+      }
+    },
+    "d54abe02837015c791eca34685669b40": {
+      "matchup": "Minnesota Wild @ Anaheim Ducks",
+      "sport": "icehockey_nhl",
+      "label": "NHL",
+      "group": "hockey",
+      "commence_time": "2026-12-02T03:10:00Z",
+      "game_total": 6.5,
+      "team_totals": {
+        "Anaheim Ducks": 2.5,
+        "Minnesota Wild": 3.5
+      }
+    },
+    "50ca2b6f2d713f0d49bced9241511f5c": {
+      "matchup": "Vegas Golden Knights @ Los Angeles Kings",
+      "sport": "icehockey_nhl",
+      "label": "NHL",
+      "group": "hockey",
+      "commence_time": "2026-12-02T03:10:00Z",
+      "game_total": 6.0,
+      "team_totals": {
+        "Los Angeles Kings": 2.5,
+        "Vegas Golden Knights": 3.5
+      }
+    },
+    "e1cd981ff9855ac1e750bbc8f053c683": {
+      "matchup": "Chicago Wolves @ Iowa Wild",
+      "sport": "icehockey_ahl",
+      "label": "AHL",
+      "group": "hockey",
+      "commence_time": "2026-12-02T01:00:00Z",
+      "game_total": 5.5,
+      "team_totals": {}
+    },
+    "b3dd820c24e97918a1c62c3d72160d3e": {
+      "matchup": "Texas Stars @ Milwaukee Admirals",
+      "sport": "icehockey_ahl",
+      "label": "AHL",
+      "group": "hockey",
+      "commence_time": "2026-12-02T01:00:00Z",
+      "game_total": 5.5,
+      "team_totals": {}
+    },
+    "cb5f52debb9acf251983a931c39e7ea0": {
+      "matchup": "Bakersfield Condors @ San Jose Barracuda",
+      "sport": "icehockey_ahl",
+      "label": "AHL",
+      "group": "hockey",
+      "commence_time": "2026-12-02T03:00:00Z",
+      "game_total": 5.5,
+      "team_totals": {}
+    },
+    "0e0dde6642cb6bc6664b178aa1745fff": {
+      "matchup": "San Diego Gulls @ Henderson Silver Knights",
+      "sport": "icehockey_ahl",
+      "label": "AHL",
+      "group": "hockey",
+      "commence_time": "2026-12-02T03:00:00Z",
+      "game_total": 5.5,
+      "team_totals": {}
+    },
+    "8273ea96c0564df2566e73755d9b77ec": {
+      "matchup": "W-B/Scranton Penguins @ Belleville Senators",
+      "sport": "icehockey_ahl",
+      "label": "AHL",
+      "group": "hockey",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": 5.5,
+      "team_totals": {}
+    },
+    "a9526fbfd83537e95977ef6832e503fd": {
+      "matchup": "Rochester Americans @ Cleveland Monsters",
+      "sport": "icehockey_ahl",
+      "label": "AHL",
+      "group": "hockey",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": 5.5,
+      "team_totals": {}
+    },
+    "20c83078db071a0b3cec81e8d38e1a17": {
+      "matchup": "Manitoba Moose @ Grand Rapids Griffins",
+      "sport": "icehockey_ahl",
+      "label": "AHL",
+      "group": "hockey",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": 5.5,
+      "team_totals": {}
+    },
+    "edacc243c48af0d2d3a08121d0cf9738": {
+      "matchup": "Hamilton Hammers @ Utica Comets",
+      "sport": "icehockey_ahl",
+      "label": "AHL",
+      "group": "hockey",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": 5.5,
+      "team_totals": {}
+    },
+    "461881509be1ae2ea228c8fc98498cf3": {
+      "matchup": "Toronto Marlies @ Laval Rocket",
+      "sport": "icehockey_ahl",
+      "label": "AHL",
+      "group": "hockey",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": 5.5,
+      "team_totals": {}
+    },
+    "1fac4a4352c79f986a8b46e4694503da": {
+      "matchup": "Hershey Bears @ Lehigh Valley Phantoms",
+      "sport": "icehockey_ahl",
+      "label": "AHL",
+      "group": "hockey",
+      "commence_time": "2026-12-03T00:05:00Z",
+      "game_total": 5.5,
+      "team_totals": {}
+    },
+    "2e58ab9bd0828b5cb63a7266c832313e": {
+      "matchup": "Calgary Wranglers @ Ontario Reign",
+      "sport": "icehockey_ahl",
+      "label": "AHL",
+      "group": "hockey",
+      "commence_time": "2026-12-03T03:00:00Z",
+      "game_total": 5.5,
+      "team_totals": {}
+    },
+    "82d1f3253495c606af21fe2da43804cb": {
+      "matchup": "Tucson Roadrunners @ Coachella Valley Firebirds",
+      "sport": "icehockey_ahl",
+      "label": "AHL",
+      "group": "hockey",
+      "commence_time": "2026-12-03T03:00:00Z",
+      "game_total": 5.5,
+      "team_totals": {}
+    },
+    "e4cdb4fd2632058e3854152aa3b80b89": {
+      "matchup": "HPK @ Jukurit",
+      "sport": "icehockey_liiga",
+      "label": "Liiga Finland",
+      "group": "hockey",
+      "commence_time": "2026-12-01T16:30:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "711920a3e26339082c9c9daad203ae80": {
+      "matchup": "K\u00e4rp\u00e4t @ Ilves",
+      "sport": "icehockey_liiga",
+      "label": "Liiga Finland",
+      "group": "hockey",
+      "commence_time": "2026-12-02T16:30:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "5ae36c6a2b583cdad6cfb02ac89b7ca1": {
+      "matchup": "JYP @ \u00c4ss\u00e4t",
+      "sport": "icehockey_liiga",
+      "label": "Liiga Finland",
+      "group": "hockey",
+      "commence_time": "2026-12-02T16:30:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "fe353e9b724c11f04cb1d7c10b40324d": {
+      "matchup": "Sport @ Jokerit",
+      "sport": "icehockey_liiga",
+      "label": "Liiga Finland",
+      "group": "hockey",
+      "commence_time": "2026-12-02T16:30:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "3de5438d837e779b67ca652b8879a77d": {
+      "matchup": "SaiPa @ Kiekko-Espoo",
+      "sport": "icehockey_liiga",
+      "label": "Liiga Finland",
+      "group": "hockey",
+      "commence_time": "2026-12-02T16:30:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "2e9d7d2b263efa80a2b980c8817c82dc": {
+      "matchup": "Lukko @ KooKoo",
+      "sport": "icehockey_liiga",
+      "label": "Liiga Finland",
+      "group": "hockey",
+      "commence_time": "2026-12-02T16:30:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "72e2c0451ffd1c97bcf86e45363ca1d0": {
+      "matchup": "TPS @ Pelicans",
+      "sport": "icehockey_liiga",
+      "label": "Liiga Finland",
+      "group": "hockey",
+      "commence_time": "2026-12-02T16:30:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "41b607de0fa8472700c46520d3859928": {
+      "matchup": "Bryn\u00e4s IF @ Malm\u00f6 Redhawks",
+      "sport": "icehockey_sweden_hockey_league",
+      "label": "SHL Sweden",
+      "group": "hockey",
+      "commence_time": "2026-12-03T18:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "fcb4d44c4cb420f6069bea9ee9541b6b": {
+      "matchup": "Djurg\u00e5rdens IF @ IF Bj\u00f6rkl\u00f6ven",
+      "sport": "icehockey_sweden_hockey_league",
+      "label": "SHL Sweden",
+      "group": "hockey",
+      "commence_time": "2026-12-03T18:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "073063ebe4a8a364affa04f8d1a402c0": {
+      "matchup": "Timr\u00e5 IK @ Fr\u00f6lunda HC",
+      "sport": "icehockey_sweden_hockey_league",
+      "label": "SHL Sweden",
+      "group": "hockey",
+      "commence_time": "2026-12-03T18:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "d162a1bb254ce97c5d3133b0ecd86fdb": {
+      "matchup": "F\u00e4rjestad BK @ Link\u00f6ping HC",
+      "sport": "icehockey_sweden_hockey_league",
+      "label": "SHL Sweden",
+      "group": "hockey",
+      "commence_time": "2026-12-03T18:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "3f96c1a5d0f5b8057cb52a7c402c900b": {
+      "matchup": "Skellefte\u00e5 AIK @ HV71",
+      "sport": "icehockey_sweden_hockey_league",
+      "label": "SHL Sweden",
+      "group": "hockey",
+      "commence_time": "2026-12-03T18:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "7f259b4054d36abbd4b3788d34cd6418": {
+      "matchup": "Lule\u00e5 HF @ \u00d6rebro HK",
+      "sport": "icehockey_sweden_hockey_league",
+      "label": "SHL Sweden",
+      "group": "hockey",
+      "commence_time": "2026-12-03T18:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "4fe389e628dff5b4d16ef4ac4afb0295": {
+      "matchup": "V\u00e4xj\u00f6 Lakers @ R\u00f6gle BK",
+      "sport": "icehockey_sweden_hockey_league",
+      "label": "SHL Sweden",
+      "group": "hockey",
+      "commence_time": "2026-12-03T18:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "4e268555616b85f94cede3ec3c3f855c": {
+      "matchup": "Philadelphia Union @ New England Revolution",
+      "sport": "soccer_usa_mls",
+      "label": "MLS",
+      "group": "soccer",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "3774e9d166bf244dff3b36a77d128780": {
+      "matchup": "Los Angeles FC @ St. Louis City SC",
+      "sport": "soccer_usa_mls",
+      "label": "MLS",
+      "group": "soccer",
+      "commence_time": "2026-12-03T01:30:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "a6702828a0bbc145fc7bbe318f0896a5": {
+      "matchup": "Houston Dynamo @ San Jose Earthquakes",
+      "sport": "soccer_usa_mls",
+      "label": "MLS",
+      "group": "soccer",
+      "commence_time": "2026-12-03T03:00:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "27758f2fbeb9ab2951a5af9572fa4047": {
+      "matchup": "FC Cincinnati @ Charlotte FC",
+      "sport": "soccer_usa_mls",
+      "label": "MLS",
+      "group": "soccer",
+      "commence_time": "2026-12-06T00:00:00Z",
+      "game_total": 3.5,
+      "team_totals": {}
+    },
+    "c7aff6bfea3ca1c4b177694977831b85": {
+      "matchup": "Ipswich Town @ Coventry City",
+      "sport": "soccer_epl",
+      "label": "EPL England",
+      "group": "soccer",
+      "commence_time": "2026-12-01T20:00:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "836ad618789e171f7357649ce8e62b49": {
+      "matchup": "Crystal Palace @ Chelsea",
+      "sport": "soccer_epl",
+      "label": "EPL England",
+      "group": "soccer",
+      "commence_time": "2026-12-02T19:30:00Z",
+      "game_total": 3.25,
+      "team_totals": {}
+    },
+    "4bd9a6fe4abb6774b3e8700b3dbe8d00": {
+      "matchup": "Nottingham Forest @ Hull City",
+      "sport": "soccer_epl",
+      "label": "EPL England",
+      "group": "soccer",
+      "commence_time": "2026-12-02T19:30:00Z",
+      "game_total": 2.5,
+      "team_totals": {}
+    },
+    "10abd18165c999264777913e42c9f96c": {
+      "matchup": "Leeds United @ Manchester City",
+      "sport": "soccer_epl",
+      "label": "EPL England",
+      "group": "soccer",
+      "commence_time": "2026-12-02T19:30:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "9629fcc970336d106d144eaa25cec853": {
+      "matchup": "Sunderland @ Liverpool",
+      "sport": "soccer_epl",
+      "label": "EPL England",
+      "group": "soccer",
+      "commence_time": "2026-12-02T19:30:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "5f5235df01a384e23ff224101ff175e1": {
+      "matchup": "Arsenal @ Brentford",
+      "sport": "soccer_epl",
+      "label": "EPL England",
+      "group": "soccer",
+      "commence_time": "2026-12-02T20:15:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "2198fb9aab762e9e1c8c6af4113a1d31": {
+      "matchup": "Everton @ Aston Villa",
+      "sport": "soccer_epl",
+      "label": "EPL England",
+      "group": "soccer",
+      "commence_time": "2026-12-02T20:15:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "28546d4aefd5efb320c2d2ceee11b66d": {
+      "matchup": "Brighton and Hove Albion @ Bournemouth",
+      "sport": "soccer_epl",
+      "label": "EPL England",
+      "group": "soccer",
+      "commence_time": "2026-12-02T20:15:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "0c405290d0f977236962e55ba90c2c04": {
+      "matchup": "Manchester United @ Newcastle United",
+      "sport": "soccer_epl",
+      "label": "EPL England",
+      "group": "soccer",
+      "commence_time": "2026-12-02T20:15:00Z",
+      "game_total": 3.25,
+      "team_totals": {}
+    },
+    "0c1ccc010b185ada698661a21316696c": {
+      "matchup": "Fulham @ Tottenham Hotspur",
+      "sport": "soccer_epl",
+      "label": "EPL England",
+      "group": "soccer",
+      "commence_time": "2026-12-03T20:00:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "04d179c8e39e54b01cb2a4477a92b5f5": {
+      "matchup": "Liverpool @ Chelsea",
+      "sport": "soccer_epl",
+      "label": "EPL England",
+      "group": "soccer",
+      "commence_time": "2026-12-05T12:30:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "c1b32a69a95876364c09e6c6fbae8a18": {
+      "matchup": "Crystal Palace @ Aston Villa",
+      "sport": "soccer_epl",
+      "label": "EPL England",
+      "group": "soccer",
+      "commence_time": "2026-12-05T15:00:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "88d35821624d281c227d9e8d6aa4e2b8": {
+      "matchup": "Hull City @ Bournemouth",
+      "sport": "soccer_epl",
+      "label": "EPL England",
+      "group": "soccer",
+      "commence_time": "2026-12-05T15:00:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "fead8c029f933d58e55e0bd36236e87e": {
+      "matchup": "Coventry City @ Manchester United",
+      "sport": "soccer_epl",
+      "label": "EPL England",
+      "group": "soccer",
+      "commence_time": "2026-12-05T15:00:00Z",
+      "game_total": 3.25,
+      "team_totals": {}
+    },
+    "d9b748c2294aa4a1c25edef3545c3dc1": {
+      "matchup": "Ipswich Town @ Leeds United",
+      "sport": "soccer_epl",
+      "label": "EPL England",
+      "group": "soccer",
+      "commence_time": "2026-12-05T15:00:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "dfaf905afe62b3d0dbfe1757da362f21": {
+      "matchup": "Brighton and Hove Albion @ Nottingham Forest",
+      "sport": "soccer_epl",
+      "label": "EPL England",
+      "group": "soccer",
+      "commence_time": "2026-12-05T17:30:00Z",
+      "game_total": 2.5,
+      "team_totals": {}
+    },
+    "0914c4bf6d6a0d17ddd946b34b4e8912": {
+      "matchup": "Manchester City @ Brentford",
+      "sport": "soccer_epl",
+      "label": "EPL England",
+      "group": "soccer",
+      "commence_time": "2026-12-05T20:00:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "b8725d38e30dcd0b3f19e689a65387d9": {
+      "matchup": "Fulham @ Everton",
+      "sport": "soccer_epl",
+      "label": "EPL England",
+      "group": "soccer",
+      "commence_time": "2026-12-06T14:00:00Z",
+      "game_total": 2.5,
+      "team_totals": {}
+    },
+    "e6ead961d2200d2a81bb31c2e3e4b09b": {
+      "matchup": "Sunderland @ Newcastle United",
+      "sport": "soccer_epl",
+      "label": "EPL England",
+      "group": "soccer",
+      "commence_time": "2026-12-06T14:00:00Z",
+      "game_total": 2.5,
+      "team_totals": {}
+    },
+    "cd691e8b28d5b604d02299341205b52c": {
+      "matchup": "Arsenal @ Tottenham Hotspur",
+      "sport": "soccer_epl",
+      "label": "EPL England",
+      "group": "soccer",
+      "commence_time": "2026-12-06T16:30:00Z",
+      "game_total": 2.5,
+      "team_totals": {}
+    },
+    "dc10f5ff4125d724e0fbfe7efe6d86aa": {
+      "matchup": "Real Madrid @ Real Sociedad",
+      "sport": "soccer_spain_la_liga",
+      "label": "La Liga Spain",
+      "group": "soccer",
+      "commence_time": "2026-12-02T18:00:00Z",
+      "game_total": 3.75,
+      "team_totals": {}
+    },
+    "b8a455b28ca30fd95640228161c7c5c5": {
+      "matchup": "Atl\u00e9tico Madrid @ Barcelona",
+      "sport": "soccer_spain_la_liga",
+      "label": "La Liga Spain",
+      "group": "soccer",
+      "commence_time": "2026-12-02T20:30:00Z",
+      "game_total": 3.75,
+      "team_totals": {}
+    },
+    "ae879dadcd548f1a496b6751b4d85bff": {
+      "matchup": "Espanyol @ Alav\u00e9s",
+      "sport": "soccer_spain_la_liga",
+      "label": "La Liga Spain",
+      "group": "soccer",
+      "commence_time": "2026-12-04T20:00:00Z",
+      "game_total": 2.25,
+      "team_totals": {}
+    },
+    "48c892928774ec33befa04f76c52cb4a": {
+      "matchup": "Deportivo La Coru\u00f1a @ Real Racing Club de Santander",
+      "sport": "soccer_spain_la_liga",
+      "label": "La Liga Spain",
+      "group": "soccer",
+      "commence_time": "2026-12-05T13:00:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "188e30796d25595e117480df1cfb19b8": {
+      "matchup": "Levante @ Rayo Vallecano",
+      "sport": "soccer_spain_la_liga",
+      "label": "La Liga Spain",
+      "group": "soccer",
+      "commence_time": "2026-12-05T15:15:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "378d4432ce400c83859123281c1189de": {
+      "matchup": "Real Sociedad @ Villarreal",
+      "sport": "soccer_spain_la_liga",
+      "label": "La Liga Spain",
+      "group": "soccer",
+      "commence_time": "2026-12-05T17:30:00Z",
+      "game_total": 3.25,
+      "team_totals": {}
+    },
+    "a6378d2226c38068085412dcfe6ed2c9": {
+      "matchup": "Celta Vigo @ Barcelona",
+      "sport": "soccer_spain_la_liga",
+      "label": "La Liga Spain",
+      "group": "soccer",
+      "commence_time": "2026-12-05T20:00:00Z",
+      "game_total": 4.25,
+      "team_totals": {}
+    },
+    "b3ecf4f05571a5c613459857c9b3f7b0": {
+      "matchup": "Elche CF @ CA Osasuna",
+      "sport": "soccer_spain_la_liga",
+      "label": "La Liga Spain",
+      "group": "soccer",
+      "commence_time": "2026-12-06T13:00:00Z",
+      "game_total": 2.5,
+      "team_totals": {}
+    },
+    "59e9722830fbf906910c1526eddf110c": {
+      "matchup": "Real Madrid @ Athletic Bilbao",
+      "sport": "soccer_spain_la_liga",
+      "label": "La Liga Spain",
+      "group": "soccer",
+      "commence_time": "2026-12-06T15:15:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "93deed2cc6f80d75270abbb13437c51c": {
+      "matchup": "Valencia @ Getafe",
+      "sport": "soccer_spain_la_liga",
+      "label": "La Liga Spain",
+      "group": "soccer",
+      "commence_time": "2026-12-06T17:30:00Z",
+      "game_total": 2.0,
+      "team_totals": {}
+    },
+    "24d5861f7f820bd4e070deaaa063fac9": {
+      "matchup": "Real Betis @ Atl\u00e9tico Madrid",
+      "sport": "soccer_spain_la_liga",
+      "label": "La Liga Spain",
+      "group": "soccer",
+      "commence_time": "2026-12-06T20:00:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "dce7c3c907eb304c1884dc9f87ecda2f": {
+      "matchup": "M\u00e1laga @ Sevilla",
+      "sport": "soccer_spain_la_liga",
+      "label": "La Liga Spain",
+      "group": "soccer",
+      "commence_time": "2026-12-07T20:00:00Z",
+      "game_total": 2.5,
+      "team_totals": {}
+    },
+    "47bfe91f9fbf172b58a05ba2416f2f32": {
+      "matchup": "Sevilla @ Elche CF",
+      "sport": "soccer_spain_la_liga",
+      "label": "La Liga Spain",
+      "group": "soccer",
+      "commence_time": "2026-12-11T20:00:00Z",
+      "game_total": 2.5,
+      "team_totals": {}
+    },
+    "1f5686124b17d6802d5f8ed5cbbfa1b1": {
+      "matchup": "Alav\u00e9s @ Levante",
+      "sport": "soccer_spain_la_liga",
+      "label": "La Liga Spain",
+      "group": "soccer",
+      "commence_time": "2026-12-12T13:00:00Z",
+      "game_total": 2.5,
+      "team_totals": {}
+    },
+    "b98705db1a69c7166527803c3fb333fb": {
+      "matchup": "Rayo Vallecano @ Villarreal",
+      "sport": "soccer_spain_la_liga",
+      "label": "La Liga Spain",
+      "group": "soccer",
+      "commence_time": "2026-12-12T15:15:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "a0779dbc294bff027431b9ab20c1ef45": {
+      "matchup": "Barcelona @ M\u00e1laga",
+      "sport": "soccer_spain_la_liga",
+      "label": "La Liga Spain",
+      "group": "soccer",
+      "commence_time": "2026-12-12T17:30:00Z",
+      "game_total": 4.25,
+      "team_totals": {}
+    },
+    "52a005e23716872fc40b6471bdfcc80f": {
+      "matchup": "Real Racing Club de Santander @ Real Betis",
+      "sport": "soccer_spain_la_liga",
+      "label": "La Liga Spain",
+      "group": "soccer",
+      "commence_time": "2026-12-12T20:00:00Z",
+      "game_total": 3.75,
+      "team_totals": {}
+    },
+    "6bcb14fbbc5d27f1c5554eacb02fb46e": {
+      "matchup": "Valencia @ Atl\u00e9tico Madrid",
+      "sport": "soccer_spain_la_liga",
+      "label": "La Liga Spain",
+      "group": "soccer",
+      "commence_time": "2026-12-13T13:00:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "fa2083aa036ed501e5e8290041f38046": {
+      "matchup": "Athletic Bilbao @ Deportivo La Coru\u00f1a",
+      "sport": "soccer_spain_la_liga",
+      "label": "La Liga Spain",
+      "group": "soccer",
+      "commence_time": "2026-12-13T15:15:00Z",
+      "game_total": 2.5,
+      "team_totals": {}
+    },
+    "b3903b03cf419718be3c7cdb35cc803d": {
+      "matchup": "Getafe @ Real Sociedad",
+      "sport": "soccer_spain_la_liga",
+      "label": "La Liga Spain",
+      "group": "soccer",
+      "commence_time": "2026-12-13T17:30:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "b0e098cb07f4916a905fbc0863b15492": {
+      "matchup": "CA Osasuna @ Real Madrid",
+      "sport": "soccer_spain_la_liga",
+      "label": "La Liga Spain",
+      "group": "soccer",
+      "commence_time": "2026-12-13T20:00:00Z",
+      "game_total": 3.75,
+      "team_totals": {}
+    },
+    "1d1a2c119065ac2e071edcbb245bed65": {
+      "matchup": "Celta Vigo @ Espanyol",
+      "sport": "soccer_spain_la_liga",
+      "label": "La Liga Spain",
+      "group": "soccer",
+      "commence_time": "2026-12-14T20:00:00Z",
+      "game_total": 2.25,
+      "team_totals": {}
+    },
+    "7a3763ed676aa657abff78f841bb851c": {
+      "matchup": "AS Roma @ Bologna",
+      "sport": "soccer_italy_serie_a",
+      "label": "Serie A Italy",
+      "group": "soccer",
+      "commence_time": "2026-12-04T19:45:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "a57d8cacc423d2a63545b240790dcdba": {
+      "matchup": "Como @ Monza",
+      "sport": "soccer_italy_serie_a",
+      "label": "Serie A Italy",
+      "group": "soccer",
+      "commence_time": "2026-12-05T14:00:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "11e1b8546651036ec5c70eb8e91bb622": {
+      "matchup": "Inter Milan @ Frosinone",
+      "sport": "soccer_italy_serie_a",
+      "label": "Serie A Italy",
+      "group": "soccer",
+      "commence_time": "2026-12-05T17:00:00Z",
+      "game_total": 4.0,
+      "team_totals": {}
+    },
+    "7d32e6e9bbd769e7d505467971c4d7ca": {
+      "matchup": "Lecce @ Napoli",
+      "sport": "soccer_italy_serie_a",
+      "label": "Serie A Italy",
+      "group": "soccer",
+      "commence_time": "2026-12-05T19:45:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "388c70bbc3bc49af4a2245b4caebd730": {
+      "matchup": "Torino @ Genoa",
+      "sport": "soccer_italy_serie_a",
+      "label": "Serie A Italy",
+      "group": "soccer",
+      "commence_time": "2026-12-06T11:30:00Z",
+      "game_total": 2.25,
+      "team_totals": {}
+    },
+    "7b643abf36a551631acaae1f1a8e01f6": {
+      "matchup": "Atalanta BC @ Lazio",
+      "sport": "soccer_italy_serie_a",
+      "label": "Serie A Italy",
+      "group": "soccer",
+      "commence_time": "2026-12-06T14:00:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "7c5bfc26c8bcf7406d9ef8aa7dda19f1": {
+      "matchup": "Udinese @ Juventus",
+      "sport": "soccer_italy_serie_a",
+      "label": "Serie A Italy",
+      "group": "soccer",
+      "commence_time": "2026-12-06T17:00:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "c392b1fa1b32963c5daf3a415a0dfc2a": {
+      "matchup": "Parma @ AC Milan",
+      "sport": "soccer_italy_serie_a",
+      "label": "Serie A Italy",
+      "group": "soccer",
+      "commence_time": "2026-12-06T19:45:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "b179b898dfd55412a2e75dfe42752adc": {
+      "matchup": "Sassuolo @ Venezia",
+      "sport": "soccer_italy_serie_a",
+      "label": "Serie A Italy",
+      "group": "soccer",
+      "commence_time": "2026-12-07T17:30:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "e14f8c52d44db0f33abb0c108145fb09": {
+      "matchup": "Cagliari @ Fiorentina",
+      "sport": "soccer_italy_serie_a",
+      "label": "Serie A Italy",
+      "group": "soccer",
+      "commence_time": "2026-12-07T19:45:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "1b63a3566be0565c98f62582f98a34e3": {
+      "matchup": "Frosinone @ Udinese",
+      "sport": "soccer_italy_serie_a",
+      "label": "Serie A Italy",
+      "group": "soccer",
+      "commence_time": "2026-12-11T19:45:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "e7d99229906cb5415e41b96f3e1319bc": {
+      "matchup": "Venezia @ Cagliari",
+      "sport": "soccer_italy_serie_a",
+      "label": "Serie A Italy",
+      "group": "soccer",
+      "commence_time": "2026-12-12T14:00:00Z",
+      "game_total": 2.5,
+      "team_totals": {}
+    },
+    "56d607f7a2c1f59158ac8ebddcad0d49": {
+      "matchup": "Sassuolo @ Lecce",
+      "sport": "soccer_italy_serie_a",
+      "label": "Serie A Italy",
+      "group": "soccer",
+      "commence_time": "2026-12-12T17:00:00Z",
+      "game_total": 2.5,
+      "team_totals": {}
+    },
+    "2b8890e5bd604e0c0a81a306d2e26db5": {
+      "matchup": "Bologna @ Como",
+      "sport": "soccer_italy_serie_a",
+      "label": "Serie A Italy",
+      "group": "soccer",
+      "commence_time": "2026-12-12T19:45:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "e13b3fcbc90c658c72551d15ac24dbff": {
+      "matchup": "AS Roma @ Lazio",
+      "sport": "soccer_italy_serie_a",
+      "label": "Serie A Italy",
+      "group": "soccer",
+      "commence_time": "2026-12-13T11:30:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "a58eaac8980a07528ed33f8cca1c581b": {
+      "matchup": "Torino @ Inter Milan",
+      "sport": "soccer_italy_serie_a",
+      "label": "Serie A Italy",
+      "group": "soccer",
+      "commence_time": "2026-12-13T14:00:00Z",
+      "game_total": 3.25,
+      "team_totals": {}
+    },
+    "f6f4ca507cfce97686f1805091e6e4d2": {
+      "matchup": "Fiorentina @ Parma",
+      "sport": "soccer_italy_serie_a",
+      "label": "Serie A Italy",
+      "group": "soccer",
+      "commence_time": "2026-12-13T17:00:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "39dfae8b536841370e74bd5579c9808b": {
+      "matchup": "AC Milan @ Napoli",
+      "sport": "soccer_italy_serie_a",
+      "label": "Serie A Italy",
+      "group": "soccer",
+      "commence_time": "2026-12-13T19:45:00Z",
+      "game_total": 2.5,
+      "team_totals": {}
+    },
+    "782e788027c3b83404872cc28710d661": {
+      "matchup": "Genoa @ Atalanta BC",
+      "sport": "soccer_italy_serie_a",
+      "label": "Serie A Italy",
+      "group": "soccer",
+      "commence_time": "2026-12-14T17:30:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "69e8360e54f526b39c6a48eb5082592d": {
+      "matchup": "Monza @ Juventus",
+      "sport": "soccer_italy_serie_a",
+      "label": "Serie A Italy",
+      "group": "soccer",
+      "commence_time": "2026-12-14T19:45:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "4535d59d6670cc8342d5e6b40ce76fb4": {
+      "matchup": "SC Paderborn @ Bayern Munich",
+      "sport": "soccer_germany_bundesliga",
+      "label": "Bundesliga Germany",
+      "group": "soccer",
+      "commence_time": "2026-12-04T19:30:00Z",
+      "game_total": 4.0,
+      "team_totals": {}
+    },
+    "5089643216359c9456d425930e6c57d9": {
+      "matchup": "1. FC K\u00f6ln @ Augsburg",
+      "sport": "soccer_germany_bundesliga",
+      "label": "Bundesliga Germany",
+      "group": "soccer",
+      "commence_time": "2026-12-05T14:30:00Z",
+      "game_total": 3.25,
+      "team_totals": {}
+    },
+    "a7ef7acc0225e0ff03816f515299f248": {
+      "matchup": "Borussia Monchengladbach @ Bayer Leverkusen",
+      "sport": "soccer_germany_bundesliga",
+      "label": "Bundesliga Germany",
+      "group": "soccer",
+      "commence_time": "2026-12-05T14:30:00Z",
+      "game_total": 3.75,
+      "team_totals": {}
+    },
+    "cd71180a378c01105112f52d2764b922": {
+      "matchup": "FSV Mainz 05 @ RB Leipzig",
+      "sport": "soccer_germany_bundesliga",
+      "label": "Bundesliga Germany",
+      "group": "soccer",
+      "commence_time": "2026-12-05T14:30:00Z",
+      "game_total": 3.5,
+      "team_totals": {}
+    },
+    "08bc048e18105e5b3e41fae5d67a0500": {
+      "matchup": "Hamburger SV @ Union Berlin",
+      "sport": "soccer_germany_bundesliga",
+      "label": "Bundesliga Germany",
+      "group": "soccer",
+      "commence_time": "2026-12-05T14:30:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "2d1c66b6eb335336d2dd0739e090ed37": {
+      "matchup": "TSG Hoffenheim @ SC Freiburg",
+      "sport": "soccer_germany_bundesliga",
+      "label": "Bundesliga Germany",
+      "group": "soccer",
+      "commence_time": "2026-12-05T14:30:00Z",
+      "game_total": 3.25,
+      "team_totals": {}
+    },
+    "550c0c298df8a95f8c64eba817ec8f55": {
+      "matchup": "Werder Bremen @ Eintracht Frankfurt",
+      "sport": "soccer_germany_bundesliga",
+      "label": "Bundesliga Germany",
+      "group": "soccer",
+      "commence_time": "2026-12-05T17:30:00Z",
+      "game_total": 3.25,
+      "team_totals": {}
+    },
+    "cd4d6b19f7f06ffc538fbbb6984fb4c4": {
+      "matchup": "Borussia Dortmund @ FC Schalke 04",
+      "sport": "soccer_germany_bundesliga",
+      "label": "Bundesliga Germany",
+      "group": "soccer",
+      "commence_time": "2026-12-06T14:30:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "a1b1684ab8d51cc6692d6337106459ce": {
+      "matchup": "VfB Stuttgart @ Elversberg",
+      "sport": "soccer_germany_bundesliga",
+      "label": "Bundesliga Germany",
+      "group": "soccer",
+      "commence_time": "2026-12-06T16:30:00Z",
+      "game_total": 3.5,
+      "team_totals": {}
+    },
+    "dd58d91fd38ea068041fc37be366c5eb": {
+      "matchup": "FC Schalke 04 @ Hamburger SV",
+      "sport": "soccer_germany_bundesliga",
+      "label": "Bundesliga Germany",
+      "group": "soccer",
+      "commence_time": "2026-12-11T19:30:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "3baadc83020fffc88db62884a1069b73": {
+      "matchup": "RB Leipzig @ 1. FC K\u00f6ln",
+      "sport": "soccer_germany_bundesliga",
+      "label": "Bundesliga Germany",
+      "group": "soccer",
+      "commence_time": "2026-12-12T14:30:00Z",
+      "game_total": 3.5,
+      "team_totals": {}
+    },
+    "d8cb57580af2597eaa8fff65dce6c22f": {
+      "matchup": "Augsburg @ Borussia Dortmund",
+      "sport": "soccer_germany_bundesliga",
+      "label": "Bundesliga Germany",
+      "group": "soccer",
+      "commence_time": "2026-12-12T14:30:00Z",
+      "game_total": 3.5,
+      "team_totals": {}
+    },
+    "d99f5a9ff1888d50bbdd89c9f4ea22b2": {
+      "matchup": "Elversberg @ SC Paderborn",
+      "sport": "soccer_germany_bundesliga",
+      "label": "Bundesliga Germany",
+      "group": "soccer",
+      "commence_time": "2026-12-12T14:30:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "86f732609723b7b8d7aceda97a57073f": {
+      "matchup": "Union Berlin @ VfB Stuttgart",
+      "sport": "soccer_germany_bundesliga",
+      "label": "Bundesliga Germany",
+      "group": "soccer",
+      "commence_time": "2026-12-12T14:30:00Z",
+      "game_total": 3.5,
+      "team_totals": {}
+    },
+    "0ee7d2de961840b4b4d87dbb1ba3655f": {
+      "matchup": "Eintracht Frankfurt @ Borussia Monchengladbach",
+      "sport": "soccer_germany_bundesliga",
+      "label": "Bundesliga Germany",
+      "group": "soccer",
+      "commence_time": "2026-12-12T17:30:00Z",
+      "game_total": 3.25,
+      "team_totals": {}
+    },
+    "dba24353ff38d17b5b91f4394c6fbec9": {
+      "matchup": "SC Freiburg @ FSV Mainz 05",
+      "sport": "soccer_germany_bundesliga",
+      "label": "Bundesliga Germany",
+      "group": "soccer",
+      "commence_time": "2026-12-13T14:30:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "5f1e91629baa58dae637cf7083427401": {
+      "matchup": "Bayern Munich @ TSG Hoffenheim",
+      "sport": "soccer_germany_bundesliga",
+      "label": "Bundesliga Germany",
+      "group": "soccer",
+      "commence_time": "2026-12-13T16:30:00Z",
+      "game_total": 4.0,
+      "team_totals": {}
+    },
+    "142ab5c4e101ef1b5f5213d6d686ef2e": {
+      "matchup": "Bayer Leverkusen @ Werder Bremen",
+      "sport": "soccer_germany_bundesliga",
+      "label": "Bundesliga Germany",
+      "group": "soccer",
+      "commence_time": "2026-12-13T18:30:00Z",
+      "game_total": 3.25,
+      "team_totals": {}
+    },
+    "2d7a5b011f0c4376e6b5ecf66eb23c38": {
+      "matchup": "Paris Saint Germain @ Toulouse",
+      "sport": "soccer_france_ligue_one",
+      "label": "Ligue 1 France",
+      "group": "soccer",
+      "commence_time": "2026-12-04T19:45:00Z",
+      "game_total": 3.25,
+      "team_totals": {}
+    },
+    "0664eb46841c1e73a465bfca504b9b54": {
+      "matchup": "Auxerre @ Lille",
+      "sport": "soccer_france_ligue_one",
+      "label": "Ligue 1 France",
+      "group": "soccer",
+      "commence_time": "2026-12-05T16:15:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "2d7cee4a6e6a6632dd46f252c9e379f2": {
+      "matchup": "Angers @ AS Monaco",
+      "sport": "soccer_france_ligue_one",
+      "label": "Ligue 1 France",
+      "group": "soccer",
+      "commence_time": "2026-12-05T19:45:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "162927041eba2297840966c6f7955053": {
+      "matchup": "Le Havre @ RC Lens",
+      "sport": "soccer_france_ligue_one",
+      "label": "Ligue 1 France",
+      "group": "soccer",
+      "commence_time": "2026-12-05T19:45:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "ebe354c9e9e99226e30939d97baeca99": {
+      "matchup": "Le Mans FC @ Paris FC",
+      "sport": "soccer_france_ligue_one",
+      "label": "Ligue 1 France",
+      "group": "soccer",
+      "commence_time": "2026-12-05T19:45:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "219b1f7a6a968c14cb9777d7b994cdb9": {
+      "matchup": "Lorient @ Strasbourg",
+      "sport": "soccer_france_ligue_one",
+      "label": "Ligue 1 France",
+      "group": "soccer",
+      "commence_time": "2026-12-05T19:45:00Z",
+      "game_total": 2.5,
+      "team_totals": {}
+    },
+    "f518a80f5839eb0ed1dbb7a3a786b5ce": {
+      "matchup": "Lyon @ Troyes",
+      "sport": "soccer_france_ligue_one",
+      "label": "Ligue 1 France",
+      "group": "soccer",
+      "commence_time": "2026-12-06T14:00:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "3160c4ebce077755037d4ff63025fca5": {
+      "matchup": "Brest @ Rennes",
+      "sport": "soccer_france_ligue_one",
+      "label": "Ligue 1 France",
+      "group": "soccer",
+      "commence_time": "2026-12-06T16:15:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "2c07c0c3ca22cd045e140f4054b91323": {
+      "matchup": "Nice @ Marseille",
+      "sport": "soccer_france_ligue_one",
+      "label": "Ligue 1 France",
+      "group": "soccer",
+      "commence_time": "2026-12-06T19:45:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "04006bf5491b1c28063fcc8f2dfeda90": {
+      "matchup": "Toulouse @ Auxerre",
+      "sport": "soccer_france_ligue_one",
+      "label": "Ligue 1 France",
+      "group": "soccer",
+      "commence_time": "2026-12-11T19:45:00Z",
+      "game_total": 2.5,
+      "team_totals": {}
+    },
+    "8355d2b362515c39c6512b7ae68a9ee1": {
+      "matchup": "Paris FC @ Paris Saint Germain",
+      "sport": "soccer_france_ligue_one",
+      "label": "Ligue 1 France",
+      "group": "soccer",
+      "commence_time": "2026-12-12T16:15:00Z",
+      "game_total": 3.25,
+      "team_totals": {}
+    },
+    "937d5d2a271843f9e36240ad5adde19d": {
+      "matchup": "Strasbourg @ Angers",
+      "sport": "soccer_france_ligue_one",
+      "label": "Ligue 1 France",
+      "group": "soccer",
+      "commence_time": "2026-12-12T19:45:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "a8e014bd2e0d084e5f8aacd32f7e046f": {
+      "matchup": "Troyes @ Brest",
+      "sport": "soccer_france_ligue_one",
+      "label": "Ligue 1 France",
+      "group": "soccer",
+      "commence_time": "2026-12-12T19:45:00Z",
+      "game_total": 2.5,
+      "team_totals": {}
+    },
+    "3a0779ac46ba3e73bb7dda80861e555d": {
+      "matchup": "Le Mans FC @ Le Havre",
+      "sport": "soccer_france_ligue_one",
+      "label": "Ligue 1 France",
+      "group": "soccer",
+      "commence_time": "2026-12-12T19:45:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "bec1ad503aced23244a12656112a1292": {
+      "matchup": "RC Lens @ Nice",
+      "sport": "soccer_france_ligue_one",
+      "label": "Ligue 1 France",
+      "group": "soccer",
+      "commence_time": "2026-12-12T19:45:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "3403ebd7d24ba00a0205b0cca08611cf": {
+      "matchup": "Lille @ Lorient",
+      "sport": "soccer_france_ligue_one",
+      "label": "Ligue 1 France",
+      "group": "soccer",
+      "commence_time": "2026-12-13T14:00:00Z",
+      "game_total": 2.25,
+      "team_totals": {}
+    },
+    "1500f530acbfb0418a5b192d23c0fb31": {
+      "matchup": "AS Monaco @ Rennes",
+      "sport": "soccer_france_ligue_one",
+      "label": "Ligue 1 France",
+      "group": "soccer",
+      "commence_time": "2026-12-13T16:15:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "db66ca98c55cc867b1bec7b9522dd070": {
+      "matchup": "Marseille @ Lyon",
+      "sport": "soccer_france_ligue_one",
+      "label": "Ligue 1 France",
+      "group": "soccer",
+      "commence_time": "2026-12-13T19:45:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "85c1782488b30523109ebc391efbd6b0": {
+      "matchup": "Feyenoord @ Viking FK",
+      "sport": "soccer_uefa_champs_league",
+      "label": "Champions League",
+      "group": "soccer",
+      "commence_time": "2026-12-08T17:45:00Z",
+      "game_total": 3.5,
+      "team_totals": {}
+    },
+    "0e4ac9baa85b97d437b08b2f6a66e633": {
+      "matchup": "Sabah FK @ Villarreal",
+      "sport": "soccer_uefa_champs_league",
+      "label": "Champions League",
+      "group": "soccer",
+      "commence_time": "2026-12-08T17:45:00Z",
+      "game_total": 3.75,
+      "team_totals": {}
+    },
+    "9aeb221243f84003c1857479e76c7c09": {
+      "matchup": "Galatasaray @ AEK Athens",
+      "sport": "soccer_uefa_champs_league",
+      "label": "Champions League",
+      "group": "soccer",
+      "commence_time": "2026-12-08T20:00:00Z",
+      "game_total": 3.25,
+      "team_totals": {}
+    },
+    "c9c3058395e023c35505d79c505f7c23": {
+      "matchup": "Sporting Lisbon @ AS Roma",
+      "sport": "soccer_uefa_champs_league",
+      "label": "Champions League",
+      "group": "soccer",
+      "commence_time": "2026-12-08T20:00:00Z",
+      "game_total": 3.25,
+      "team_totals": {}
+    },
+    "c37eddcccf96c6e365db48d92361243e": {
+      "matchup": "Paris Saint Germain @ Aston Villa",
+      "sport": "soccer_uefa_champs_league",
+      "label": "Champions League",
+      "group": "soccer",
+      "commence_time": "2026-12-08T20:00:00Z",
+      "game_total": 3.25,
+      "team_totals": {}
+    },
+    "2f13c5da1a2d2a94e4ceb59feca66992": {
+      "matchup": "Manchester City @ Barcelona",
+      "sport": "soccer_uefa_champs_league",
+      "label": "Champions League",
+      "group": "soccer",
+      "commence_time": "2026-12-08T20:00:00Z",
+      "game_total": 4.0,
+      "team_totals": {}
+    },
+    "87632464088d5ba058a6778feb2dc1a7": {
+      "matchup": "Slavia Praha @ Bayern Munich",
+      "sport": "soccer_uefa_champs_league",
+      "label": "Champions League",
+      "group": "soccer",
+      "commence_time": "2026-12-08T20:00:00Z",
+      "game_total": 3.75,
+      "team_totals": {}
+    },
+    "be2b45def43d95fa2344420b4290e22c": {
+      "matchup": "Club Brugge @ Napoli",
+      "sport": "soccer_uefa_champs_league",
+      "label": "Champions League",
+      "group": "soccer",
+      "commence_time": "2026-12-08T20:00:00Z",
+      "game_total": 3.25,
+      "team_totals": {}
+    },
+    "afc6d69dfe736e86d3cab235f91c2c27": {
+      "matchup": "RB Leipzig @ Manchester United",
+      "sport": "soccer_uefa_champs_league",
+      "label": "Champions League",
+      "group": "soccer",
+      "commence_time": "2026-12-08T20:00:00Z",
+      "game_total": 3.5,
+      "team_totals": {}
+    },
+    "8742d72bd33f03a724809542a766f7d4": {
+      "matchup": "Como @ Real Betis",
+      "sport": "soccer_uefa_champs_league",
+      "label": "Champions League",
+      "group": "soccer",
+      "commence_time": "2026-12-09T17:45:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "02ef18ded1d7ed2c53c83802f1b260a4": {
+      "matchup": "Shakhtar Donetsk @ \u0160K Slovan Bratislava",
+      "sport": "soccer_uefa_champs_league",
+      "label": "Champions League",
+      "group": "soccer",
+      "commence_time": "2026-12-09T17:45:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "90941f0ac4b961cf3e119d5dce65ccfa": {
+      "matchup": "Real Madrid @ Arsenal",
+      "sport": "soccer_uefa_champs_league",
+      "label": "Champions League",
+      "group": "soccer",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "30e99708798a975dc6d3c7ae8f72062f": {
+      "matchup": "Atl\u00e9tico Madrid @ PSV Eindhoven",
+      "sport": "soccer_uefa_champs_league",
+      "label": "Champions League",
+      "group": "soccer",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "game_total": 3.5,
+      "team_totals": {}
+    },
+    "a0b196dc9126e2ff5b24e07f0b7cbad1": {
+      "matchup": "Bod\u00f8/Glimt @ RC Lens",
+      "sport": "soccer_uefa_champs_league",
+      "label": "Champions League",
+      "group": "soccer",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "game_total": 3.5,
+      "team_totals": {}
+    },
+    "035ff956c73ea2a9700fef5aaa880268": {
+      "matchup": "Inter Milan @ Borussia Dortmund",
+      "sport": "soccer_uefa_champs_league",
+      "label": "Champions League",
+      "group": "soccer",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "game_total": 3.25,
+      "team_totals": {}
+    },
+    "1acb765b628f5ee04071df556d5fe842": {
+      "matchup": "Fenerbahce @ LASK",
+      "sport": "soccer_uefa_champs_league",
+      "label": "Champions League",
+      "group": "soccer",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "game_total": 3.25,
+      "team_totals": {}
+    },
+    "2de9daab886f1298c62e23c7439b5a81": {
+      "matchup": "Lille @ VfB Stuttgart",
+      "sport": "soccer_uefa_champs_league",
+      "label": "Champions League",
+      "group": "soccer",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "game_total": 3.25,
+      "team_totals": {}
+    },
+    "d4ac366d8f949adc772695474ea5487e": {
+      "matchup": "Porto @ Liverpool",
+      "sport": "soccer_uefa_champs_league",
+      "label": "Champions League",
+      "group": "soccer",
+      "commence_time": "2026-12-09T20:00:00Z",
+      "game_total": 3.25,
+      "team_totals": {}
+    },
+    "ceb0a94664f262f7ced8bac36a0c1dd2": {
+      "matchup": "Perth Glory @ Western Sydney Wanderers",
+      "sport": "soccer_australia_aleague",
+      "label": "A-League Australia",
+      "group": "soccer",
+      "commence_time": "2026-12-05T08:40:00Z",
+      "game_total": 3.25,
+      "team_totals": {}
+    },
+    "daa2d8e38f345b1acfa782fe1b6bb2e2": {
+      "matchup": "Adelaide United @ Wellington Phoenix FC",
+      "sport": "soccer_australia_aleague",
+      "label": "A-League Australia",
+      "group": "soccer",
+      "commence_time": "2026-12-06T02:00:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "57f94ebecaf0fbfca226550fd241dfc8": {
+      "matchup": "Melbourne Victory @ Sydney FC",
+      "sport": "soccer_australia_aleague",
+      "label": "A-League Australia",
+      "group": "soccer",
+      "commence_time": "2026-12-06T06:00:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "78e59dc78684b1b59d153bde56710ba3": {
+      "matchup": "Atletico Mineiro @ Bahia",
+      "sport": "soccer_brazil_campeonato",
+      "label": "Brasileirao Brazil",
+      "group": "soccer",
+      "commence_time": "2026-12-03T00:30:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "cb5725273f12840cd6f8ecc7ac1db23b": {
+      "matchup": "Sao Paulo @ Atletico Paranaense",
+      "sport": "soccer_brazil_campeonato",
+      "label": "Brasileirao Brazil",
+      "group": "soccer",
+      "commence_time": "2026-12-03T00:30:00Z",
+      "game_total": 2.5,
+      "team_totals": {}
+    },
+    "daee481cabfc5ccc30c777d18e2bda08": {
+      "matchup": "Botafogo @ Santos",
+      "sport": "soccer_brazil_campeonato",
+      "label": "Brasileirao Brazil",
+      "group": "soccer",
+      "commence_time": "2026-12-03T00:30:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "165493c8f1e4f0499e1e4ce2586cdd08": {
+      "matchup": "Fluminense @ Bragantino-SP",
+      "sport": "soccer_brazil_campeonato",
+      "label": "Brasileirao Brazil",
+      "group": "soccer",
+      "commence_time": "2026-12-03T00:30:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "b7cfd6b3b43668980874ccc787032ae2": {
+      "matchup": "Chapecoense @ Flamengo",
+      "sport": "soccer_brazil_campeonato",
+      "label": "Brasileirao Brazil",
+      "group": "soccer",
+      "commence_time": "2026-12-03T00:30:00Z",
+      "game_total": 4.0,
+      "team_totals": {}
+    },
+    "6e655b12fa409ea135d7e114cd7aec55": {
+      "matchup": "Corinthians @ Remo",
+      "sport": "soccer_brazil_campeonato",
+      "label": "Brasileirao Brazil",
+      "group": "soccer",
+      "commence_time": "2026-12-03T00:30:00Z",
+      "game_total": 2.5,
+      "team_totals": {}
+    },
+    "2feedbf9bb8b37087910d1a2b6037955": {
+      "matchup": "Coritiba @ Palmeiras",
+      "sport": "soccer_brazil_campeonato",
+      "label": "Brasileirao Brazil",
+      "group": "soccer",
+      "commence_time": "2026-12-03T00:30:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "cc7fce6d5621c8f33842c205d48da2ae": {
+      "matchup": "Internacional @ Cruzeiro",
+      "sport": "soccer_brazil_campeonato",
+      "label": "Brasileirao Brazil",
+      "group": "soccer",
+      "commence_time": "2026-12-03T00:30:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "6d6c976ccb5f9c3e83ca1d91fca1ac17": {
+      "matchup": "Mirassol @ Gr\u00eamio",
+      "sport": "soccer_brazil_campeonato",
+      "label": "Brasileirao Brazil",
+      "group": "soccer",
+      "commence_time": "2026-12-03T00:30:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "f4e844987778d578b937092566e91229": {
+      "matchup": "Vitoria @ Vasco da Gama",
+      "sport": "soccer_brazil_campeonato",
+      "label": "Brasileirao Brazil",
+      "group": "soccer",
+      "commence_time": "2026-12-03T00:30:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "a8d48897e648ba0a5d6eae9d5bc2c865": {
+      "matchup": "Boca Juniors @ Rosario Central",
+      "sport": "soccer_argentina_primera_division",
+      "label": "Primera Division Argentina",
+      "group": "soccer",
+      "commence_time": "2026-12-05T15:00:00Z",
+      "game_total": 2.25,
+      "team_totals": {}
+    },
+    "098dab8d222e58d938db5989ffc112a7": {
+      "matchup": "Independiente @ River Plate",
+      "sport": "soccer_argentina_primera_division",
+      "label": "Primera Division Argentina",
+      "group": "soccer",
+      "commence_time": "2026-12-05T15:00:00Z",
+      "game_total": 2.25,
+      "team_totals": {}
+    },
+    "e5e60770c049609adc2a44a0dec8cb8c": {
+      "matchup": "Audax Italiano @ La Serena",
+      "sport": "soccer_chile_campeonato",
+      "label": "Primera Division Chile",
+      "group": "soccer",
+      "commence_time": "2026-12-05T21:00:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "52fea933e5f92b01faead915e711adb0": {
+      "matchup": "Deportes Concepci\u00f3n @ Deportes Limache",
+      "sport": "soccer_chile_campeonato",
+      "label": "Primera Division Chile",
+      "group": "soccer",
+      "commence_time": "2026-12-05T23:30:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "094c2e23b9b8b7aed94b8590f74a9a57": {
+      "matchup": "Everton de Vi\u00f1a del Mar @ Palestino",
+      "sport": "soccer_chile_campeonato",
+      "label": "Primera Division Chile",
+      "group": "soccer",
+      "commence_time": "2026-12-05T23:30:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "896e5f8549a8264064427fa7b42e86dd": {
+      "matchup": "\u00d1ublense @ Huachipato",
+      "sport": "soccer_chile_campeonato",
+      "label": "Primera Division Chile",
+      "group": "soccer",
+      "commence_time": "2026-12-05T23:30:00Z",
+      "game_total": 2.5,
+      "team_totals": {}
+    },
+    "f5f8dc60efd3eda399f4a3b377a03e19": {
+      "matchup": "Colo Colo @ Cobresal",
+      "sport": "soccer_chile_campeonato",
+      "label": "Primera Division Chile",
+      "group": "soccer",
+      "commence_time": "2026-12-06T21:00:00Z",
+      "game_total": 3.25,
+      "team_totals": {}
+    },
+    "3d4de21de976803d6e8dd83b5f35da3d": {
+      "matchup": "Coquimbo Unido @ O'Higgins",
+      "sport": "soccer_chile_campeonato",
+      "label": "Primera Division Chile",
+      "group": "soccer",
+      "commence_time": "2026-12-06T21:00:00Z",
+      "game_total": 2.5,
+      "team_totals": {}
+    },
+    "a2873f24796f6ee102de87031a12e6d7": {
+      "matchup": "Union La Calera @ Universidad de Chile",
+      "sport": "soccer_chile_campeonato",
+      "label": "Primera Division Chile",
+      "group": "soccer",
+      "commence_time": "2026-12-06T21:00:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "7638291d9d94d9c1b89d64a735522ad5": {
+      "matchup": "Universidad Cat\u00f3lica (CHI) @ Universidad de Concepci\u00f3n",
+      "sport": "soccer_chile_campeonato",
+      "label": "Primera Division Chile",
+      "group": "soccer",
+      "commence_time": "2026-12-06T21:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "997eab2ac86cc2f2880afe2c5b23b328": {
+      "matchup": "Kawasaki Frontale @ FC Tokyo",
+      "sport": "soccer_japan_j_league",
+      "label": "J League Japan",
+      "group": "soccer",
+      "commence_time": "2026-12-04T09:30:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "c32e8794ff5142bb271408a42d6bc6a8": {
+      "matchup": "Kashima Antlers @ JEF United Chiba",
+      "sport": "soccer_japan_j_league",
+      "label": "J League Japan",
+      "group": "soccer",
+      "commence_time": "2026-12-05T04:00:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "a5fd47a7ec2e6c8376cc9c79763c7a89": {
+      "matchup": "Kyoto Purple Sanga @ Tokyo Verdy",
+      "sport": "soccer_japan_j_league",
+      "label": "J League Japan",
+      "group": "soccer",
+      "commence_time": "2026-12-05T05:00:00Z",
+      "game_total": 2.25,
+      "team_totals": {}
+    },
+    "23fc6dbae30708d768371ade17cb97e7": {
+      "matchup": "Nagoya Grampus @ Urawa Red Diamonds",
+      "sport": "soccer_japan_j_league",
+      "label": "J League Japan",
+      "group": "soccer",
+      "commence_time": "2026-12-05T05:00:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "85a58bf1ad106922870f469c688e8c96": {
+      "matchup": "Mito HollyHock @ Cerezo Osaka",
+      "sport": "soccer_japan_j_league",
+      "label": "J League Japan",
+      "group": "soccer",
+      "commence_time": "2026-12-05T06:00:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "9909cc02529f7ec891c25cffe0c509a0": {
+      "matchup": "Shimizu S Pulse @ V-Varen Nagasaki",
+      "sport": "soccer_japan_j_league",
+      "label": "J League Japan",
+      "group": "soccer",
+      "commence_time": "2026-12-05T06:00:00Z",
+      "game_total": 2.25,
+      "team_totals": {}
+    },
+    "0abe5a8ab5643dfb2bff7e85719b59d2": {
+      "matchup": "Vissel Kobe @ Hiroshima Sanfrecce FC",
+      "sport": "soccer_japan_j_league",
+      "label": "J League Japan",
+      "group": "soccer",
+      "commence_time": "2026-12-06T05:00:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "9b218de86e6d0c26138426f64c0624ad": {
+      "matchup": "Yokohama F Marinos @ Gamba Osaka",
+      "sport": "soccer_japan_j_league",
+      "label": "J League Japan",
+      "group": "soccer",
+      "commence_time": "2026-12-06T06:00:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "e5393c7990a6b35fda08024eaac72f51": {
+      "matchup": "Avispa Fukuoka @ Kashiwa Reysol",
+      "sport": "soccer_japan_j_league",
+      "label": "J League Japan",
+      "group": "soccer",
+      "commence_time": "2026-12-06T07:00:00Z",
+      "game_total": 2.5,
+      "team_totals": {}
+    },
+    "0816061f0dc3656169e35cd247c66de2": {
+      "matchup": "Fagiano Okayama @ FC Machida Zelvia",
+      "sport": "soccer_japan_j_league",
+      "label": "J League Japan",
+      "group": "soccer",
+      "commence_time": "2026-12-06T07:00:00Z",
+      "game_total": 2.5,
+      "team_totals": {}
+    },
+    "b0838c9292016d503ca2331722f6205d": {
+      "matchup": "Bucheon FC 1995 @ Jeju United FC",
+      "sport": "soccer_korea_kleague1",
+      "label": "K League 1 Korea",
+      "group": "soccer",
+      "commence_time": "2026-12-05T05:00:00Z",
+      "game_total": 2.5,
+      "team_totals": {}
+    },
+    "d10ad91d0d614791669843e53973b6d0": {
+      "matchup": "Gwangju FC @ FC Anyang",
+      "sport": "soccer_korea_kleague1",
+      "label": "K League 1 Korea",
+      "group": "soccer",
+      "commence_time": "2026-12-05T05:00:00Z",
+      "game_total": 2.75,
+      "team_totals": {}
+    },
+    "df570796ed038c846f613831ed404617": {
+      "matchup": "Pohang Steelers @ Sangju Sangmu FC",
+      "sport": "soccer_korea_kleague1",
+      "label": "K League 1 Korea",
+      "group": "soccer",
+      "commence_time": "2026-12-05T05:00:00Z",
+      "game_total": 2.25,
+      "team_totals": {}
+    },
+    "93a0b6d4f6358a9dc7795c940bacc0f7": {
+      "matchup": "Ulsan Hyundai FC @ Daejeon Citizen",
+      "sport": "soccer_korea_kleague1",
+      "label": "K League 1 Korea",
+      "group": "soccer",
+      "commence_time": "2026-12-06T05:00:00Z",
+      "game_total": 3.0,
+      "team_totals": {}
+    },
+    "215eae1339cce61b89b72ce4c487fc4c": {
+      "matchup": "FC Seoul @ Gangwon FC",
+      "sport": "soccer_korea_kleague1",
+      "label": "K League 1 Korea",
+      "group": "soccer",
+      "commence_time": "2026-12-06T05:00:00Z",
+      "game_total": 2.5,
+      "team_totals": {}
+    },
+    "56ffd2eb28e3322e034fcaeb1207d95e": {
+      "matchup": "Incheon United @ Jeonbuk Hyundai Motors",
+      "sport": "soccer_korea_kleague1",
+      "label": "K League 1 Korea",
+      "group": "soccer",
+      "commence_time": "2026-12-06T05:00:00Z",
+      "game_total": 2.5,
       "team_totals": {}
     }
   },
