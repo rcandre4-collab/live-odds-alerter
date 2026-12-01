@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-01T22:29:06Z",
+ "updated_at": "2026-12-01T22:59:06Z",
  "verdicts": {
   "2cdaecba7c0bff9b58a48a82e6ee17a7": {
    "matchup": "Carolina Panthers @ Tampa Bay Buccaneers",
@@ -36,6 +36,25 @@
       "ai": "over",
       "money": "over",
       "experts": "not found"
+     }
+    }
+   }
+  },
+  "bd0a8ca48eca30910c28857cb55b484a": {
+   "matchup": "Villanova Wildcats @ Temple Owls",
+   "league": "NCAAB Men",
+   "commence_time": "2026-12-01T23:30:00Z",
+   "generated_at": "2026-12-01T22:59:06Z",
+   "source": "pregame-hour-analysis 2026-12-01 5:59 PM EST",
+   "elements": {
+    "game_total": {
+     "direction": "under",
+     "strong": true,
+     "signals": {
+      "models": "under",
+      "ai": "under",
+      "money": "not found",
+      "experts": "under"
      }
     }
    }
