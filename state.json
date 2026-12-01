@@ -42,7 +42,7 @@
       "label": "NFL",
       "group": "big",
       "commence_time": "2026-12-04T01:15:00Z",
-      "game_total": 43.5,
+      "game_total": 42.5,
       "team_totals": {
         "Kansas City Chiefs": 22.5,
         "Los Angeles Rams": 20.5
@@ -294,7 +294,7 @@
       "label": "NCAAF",
       "group": "big",
       "commence_time": "2026-12-06T01:00:00Z",
-      "game_total": 53.0,
+      "game_total": 55.0,
       "team_totals": {
         "North Texas Mean Green": 21.5,
         "UTSA Roadrunners": 30.5
@@ -408,7 +408,7 @@
       "label": "NBA",
       "group": "big",
       "commence_time": "2026-12-02T00:10:00Z",
-      "game_total": 239.0,
+      "game_total": 236.5,
       "team_totals": {
         "Cleveland Cavaliers": 119.5,
         "Indiana Pacers": 116.5
@@ -561,7 +561,7 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T00:00:00Z",
-      "game_total": 143.5,
+      "game_total": 142.5,
       "team_totals": {
         "Alabama A&M Bulldogs": 66.5,
         "Chattanooga Mocs": 77.5
@@ -669,7 +669,7 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T00:00:00Z",
-      "game_total": 151.5,
+      "game_total": 150.5,
       "team_totals": {
         "Florida St Seminoles": 71.5,
         "Tennessee Volunteers": 76.5
@@ -861,7 +861,7 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T00:30:00Z",
-      "game_total": 164.0,
+      "game_total": 165.0,
       "team_totals": {
         "Middle Tennessee Blue Raiders": 80.5,
         "Tennessee Tech Golden Eagles": 83.5
@@ -966,7 +966,7 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T02:00:00Z",
-      "game_total": 142.5,
+      "game_total": 141.5,
       "team_totals": {
         "Colorado Buffaloes": 75.5,
         "UTEP Miners": 67.5
@@ -978,7 +978,7 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T02:00:00Z",
-      "game_total": 153.5,
+      "game_total": 152.5,
       "team_totals": {
         "Colorado St Rams": 83.5,
         "UT-Arlington Mavericks": 69.5
@@ -1050,7 +1050,7 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-02T02:00:00Z",
-      "game_total": 146.5,
+      "game_total": 145.0,
       "team_totals": {
         "Portland Pilots": 73.5,
         "UC Davis Aggies": 76.5
@@ -1212,7 +1212,7 @@
       "label": "NBL Australia",
       "group": "big",
       "commence_time": "2026-12-02T08:36:00Z",
-      "game_total": null,
+      "game_total": 197.5,
       "team_totals": {}
     },
     "18f7faea53bd7c34cf9fe86fdee452c6": {
@@ -3276,7 +3276,7 @@
       "label": "NHL",
       "group": "hockey",
       "commence_time": "2026-12-03T02:40:00Z",
-      "game_total": 6.5,
+      "game_total": 6.0,
       "team_totals": {
         "Utah Mammoth": 3.5,
         "Winnipeg Jets": 2.5
@@ -3414,6 +3414,366 @@
       "label": "Liiga Finland",
       "group": "hockey",
       "commence_time": "2026-12-02T16:30:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "f7fba6b1804e02292ee0ce4738484258": {
+      "matchup": "Atlanta Falcons @ Cleveland Browns",
+      "sport": "americanfootball_nfl",
+      "label": "NFL",
+      "group": "big",
+      "commence_time": "2026-12-13T18:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "2c6added7199a59f1e9dae8492c29da4": {
+      "matchup": "Chicago Bears @ Miami Dolphins",
+      "sport": "americanfootball_nfl",
+      "label": "NFL",
+      "group": "big",
+      "commence_time": "2026-12-13T18:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "180b5fa7ea6bd0d2d9ddb9ba5ee38cc0": {
+      "matchup": "Kansas City Chiefs @ Cincinnati Bengals",
+      "sport": "americanfootball_nfl",
+      "label": "NFL",
+      "group": "big",
+      "commence_time": "2026-12-13T18:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "a31f461ccd92e1072f23ccfae281ae9a": {
+      "matchup": "Tennessee Titans @ Detroit Lions",
+      "sport": "americanfootball_nfl",
+      "label": "NFL",
+      "group": "big",
+      "commence_time": "2026-12-13T18:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "45203f985f8d1567ad19b0617dd267f8": {
+      "matchup": "Indianapolis Colts @ Philadelphia Eagles",
+      "sport": "americanfootball_nfl",
+      "label": "NFL",
+      "group": "big",
+      "commence_time": "2026-12-13T18:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "484c491dc1dee090d740ba077b7d9709": {
+      "matchup": "Los Angeles Chargers @ Las Vegas Raiders",
+      "sport": "americanfootball_nfl",
+      "label": "NFL",
+      "group": "big",
+      "commence_time": "2026-12-13T21:05:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "6174916c7e2df8d1b80a88cfbd259d44": {
+      "matchup": "Los Angeles Rams @ San Francisco 49ers",
+      "sport": "americanfootball_nfl",
+      "label": "NFL",
+      "group": "big",
+      "commence_time": "2026-12-13T21:25:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "f5ab9d8455daf9e2a6c4c443fe0cd19f": {
+      "matchup": "New York Giants @ Seattle Seahawks",
+      "sport": "americanfootball_nfl",
+      "label": "NFL",
+      "group": "big",
+      "commence_time": "2026-12-13T21:25:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "c4877c048defcb80e0ab37c0688f37f6": {
+      "matchup": "Buffalo Bills @ Green Bay Packers",
+      "sport": "americanfootball_nfl",
+      "label": "NFL",
+      "group": "big",
+      "commence_time": "2026-12-14T01:20:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "690e2ee2ed5f0875f7cbaecdc51373f5": {
+      "matchup": "Pittsburgh Steelers @ Jacksonville Jaguars",
+      "sport": "americanfootball_nfl",
+      "label": "NFL",
+      "group": "big",
+      "commence_time": "2026-12-15T01:15:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "d88a1f306442f3c0cc642cf7f277786a": {
+      "matchup": "UMBC Retrievers @ Army Knights",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T16:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "9f136a9fcf18819aeff46dcb5b9e7f70": {
+      "matchup": "Massachusetts Minutemen @ Eastern Michigan Eagles",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T23:30:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "8bc9422a52aff7c8b1c861e4132f98bb": {
+      "matchup": "Robert Morris Colonials @ IUPUI Jaguars",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T23:30:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "879ba90885cce758963da331d6a64a78": {
+      "matchup": "Ball State Cardinals @ Akron Zips",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "b505e44f4a7cb3dde6d95d2b9cb31b3f": {
+      "matchup": "Bowling Green Falcons @ Kent State Golden Flashes",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "8ec7138a8be130e3cbf0dc167bdceb75": {
+      "matchup": "Buffalo Bulls @ Western Michigan Broncos",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "934842dfca07f15d9f8561414cb25e93": {
+      "matchup": "Central Michigan Chippewas @ Miami (OH) RedHawks",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "b3b2791fca30b2e6a6a69b33b530e35f": {
+      "matchup": "Monmouth Hawks @ Cincinnati Bearcats",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "b96984fd07b1e7133c9b2e688ed870a0": {
+      "matchup": "Youngstown St Penguins @ Cleveland St Vikings",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "3b72be1a28004e8b48b2a4f50ebe5d7a": {
+      "matchup": "Dartmouth Big Green @ Davidson Wildcats",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "bd94fd24280497ffbe8a2915cfefbf97": {
+      "matchup": "Tenn-Martin Skyhawks @ Eastern Kentucky Colonels",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "73e6d3e2546693421662af1b420c83ca": {
+      "matchup": "Florida Atlantic Owls @ Florida Int'l Golden Panthers",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "cfc0f1d190a30be50c8e16e61194e395": {
+      "matchup": "SIU-Edwardsville Cougars @ Indiana St Sycamores",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "ede5e9b82fd414576185d27d58022d35": {
+      "matchup": "Saint Peter's Peacocks @ Manhattan Jaspers",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "71a2a535dcef24543ec9ee4c52cb97c5": {
+      "matchup": "UNC Wilmington Seahawks @ Marshall Thundering Herd",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "9296e15dcfe98d3cb7d3e894564d45fc": {
+      "matchup": "Northern Kentucky Norse @ Oakland Golden Grizzlies",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "d845347b8ec51713726e8f590e777646": {
+      "matchup": "Toledo Rockets @ Ohio Bobcats",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "6dc78ff8cc0da7ff4ed0f912601182e7": {
+      "matchup": "Valparaiso Beacons @ UIC Flames",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "3f1432580a190c0ca5fa76fb2b8e0200": {
+      "matchup": "Samford Bulldogs @ UAB Blazers",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:30:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "38618008e60d76ba209eeedb21173447": {
+      "matchup": "Central Arkansas Bears @ Houston Cougars",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T01:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "0d391388425ed0aef7921cc3879e6671": {
+      "matchup": "Charleston Cougars @ Charlotte 49ers",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T01:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "00c2b680896ce5300f62dfb56da08ae3": {
+      "matchup": "Illinois St Redbirds @ Eastern Illinois Panthers",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T01:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "df028bd806f6aa270febcfb5c4142d74": {
+      "matchup": "Grand Canyon Antelopes @ Oklahoma St Cowboys",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T01:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "b2964a40c3da5b5249820ce8f6797cff": {
+      "matchup": "Louisiana Tech Bulldogs @ Texas State Bobcats",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T01:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "bf315790dcd58cba0c9302282215b439": {
+      "matchup": "Tulane Green Wave @ Southern Miss Golden Eagles",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T01:30:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "221eee6f882cfef32ec1dfc3b0ba780c": {
+      "matchup": "Austin Peay Governors @ Wyoming Cowboys",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T02:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "3acd5ec39419a358617ff6c83ffd146d": {
+      "matchup": "California Golden Bears @ Utah Utes",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T02:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "dd8d5ceab13a05b5987d0ca0b9eda3a7": {
+      "matchup": "Fresno St Bulldogs @ Santa Clara Broncos",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T03:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "b907929fdd00ef3bb1cc03617b96f91b": {
+      "matchup": "Pacific Tigers @ Nevada Wolf Pack",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T03:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "731b34ee84e8f0c21c88545e287b0fd9": {
+      "matchup": "UNLV Rebels @ San Francisco Dons",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T03:00:00Z",
       "game_total": null,
       "team_totals": {}
     }
