@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-01T23:29:06Z",
+ "updated_at": "2026-12-02T00:29:06Z",
  "verdicts": {
   "2cdaecba7c0bff9b58a48a82e6ee17a7": {
    "matchup": "Carolina Panthers @ Tampa Bay Buccaneers",
@@ -121,6 +121,44 @@
       "models": "over",
       "ai": "over",
       "money": "not found",
+      "experts": "over"
+     }
+    }
+   }
+  },
+  "72719a69c8038d00d959990c8c1d82a9": {
+   "matchup": "Pepperdine Waves @ Abilene Christian Wildcats",
+   "league": "NCAAB Men",
+   "commence_time": "2026-12-02T01:00:00Z",
+   "generated_at": "2026-12-02T00:29:06Z",
+   "source": "pregame-hour-analysis 2026-12-01 19:29 EST",
+   "elements": {
+    "game_total": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "over",
+      "money": "over",
+      "experts": "over"
+     }
+    }
+   }
+  },
+  "e8fff6ebc817246d6079747978928388": {
+   "matchup": "Stephen F. Austin Lumberjacks @ SMU Mustangs",
+   "league": "NCAAB Men",
+   "commence_time": "2026-12-02T01:00:00Z",
+   "generated_at": "2026-12-02T00:29:06Z",
+   "source": "pregame-hour-analysis 2026-12-01 19:29 EST",
+   "elements": {
+    "game_total": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "mixed",
+      "money": "over",
       "experts": "over"
      }
     }
