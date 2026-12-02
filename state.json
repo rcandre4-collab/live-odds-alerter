@@ -1,17 +1,5 @@
 {
   "pregame": {
-    "2cdaecba7c0bff9b58a48a82e6ee17a7": {
-      "matchup": "Carolina Panthers @ Tampa Bay Buccaneers",
-      "sport": "americanfootball_nfl",
-      "label": "NFL",
-      "group": "big",
-      "commence_time": "2026-12-01T01:15:00Z",
-      "game_total": 43.5,
-      "team_totals": {
-        "Carolina Panthers": 20.5,
-        "Tampa Bay Buccaneers": 23.5
-      }
-    },
     "a91ec7ebf1a48ebc073c185bcc4feff5": {
       "matchup": "San Diego State Aztecs @ Boise State Broncos",
       "sport": "americanfootball_ncaaf",
@@ -89,7 +77,7 @@
       "sport": "americanfootball_nfl",
       "label": "NFL",
       "group": "big",
-      "commence_time": "2026-12-06T18:00:00Z",
+      "commence_time": "2026-12-06T21:05:00Z",
       "game_total": 36.5,
       "team_totals": {
         "Denver Broncos": 27.5,
@@ -138,7 +126,7 @@
       "label": "NFL",
       "group": "big",
       "commence_time": "2026-12-06T18:00:00Z",
-      "game_total": null,
+      "game_total": 45.5,
       "team_totals": {
         "Tennessee Titans": 21.5,
         "Washington Commanders": 27.5
@@ -390,18 +378,6 @@
       "game_total": null,
       "team_totals": {}
     },
-    "6f9f1ab05990653e8c9b6dc806d9ecae": {
-      "matchup": "New Orleans Pelicans @ Sacramento Kings",
-      "sport": "basketball_nba",
-      "label": "NBA",
-      "group": "big",
-      "commence_time": "2026-12-01T03:10:00Z",
-      "game_total": 230.5,
-      "team_totals": {
-        "New Orleans Pelicans": 115.5,
-        "Sacramento Kings": 114.5
-      }
-    },
     "968478b41b6e76e76d67c222a52b2506": {
       "matchup": "Indiana Pacers @ Cleveland Cavaliers",
       "sport": "basketball_nba",
@@ -485,18 +461,6 @@
       "commence_time": "2026-12-06T03:10:00Z",
       "game_total": null,
       "team_totals": {}
-    },
-    "2b9cd2893cf06949a060f703e3140449": {
-      "matchup": "Montana Grizzlies @ Arizona St Sun Devils",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-01T02:00:00Z",
-      "game_total": 142.5,
-      "team_totals": {
-        "Arizona St Sun Devils": 81.5,
-        "Montana Grizzlies": 59.5
-      }
     },
     "0a6251bbd1c02694ce071d2784338bbb": {
       "matchup": "Southern Indiana Screaming Eagles @ West Georgia Wolves",
@@ -1242,18 +1206,6 @@
       "game_total": null,
       "team_totals": {}
     },
-    "0c0256e4976c6cc2f31e529e734f2831": {
-      "matchup": "Montr\u00e9al Canadiens @ Utah Mammoth",
-      "sport": "icehockey_nhl",
-      "label": "NHL",
-      "group": "hockey",
-      "commence_time": "2026-12-01T02:40:00Z",
-      "game_total": 6.5,
-      "team_totals": {
-        "Montr\u00e9al Canadiens": 3.5,
-        "Utah Mammoth": 2.5
-      }
-    },
     "18f5021e317bfc92f99f41354a3004ae": {
       "matchup": "Calgary Flames @ Detroit Red Wings",
       "sport": "icehockey_nhl",
@@ -1872,7 +1824,7 @@
       "label": "La Liga Spain",
       "group": "soccer",
       "commence_time": "2026-12-05T20:00:00Z",
-      "game_total": 4.25,
+      "game_total": 4.0,
       "team_totals": {}
     },
     "b3ecf4f05571a5c613459857c9b3f7b0": {
@@ -2196,7 +2148,7 @@
       "label": "Bundesliga Germany",
       "group": "soccer",
       "commence_time": "2026-12-04T19:30:00Z",
-      "game_total": 3.75,
+      "game_total": 4.0,
       "team_totals": {}
     },
     "5089643216359c9456d425930e6c57d9": {
@@ -2718,7 +2670,7 @@
       "label": "Brasileirao Brazil",
       "group": "soccer",
       "commence_time": "2026-12-03T00:30:00Z",
-      "game_total": 2.5,
+      "game_total": 2.75,
       "team_totals": {}
     },
     "daee481cabfc5ccc30c777d18e2bda08": {
@@ -2799,7 +2751,7 @@
       "label": "Primera Division Argentina",
       "group": "soccer",
       "commence_time": "2026-12-06T00:00:00Z",
-      "game_total": 2.25,
+      "game_total": null,
       "team_totals": {}
     },
     "098dab8d222e58d938db5989ffc112a7": {
@@ -2843,7 +2795,7 @@
       "sport": "soccer_chile_campeonato",
       "label": "Primera Division Chile",
       "group": "soccer",
-      "commence_time": "2026-12-05T23:30:00Z",
+      "commence_time": "2026-12-05T21:00:00Z",
       "game_total": 2.5,
       "team_totals": {}
     },
@@ -3057,7 +3009,7 @@
       "label": "NBA",
       "group": "big",
       "commence_time": "2026-12-02T04:10:00Z",
-      "game_total": 216.5,
+      "game_total": 220.0,
       "team_totals": {
         "Minnesota Timberwolves": 106.5,
         "Portland Trail Blazers": 109.5
@@ -3783,8 +3735,11 @@
       "label": "NBA",
       "group": "big",
       "commence_time": "2026-12-03T00:40:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 206.5,
+      "team_totals": {
+        "Boston Celtics": 109.5,
+        "Charlotte Hornets": 96.5
+      }
     },
     "08eea00093454e2dd82966653810392e": {
       "matchup": "Brooklyn Nets @ Oklahoma City Thunder",
@@ -3792,8 +3747,11 @@
       "label": "NBA",
       "group": "big",
       "commence_time": "2026-12-03T01:10:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 220.5,
+      "team_totals": {
+        "Brooklyn Nets": 104.5,
+        "Oklahoma City Thunder": 116.5
+      }
     },
     "f329f72e7960849140f1eff6f520faec": {
       "matchup": "Orlando Magic @ Dallas Mavericks",
@@ -3801,8 +3759,11 @@
       "label": "NBA",
       "group": "big",
       "commence_time": "2026-12-03T01:10:00Z",
-      "game_total": null,
-      "team_totals": {}
+      "game_total": 218.0,
+      "team_totals": {
+        "Dallas Mavericks": 109.5,
+        "Orlando Magic": 108.5
+      }
     },
     "df3ea97ab4f665f8877cebb37e057e9e": {
       "matchup": "Jackson St Tigers @ Memphis Tigers",
@@ -4037,6 +3998,24 @@
       "commence_time": "2026-12-05T00:05:00Z",
       "game_total": 5.5,
       "team_totals": {}
+    },
+    "74213de060c2514b935490f8a0250357": {
+      "matchup": "Independiente @ River Plate",
+      "sport": "soccer_argentina_primera_division",
+      "label": "Primera Division Argentina",
+      "group": "soccer",
+      "commence_time": "2026-12-06T00:00:00Z",
+      "game_total": 2.25,
+      "team_totals": {}
+    },
+    "19c45728502706e35a83345865846755": {
+      "matchup": "Boca Juniors @ Rosario Central",
+      "sport": "soccer_argentina_primera_division",
+      "label": "Primera Division Argentina",
+      "group": "soccer",
+      "commence_time": "2026-12-07T01:00:00Z",
+      "game_total": 2.0,
+      "team_totals": {}
     }
   },
   "alerted": [
@@ -4060,7 +4039,8 @@
     "5074be0d13d60cc7fd82b06c4d8ddd31_game_total_hit",
     "5074be0d13d60cc7fd82b06c4d8ddd31_game_total_near",
     "43376208ec2111794696249fe50f5e84_game_total_hit",
-    "43376208ec2111794696249fe50f5e84_game_total_near"
+    "43376208ec2111794696249fe50f5e84_game_total_near",
+    "0afc051c7af2551d2155356da71536b6_game_total_near"
   ],
   "checkpoints": {
     "13fd77bc8944f944f2195a3c98442bfa": {
@@ -4096,6 +4076,52 @@
         "game_total": null,
         "team_totals": {},
         "at": "2026-12-02T00:32:39.535135+00:00"
+      }
+    },
+    "53f52d3ce935c2d20ea97b9fa1ee197d": {
+      "h1": {
+        "elapsed_min": 93,
+        "game_total": 229.0,
+        "team_totals": {},
+        "at": "2026-12-02T03:15:02.119860+00:00"
+      }
+    },
+    "2dbdfa1ac3e7b7800f68b2f5467dfe76": {
+      "h1": {
+        "elapsed_min": 64,
+        "game_total": 213.0,
+        "team_totals": {},
+        "at": "2026-12-02T03:15:02.119860+00:00"
+      }
+    },
+    "25cdb8b6eab9ab98c640237d460939ba": {
+      "h1": {
+        "elapsed_min": 70,
+        "game_total": 139.5,
+        "team_totals": {
+          "Ole Miss Rebels": 68.5,
+          "Virginia Tech Hokies": 70.5
+        },
+        "at": "2026-12-02T03:15:02.119860+00:00"
+      }
+    },
+    "96373e5c4048fba07b992ad29646ee87": {
+      "h1": {
+        "elapsed_min": 43,
+        "game_total": null,
+        "team_totals": {},
+        "at": "2026-12-02T03:15:02.119860+00:00"
+      }
+    },
+    "a9496b6a6ab4c16821a17a7740b46e85": {
+      "h1": {
+        "elapsed_min": 43,
+        "game_total": 137.5,
+        "team_totals": {
+          "Hawai'i Rainbow Warriors": 67.5,
+          "San Diego Toreros": 71.5
+        },
+        "at": "2026-12-02T03:15:02.119860+00:00"
       }
     }
   },
