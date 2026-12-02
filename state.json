@@ -18,7 +18,7 @@
       "label": "NCAAF",
       "group": "big",
       "commence_time": "2026-12-05T01:00:00Z",
-      "game_total": 58.0,
+      "game_total": 57.0,
       "team_totals": {
         "Boise State Broncos": 37.5,
         "San Diego State Aztecs": 20.5
@@ -138,7 +138,7 @@
       "label": "NFL",
       "group": "big",
       "commence_time": "2026-12-06T18:00:00Z",
-      "game_total": 46.5,
+      "game_total": null,
       "team_totals": {
         "Tennessee Titans": 21.5,
         "Washington Commanders": 27.5
@@ -444,7 +444,7 @@
       "label": "NBA",
       "group": "big",
       "commence_time": "2026-12-02T01:10:00Z",
-      "game_total": 221.5,
+      "game_total": 220.5,
       "team_totals": {
         "Chicago Bulls": 106.5,
         "New York Knicks": 114.5
@@ -3242,7 +3242,7 @@
       "sport": "basketball_wncaab",
       "label": "WNCAAB Women",
       "group": "big",
-      "commence_time": "2026-12-02T01:00:00Z",
+      "commence_time": "2026-12-02T01:05:00Z",
       "game_total": null,
       "team_totals": {}
     },
@@ -3776,6 +3776,267 @@
       "commence_time": "2026-12-03T03:00:00Z",
       "game_total": null,
       "team_totals": {}
+    },
+    "5facc89070f97fbf6de9a946d1560265": {
+      "matchup": "Charlotte Hornets @ Boston Celtics",
+      "sport": "basketball_nba",
+      "label": "NBA",
+      "group": "big",
+      "commence_time": "2026-12-03T00:40:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "08eea00093454e2dd82966653810392e": {
+      "matchup": "Brooklyn Nets @ Oklahoma City Thunder",
+      "sport": "basketball_nba",
+      "label": "NBA",
+      "group": "big",
+      "commence_time": "2026-12-03T01:10:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "f329f72e7960849140f1eff6f520faec": {
+      "matchup": "Orlando Magic @ Dallas Mavericks",
+      "sport": "basketball_nba",
+      "label": "NBA",
+      "group": "big",
+      "commence_time": "2026-12-03T01:10:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "df3ea97ab4f665f8877cebb37e057e9e": {
+      "matchup": "Jackson St Tigers @ Memphis Tigers",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T17:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "dff2d965dcd6eaf286ec34a1be7bb4ec": {
+      "matchup": "Harvard Crimson @ New Hampshire Wildcats",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T23:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "f5438bb89413a7003f18396e7b62179d": {
+      "matchup": "UMass Lowell River Hawks @ Georgetown Hoyas",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T23:30:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "bd9b3a82467c5f4d4ad71f10c55f788c": {
+      "matchup": "Maryland-Eastern Shore Hawks @ Stony Brook Seawolves",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-02T23:31:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "17e921ac3bef34d4e93377818dabf5db": {
+      "matchup": "American Eagles @ Maryland Terrapins",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "a88adc4133d4b970a3f4204dd388a8e7": {
+      "matchup": "Bucknell Bison @ Delaware Blue Hens",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "57ac4483f93f8c12e069ea02cd7d420e": {
+      "matchup": "Presbyterian Blue Hose @ Butler Bulldogs",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "f0fc451e9cc2990ef9b5a6e6e97a6957": {
+      "matchup": "Campbell Fighting Camels @ Longwood Lancers",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "31c1e98a02f489f37ce6a70685e5e085": {
+      "matchup": "Coastal Carolina Chanticleers @ Queens University Royals",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "f13f259e5da189c34f3cce02c303fdc2": {
+      "matchup": "Cornell Big Red @ LIU Sharks",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "61b5939257ad361b67d57a8cdb49c231": {
+      "matchup": "Loyola (MD) Greyhounds @ Dayton Flyers",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "5846bfa8bdc8537f95d434dece96e9db": {
+      "matchup": "George Mason Patriots @ High Point Panthers",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "d1397f6836338d80ac362c9e85b28c8e": {
+      "matchup": "Georgia Southern Eagles @ South Carolina Upstate Spartans",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "fdb89ea5bfff1603e946a37a0b78e10d": {
+      "matchup": "Holy Cross Crusaders @ Northeastern Huskies",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "ee847772b19f78893a19acaebdfd4906": {
+      "matchup": "UL Monroe Warhawks @ Lamar Cardinals",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "e1a30cd5b553a0af53f3049fb4a5234e": {
+      "matchup": "Navy Midshipmen @ NJIT Highlanders",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "c7c88c00f1e94265471ff291a2c303b3": {
+      "matchup": "Winthrop Eagles @ South Carolina St Bulldogs",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "4bb466f1b4def30c3ccc09cf39df5685": {
+      "matchup": "West Florida Argonauts @ South Florida Bulls",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "4971ffdbb67c046fdc7350b3d25a2b6d": {
+      "matchup": "Texas Southern Tigers @ Xavier Musketeers",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "bf56194af100779d2ac0434d18dc2440": {
+      "matchup": "Bellarmine Knights @ Morehead St Eagles",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T00:45:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "9ccc03026b48141f15323e992e49cd75": {
+      "matchup": "Arkansas-Pine Bluff Golden Lions @ Saint Louis Billikens",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T01:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "0fcde0500d94b558d9ab2fb09820952e": {
+      "matchup": "Chicago St Cougars @ Murray St Racers",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T01:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "dd384d568ec7a3b3d2346ee81b5077af": {
+      "matchup": "Houston Christian Huskies @ Louisiana Ragin' Cajuns",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T01:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "3df6ca1b311fd2979f6503990efc3fb7": {
+      "matchup": "UNC Asheville Bulldogs @ Lipscomb Bisons",
+      "sport": "basketball_ncaab",
+      "label": "NCAAB Men",
+      "group": "big",
+      "commence_time": "2026-12-03T01:00:00Z",
+      "game_total": null,
+      "team_totals": {}
+    },
+    "ba18ea085685f086bce56cf732b934c3": {
+      "matchup": "Colorado Eagles @ Charlotte Checkers",
+      "sport": "icehockey_ahl",
+      "label": "AHL",
+      "group": "hockey",
+      "commence_time": "2026-12-05T00:00:00Z",
+      "game_total": 5.5,
+      "team_totals": {}
+    },
+    "27899b6892d51b952dcd8c89c84476a1": {
+      "matchup": "Providence Bruins @ Springfield Thunderbirds",
+      "sport": "icehockey_ahl",
+      "label": "AHL",
+      "group": "hockey",
+      "commence_time": "2026-12-05T00:05:00Z",
+      "game_total": 5.5,
+      "team_totals": {}
     }
   },
   "alerted": [
@@ -3801,6 +4062,42 @@
     "43376208ec2111794696249fe50f5e84_game_total_hit",
     "43376208ec2111794696249fe50f5e84_game_total_near"
   ],
-  "checkpoints": {},
+  "checkpoints": {
+    "13fd77bc8944f944f2195a3c98442bfa": {
+      "h1": {
+        "elapsed_min": 63,
+        "game_total": null,
+        "team_totals": {},
+        "at": "2026-12-02T00:32:39.535135+00:00"
+      }
+    },
+    "bd0a8ca48eca30910c28857cb55b484a": {
+      "h1": {
+        "elapsed_min": 63,
+        "game_total": 146.5,
+        "team_totals": {
+          "Temple Owls": 68.5,
+          "Villanova Wildcats": 78.5
+        },
+        "at": "2026-12-02T00:32:39.535135+00:00"
+      }
+    },
+    "81742d55bc9e2199df7bdd4bdd5cda92": {
+      "h1": {
+        "elapsed_min": 61,
+        "game_total": null,
+        "team_totals": {},
+        "at": "2026-12-02T00:32:39.535135+00:00"
+      }
+    },
+    "9f4fdc6140149c1f67e159c0f62d3f0a": {
+      "q1": {
+        "elapsed_min": 30,
+        "game_total": null,
+        "team_totals": {},
+        "at": "2026-12-02T00:32:39.535135+00:00"
+      }
+    }
+  },
   "suppressed": []
 }
