@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-03T18:59:06Z",
+ "updated_at": "2026-12-03T23:29:06Z",
  "verdicts": {
   "31c1e98a02f489f37ce6a70685e5e085": {
    "matchup": "Coastal Carolina Chanticleers @ Queens University Royals",
@@ -92,6 +92,25 @@
       "models": "under",
       "ai": "under",
       "money": "not found",
+      "experts": "under"
+     }
+    }
+   }
+  },
+  "0469ce9d4fa1c43e1fa013744e045631": {
+   "matchup": "James Madison Dukes @ Elon Phoenix",
+   "league": "NCAAB Men",
+   "commence_time": "2026-12-04T00:00:00Z",
+   "generated_at": "2026-12-03T23:29:06Z",
+   "source": "pregame-hour-analysis 2026-12-03 18:29 EST",
+   "elements": {
+    "game_total": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "over",
+      "money": "over",
       "experts": "under"
      }
     }
