@@ -1,82 +1,101 @@
 {
-  "version": 1,
-  "updated_at": "2026-12-03T16:59:06Z",
-  "verdicts": {
-    "31c1e98a02f489f37ce6a70685e5e085": {
-      "matchup": "Coastal Carolina Chanticleers @ Queens University Royals",
-      "league": "NCAAB Men",
-      "commence_time": "2026-12-03T00:00:00Z",
-      "generated_at": "2026-12-02T22:35:17Z",
-      "source": "on-the-fly pregame run 2026-12-02 17:25 EST",
-      "elements": {
-        "game_total": {
-          "direction": "over",
-          "strong": true,
-          "signals": {
-            "models": "over",
-            "ai": "over",
-            "money": "not found",
-            "experts": "over"
-          }
-        }
-      }
-    },
-    "0d391388425ed0aef7921cc3879e6671": {
-      "matchup": "Charleston Cougars @ Charlotte 49ers",
-      "league": "NCAAB Men",
-      "commence_time": "2026-12-03T01:00:00Z",
-      "generated_at": "2026-12-03T00:29:06Z",
-      "source": "pregame-hour-analysis 2026-12-02 19:29 EST",
-      "elements": {
-        "game_total": {
-          "direction": "under",
-          "strong": true,
-          "signals": {
-            "models": "under",
-            "ai": "under",
-            "money": "under",
-            "experts": "mixed"
-          }
-        }
-      }
-    },
-    "dd384d568ec7a3b3d2346ee81b5077af": {
-      "matchup": "Houston Christian Huskies @ Louisiana Ragin' Cajuns",
-      "league": "NCAAB Men",
-      "commence_time": "2026-12-03T01:00:00Z",
-      "generated_at": "2026-12-03T00:29:06Z",
-      "source": "pregame-hour-analysis 2026-12-02 19:29 EST",
-      "elements": {
-        "game_total": {
-          "direction": "over",
-          "strong": true,
-          "signals": {
-            "models": "over",
-            "ai": "over",
-            "money": "over",
-            "experts": "over"
-          }
-        }
-      }
-    },
-    "120fc94554e50c8a69e40fc70338d29d": {
-      "matchup": "Valencia Basket @ Anadolu Efes",
-      "league": "EuroLeague",
-      "commence_time": "2026-12-03T17:30:00Z",
-      "generated_at": "2026-12-03T16:59:06Z",
-      "source": "pregame-hour-analysis 2026-12-03 11:59 EST",
-      "elements": {
-        "team_total:Valencia Basket": {
-          "direction": "under",
-          "strong": true,
-          "signals": {
-            "models": "under",
-            "ai": "under",
-            "money": "not found",
-            "experts": "under"
-          }
-        }
-      }
+ "version": 1,
+ "updated_at": "2026-12-03T18:59:06Z",
+ "verdicts": {
+  "31c1e98a02f489f37ce6a70685e5e085": {
+   "matchup": "Coastal Carolina Chanticleers @ Queens University Royals",
+   "league": "NCAAB Men",
+   "commence_time": "2026-12-03T00:00:00Z",
+   "generated_at": "2026-12-02T22:35:17Z",
+   "source": "on-the-fly pregame run 2026-12-02 17:25 EST",
+   "elements": {
+    "game_total": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "over",
+      "money": "not found",
+      "experts": "over"
+     }
     }
+   }
+  },
+  "0d391388425ed0aef7921cc3879e6671": {
+   "matchup": "Charleston Cougars @ Charlotte 49ers",
+   "league": "NCAAB Men",
+   "commence_time": "2026-12-03T01:00:00Z",
+   "generated_at": "2026-12-03T00:29:06Z",
+   "source": "pregame-hour-analysis 2026-12-02 19:29 EST",
+   "elements": {
+    "game_total": {
+     "direction": "under",
+     "strong": true,
+     "signals": {
+      "models": "under",
+      "ai": "under",
+      "money": "under",
+      "experts": "mixed"
+     }
+    }
+   }
+  },
+  "dd384d568ec7a3b3d2346ee81b5077af": {
+   "matchup": "Houston Christian Huskies @ Louisiana Ragin' Cajuns",
+   "league": "NCAAB Men",
+   "commence_time": "2026-12-03T01:00:00Z",
+   "generated_at": "2026-12-03T00:29:06Z",
+   "source": "pregame-hour-analysis 2026-12-02 19:29 EST",
+   "elements": {
+    "game_total": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "over",
+      "money": "over",
+      "experts": "over"
+     }
+    }
+   }
+  },
+  "120fc94554e50c8a69e40fc70338d29d": {
+   "matchup": "Valencia Basket @ Anadolu Efes",
+   "league": "EuroLeague",
+   "commence_time": "2026-12-03T17:30:00Z",
+   "generated_at": "2026-12-03T16:59:06Z",
+   "source": "pregame-hour-analysis 2026-12-03 11:59 EST",
+   "elements": {
+    "team_total:Valencia Basket": {
+     "direction": "under",
+     "strong": true,
+     "signals": {
+      "models": "under",
+      "ai": "under",
+      "money": "not found",
+      "experts": "under"
+     }
+    }
+   }
+  },
+  "9fdd609365f95acc1e8ef70d8826f910": {
+   "matchup": "FC Barcelona B\u00e0squet @ Real Madrid",
+   "league": "EuroLeague",
+   "commence_time": "2026-12-03T19:45:00Z",
+   "generated_at": "2026-12-03T18:59:06Z",
+   "source": "pregame-hour-analysis 2026-12-03 13:59 EST",
+   "elements": {
+    "game_total": {
+     "direction": "under",
+     "strong": true,
+     "signals": {
+      "models": "under",
+      "ai": "under",
+      "money": "not found",
+      "experts": "under"
+     }
+    }
+   }
   }
+ }
 }
