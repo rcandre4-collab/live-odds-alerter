@@ -414,183 +414,6 @@
       "game_total": null,
       "team_totals": {}
     },
-    "bacd43bb65633e70b5f4608860995daa": {
-      "matchup": "Denver Pioneers @ Air Force Falcons",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-02T02:00:00Z",
-      "game_total": 160.0,
-      "team_totals": {
-        "Air Force Falcons": 81.5,
-        "Denver Pioneers": 79.5
-      }
-    },
-    "9d373f87bc4772503dc041310e2d5ca4": {
-      "matchup": "New Orleans Privateers @ Arizona Wildcats",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-02T02:00:00Z",
-      "game_total": 160.5,
-      "team_totals": {}
-    },
-    "59e5d96a0b390b2e0ee539327347a2cb": {
-      "matchup": "UTEP Miners @ Colorado Buffaloes",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-02T02:00:00Z",
-      "game_total": 141.5,
-      "team_totals": {
-        "Colorado Buffaloes": 75.5,
-        "UTEP Miners": 67.5
-      }
-    },
-    "36729573a8fa9bea01f15122ed48bfb4": {
-      "matchup": "UT-Arlington Mavericks @ Colorado St Rams",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-02T02:00:00Z",
-      "game_total": 152.5,
-      "team_totals": {
-        "Colorado St Rams": 83.5,
-        "UT-Arlington Mavericks": 69.5
-      }
-    },
-    "13df3ab81f93cc521483b3235e689c15": {
-      "matchup": "Wake Forest Demon Deacons @ LSU Tigers",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-02T02:00:00Z",
-      "game_total": 149.0,
-      "team_totals": {
-        "LSU Tigers": 82.5,
-        "Wake Forest Demon Deacons": 72.5
-      }
-    },
-    "a702871044b7b4ff1a16b326e64c4de8": {
-      "matchup": "Texas Longhorns @ Louisville Cardinals",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-02T02:00:00Z",
-      "game_total": 160.0,
-      "team_totals": {
-        "Louisville Cardinals": 82.5,
-        "Texas Longhorns": 78.5
-      }
-    },
-    "4cbd112fa1a3d3c8ff25496ea1d3d878": {
-      "matchup": "Wisconsin Badgers @ Northwestern Wildcats",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-02T02:00:00Z",
-      "game_total": 140.5,
-      "team_totals": {
-        "Northwestern Wildcats": 65.5,
-        "Wisconsin Badgers": 71.5
-      }
-    },
-    "78065557ff13ff5a157752feff11add5": {
-      "matchup": "Syracuse Orange @ Oklahoma Sooners",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-02T02:00:00Z",
-      "game_total": 145.5,
-      "team_totals": {
-        "Oklahoma Sooners": 75.5,
-        "Syracuse Orange": 71.5
-      }
-    },
-    "25cdb8b6eab9ab98c640237d460939ba": {
-      "matchup": "Ole Miss Rebels @ Virginia Tech Hokies",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-02T02:00:00Z",
-      "game_total": 146.5,
-      "team_totals": {
-        "Ole Miss Rebels": 74.5,
-        "Virginia Tech Hokies": 74.5
-      }
-    },
-    "5cec71a3b1047e2820ad4b788c0ff711": {
-      "matchup": "Portland Pilots @ UC Davis Aggies",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-02T02:00:00Z",
-      "game_total": 145.0,
-      "team_totals": {
-        "Portland Pilots": 73.5,
-        "UC Davis Aggies": 76.5
-      }
-    },
-    "4637c08fac960e514089e8dce0ebaac3": {
-      "matchup": "Duke Blue Devils @ Florida Gators",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-02T02:30:00Z",
-      "game_total": 151.0,
-      "team_totals": {
-        "Duke Blue Devils": 74.5,
-        "Florida Gators": 78.5
-      }
-    },
-    "a9496b6a6ab4c16821a17a7740b46e85": {
-      "matchup": "Hawai'i Rainbow Warriors @ San Diego Toreros",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-02T02:30:00Z",
-      "game_total": 140.0,
-      "team_totals": {
-        "Hawai'i Rainbow Warriors": 67.5,
-        "San Diego Toreros": 73.5
-      }
-    },
-    "96373e5c4048fba07b992ad29646ee87": {
-      "matchup": "Hofstra Pride @ Saint Mary's Gaels",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-02T02:30:00Z",
-      "game_total": 140.0,
-      "team_totals": {
-        "Hofstra Pride": 59.5,
-        "Saint Mary's Gaels": 83.5
-      }
-    },
-    "c997288951258e29128dd17b3d38801e": {
-      "matchup": "Norfolk St Spartans @ Seattle Redhawks",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-02T03:00:00Z",
-      "game_total": 138.0,
-      "team_totals": {
-        "Norfolk St Spartans": 58.5,
-        "Seattle Redhawks": 79.5
-      }
-    },
-    "6109ba6156a70a274f6c68c981a89663": {
-      "matchup": "Oregon Ducks @ UCLA Bruins",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-02T03:00:00Z",
-      "game_total": 145.5,
-      "team_totals": {
-        "Oregon Ducks": 67.5,
-        "UCLA Bruins": 79.5
-      }
-    },
     "120fc94554e50c8a69e40fc70338d29d": {
       "matchup": "Valencia Basket @ Anadolu Efes",
       "sport": "basketball_euroleague",
@@ -715,60 +538,6 @@
       "group": "big",
       "commence_time": "2026-12-04T08:36:00Z",
       "game_total": null,
-      "team_totals": {}
-    },
-    "f20ffee436df5e851cd1a97a25a087e4": {
-      "matchup": "Dallas Stars @ Seattle Kraken",
-      "sport": "icehockey_nhl",
-      "label": "NHL",
-      "group": "hockey",
-      "commence_time": "2026-12-02T02:50:00Z",
-      "game_total": 6.0,
-      "team_totals": {
-        "Dallas Stars": 3.5,
-        "Seattle Kraken": 2.5
-      }
-    },
-    "d54abe02837015c791eca34685669b40": {
-      "matchup": "Minnesota Wild @ Anaheim Ducks",
-      "sport": "icehockey_nhl",
-      "label": "NHL",
-      "group": "hockey",
-      "commence_time": "2026-12-02T03:10:00Z",
-      "game_total": 6.5,
-      "team_totals": {
-        "Anaheim Ducks": 2.5,
-        "Minnesota Wild": 3.5
-      }
-    },
-    "50ca2b6f2d713f0d49bced9241511f5c": {
-      "matchup": "Vegas Golden Knights @ Los Angeles Kings",
-      "sport": "icehockey_nhl",
-      "label": "NHL",
-      "group": "hockey",
-      "commence_time": "2026-12-02T03:10:00Z",
-      "game_total": 6.0,
-      "team_totals": {
-        "Los Angeles Kings": 2.5,
-        "Vegas Golden Knights": 3.5
-      }
-    },
-    "cb5f52debb9acf251983a931c39e7ea0": {
-      "matchup": "Bakersfield Condors @ San Jose Barracuda",
-      "sport": "icehockey_ahl",
-      "label": "AHL",
-      "group": "hockey",
-      "commence_time": "2026-12-02T03:00:00Z",
-      "game_total": 5.5,
-      "team_totals": {}
-    },
-    "0e0dde6642cb6bc6664b178aa1745fff": {
-      "matchup": "San Diego Gulls @ Henderson Silver Knights",
-      "sport": "icehockey_ahl",
-      "label": "AHL",
-      "group": "hockey",
-      "commence_time": "2026-12-02T03:00:00Z",
-      "game_total": 5.5,
       "team_totals": {}
     },
     "8273ea96c0564df2566e73755d9b77ec": {
@@ -2382,30 +2151,6 @@
       "game_total": 2.5,
       "team_totals": {}
     },
-    "2dbdfa1ac3e7b7800f68b2f5467dfe76": {
-      "matchup": "Los Angeles Clippers @ Phoenix Suns",
-      "sport": "basketball_nba",
-      "label": "NBA",
-      "group": "big",
-      "commence_time": "2026-12-02T02:10:00Z",
-      "game_total": 222.5,
-      "team_totals": {
-        "Los Angeles Clippers": 107.5,
-        "Phoenix Suns": 113.5
-      }
-    },
-    "91ed2dba95756398ec7febd3bf857aab": {
-      "matchup": "Utah Jazz @ Golden State Warriors",
-      "sport": "basketball_nba",
-      "label": "NBA",
-      "group": "big",
-      "commence_time": "2026-12-02T03:10:00Z",
-      "game_total": 215.5,
-      "team_totals": {
-        "Golden State Warriors": 109.5,
-        "Utah Jazz": 105.5
-      }
-    },
     "88fb69b40d4a7179985fb13ef4952d2e": {
       "matchup": "Minnesota Timberwolves @ Portland Trail Blazers",
       "sport": "basketball_nba",
@@ -2471,18 +2216,6 @@
       "commence_time": "2026-12-02T18:00:00Z",
       "game_total": null,
       "team_totals": {}
-    },
-    "53f52d3ce935c2d20ea97b9fa1ee197d": {
-      "matchup": "Toronto Raptors @ Houston Rockets",
-      "sport": "basketball_nba",
-      "label": "NBA",
-      "group": "big",
-      "commence_time": "2026-12-02T01:40:00Z",
-      "game_total": 214.0,
-      "team_totals": {
-        "Houston Rockets": 111.5,
-        "Toronto Raptors": 105.5
-      }
     },
     "a8ddd8ea1a2ef2bac6ca6bae934e61a9": {
       "matchup": "Al-Ettifaq @ Al-Shabab",
@@ -4192,52 +3925,6 @@
     "0e0dde6642cb6bc6664b178aa1745fff_game_total_near"
   ],
   "checkpoints": {
-    "53f52d3ce935c2d20ea97b9fa1ee197d": {
-      "h1": {
-        "elapsed_min": 93,
-        "game_total": 229.0,
-        "team_totals": {},
-        "at": "2026-12-02T03:15:02.119860+00:00"
-      }
-    },
-    "2dbdfa1ac3e7b7800f68b2f5467dfe76": {
-      "h1": {
-        "elapsed_min": 64,
-        "game_total": 213.0,
-        "team_totals": {},
-        "at": "2026-12-02T03:15:02.119860+00:00"
-      }
-    },
-    "25cdb8b6eab9ab98c640237d460939ba": {
-      "h1": {
-        "elapsed_min": 70,
-        "game_total": 139.5,
-        "team_totals": {
-          "Ole Miss Rebels": 68.5,
-          "Virginia Tech Hokies": 70.5
-        },
-        "at": "2026-12-02T03:15:02.119860+00:00"
-      }
-    },
-    "96373e5c4048fba07b992ad29646ee87": {
-      "h1": {
-        "elapsed_min": 43,
-        "game_total": null,
-        "team_totals": {},
-        "at": "2026-12-02T03:15:02.119860+00:00"
-      }
-    },
-    "a9496b6a6ab4c16821a17a7740b46e85": {
-      "h1": {
-        "elapsed_min": 43,
-        "game_total": 137.5,
-        "team_totals": {
-          "Hawai'i Rainbow Warriors": 67.5,
-          "San Diego Toreros": 71.5
-        },
-        "at": "2026-12-02T03:15:02.119860+00:00"
-      }
-    },
     "88fb69b40d4a7179985fb13ef4952d2e": {
       "h1": {
         "elapsed_min": 85,
