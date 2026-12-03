@@ -3159,15 +3159,6 @@
         "Minnesota Timberwolves": 109.5
       }
     },
-    "f3e7e5fdc163e6ba14b989d423715257": {
-      "matchup": "Miami Hurricanes @ Florida Gators",
-      "sport": "basketball_wncaab",
-      "label": "WNCAAB Women",
-      "group": "big",
-      "commence_time": "2026-12-02T22:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
     "628c2fac1c0904a1cfd5d00519373119": {
       "matchup": "Akron Zips @ Ohio State Buckeyes",
       "sport": "basketball_wncaab",
@@ -3576,15 +3567,6 @@
       "label": "WNCAAB Women",
       "group": "big",
       "commence_time": "2026-12-03T00:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "a7a16e6ee25cbe0631bcfea2ad61a7ad": {
-      "matchup": "Monmouth Hawks @ NJIT Highlanders",
-      "sport": "basketball_wncaab",
-      "label": "WNCAAB Women",
-      "group": "big",
-      "commence_time": "2026-12-02T21:30:00Z",
       "game_total": null,
       "team_totals": {}
     },
