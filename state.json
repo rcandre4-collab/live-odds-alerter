@@ -873,15 +873,6 @@
       "game_total": 2.5,
       "team_totals": {}
     },
-    "dc10f5ff4125d724e0fbfe7efe6d86aa": {
-      "matchup": "Real Madrid @ Real Sociedad",
-      "sport": "soccer_spain_la_liga",
-      "label": "La Liga Spain",
-      "group": "soccer",
-      "commence_time": "2026-12-02T18:00:00Z",
-      "game_total": 3.75,
-      "team_totals": {}
-    },
     "b8a455b28ca30fd95640228161c7c5c5": {
       "matchup": "Atl\u00e9tico Madrid @ Barcelona",
       "sport": "soccer_spain_la_liga",
@@ -2088,60 +2079,6 @@
       "game_total": 2.5,
       "team_totals": {}
     },
-    "6c73e439d2bd96fd6a30c2acf5c7543b": {
-      "matchup": "Nybro Vikings IF @ AIK",
-      "sport": "icehockey_sweden_allsvenskan",
-      "label": "HockeyAllsvenskan Sweden",
-      "group": "hockey",
-      "commence_time": "2026-12-02T18:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "e93886291a51bbc3544722d622daf3de": {
-      "matchup": "Leksands IF @ Almtuna IS",
-      "sport": "icehockey_sweden_allsvenskan",
-      "label": "HockeyAllsvenskan Sweden",
-      "group": "hockey",
-      "commence_time": "2026-12-02T18:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "71410199942b7ef81081a6cd7cf067a7": {
-      "matchup": "BIK Karlskoga @ Kalmar HC",
-      "sport": "icehockey_sweden_allsvenskan",
-      "label": "HockeyAllsvenskan Sweden",
-      "group": "hockey",
-      "commence_time": "2026-12-02T18:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "1e2c2bc436115fc489c87acc76fc8ca5": {
-      "matchup": "V\u00e4ster\u00e5s IK @ IK Oskarshamn",
-      "sport": "icehockey_sweden_allsvenskan",
-      "label": "HockeyAllsvenskan Sweden",
-      "group": "hockey",
-      "commence_time": "2026-12-02T18:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "a7a5e333b6423ac45b17b8a2fd8ccd36": {
-      "matchup": "Visby/Roma HK @ Modo Hockey",
-      "sport": "icehockey_sweden_allsvenskan",
-      "label": "HockeyAllsvenskan Sweden",
-      "group": "hockey",
-      "commence_time": "2026-12-02T18:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "c09e6eaf3ca51a56979aa68d15d05fee": {
-      "matchup": "S\u00f6dert\u00e4lje SK @ \u00d6stersunds IK",
-      "sport": "icehockey_sweden_allsvenskan",
-      "label": "HockeyAllsvenskan Sweden",
-      "group": "hockey",
-      "commence_time": "2026-12-02T18:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
     "a8ddd8ea1a2ef2bac6ca6bae934e61a9": {
       "matchup": "Al-Ettifaq @ Al-Shabab",
       "sport": "soccer_saudi_arabia_pro_league",
@@ -2894,15 +2831,6 @@
         "Dallas Mavericks": 109.5,
         "Orlando Magic": 108.5
       }
-    },
-    "df3ea97ab4f665f8877cebb37e057e9e": {
-      "matchup": "Jackson St Tigers @ Memphis Tigers",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-02T17:00:00Z",
-      "game_total": null,
-      "team_totals": {}
     },
     "dff2d965dcd6eaf286ec34a1be7bb4ec": {
       "matchup": "Harvard Crimson @ New Hampshire Wildcats",
