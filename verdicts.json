@@ -1,26 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-03T23:29:06Z",
+ "updated_at": "2026-12-04T00:29:06Z",
  "verdicts": {
-  "31c1e98a02f489f37ce6a70685e5e085": {
-   "matchup": "Coastal Carolina Chanticleers @ Queens University Royals",
-   "league": "NCAAB Men",
-   "commence_time": "2026-12-03T00:00:00Z",
-   "generated_at": "2026-12-02T22:35:17Z",
-   "source": "on-the-fly pregame run 2026-12-02 17:25 EST",
-   "elements": {
-    "game_total": {
-     "direction": "over",
-     "strong": true,
-     "signals": {
-      "models": "over",
-      "ai": "over",
-      "money": "not found",
-      "experts": "over"
-     }
-    }
-   }
-  },
   "0d391388425ed0aef7921cc3879e6671": {
    "matchup": "Charleston Cougars @ Charlotte 49ers",
    "league": "NCAAB Men",
@@ -112,6 +93,63 @@
       "ai": "over",
       "money": "over",
       "experts": "under"
+     }
+    }
+   }
+  },
+  "82cce98545aaab9a51634895ec0b346d": {
+   "matchup": "Wright St Raiders @ Milwaukee Panthers",
+   "league": "NCAAB Men",
+   "commence_time": "2026-12-04T01:00:00Z",
+   "generated_at": "2026-12-04T00:29:06Z",
+   "source": "pregame-hour-analysis 2026-12-03 19:29 EST",
+   "elements": {
+    "game_total": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "over",
+      "money": "over",
+      "experts": "over"
+     }
+    }
+   }
+  },
+  "80ae13a61e00df7bfed432daae8d5806": {
+   "matchup": "UC Davis Aggies @ North Dakota St Bison",
+   "league": "NCAAB Men",
+   "commence_time": "2026-12-04T01:00:00Z",
+   "generated_at": "2026-12-04T00:29:06Z",
+   "source": "pregame-hour-analysis 2026-12-03 19:29 EST",
+   "elements": {
+    "game_total": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "mixed",
+      "money": "over",
+      "experts": "over"
+     }
+    }
+   }
+  },
+  "e429ae49c9b35b02a5e6eeb274b881cc": {
+   "matchup": "Washington St Cougars @ Southern Illinois Salukis",
+   "league": "NCAAB Men",
+   "commence_time": "2026-12-04T01:00:00Z",
+   "generated_at": "2026-12-04T00:29:06Z",
+   "source": "pregame-hour-analysis 2026-12-03 19:29 EST",
+   "elements": {
+    "game_total": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "over",
+      "money": "over",
+      "experts": "over"
      }
     }
    }
