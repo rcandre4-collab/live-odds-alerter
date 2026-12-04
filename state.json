@@ -414,15 +414,6 @@
       "game_total": null,
       "team_totals": {}
     },
-    "cf4c707a81b0eb33eadb7432a6dea13c": {
-      "matchup": "Pallacanestro Olimpia Milano @ Hapoel Tel Aviv",
-      "sport": "basketball_euroleague",
-      "label": "EuroLeague",
-      "group": "big",
-      "commence_time": "2026-12-03T18:45:00Z",
-      "game_total": 173.5,
-      "team_totals": {}
-    },
     "d896b28c29cd81f60519041d67cd1361": {
       "matchup": "Paris Basketball @ FC Bayern M\u00fcnchen",
       "sport": "basketball_euroleague",
@@ -501,69 +492,6 @@
       "label": "NBL Australia",
       "group": "big",
       "commence_time": "2026-12-04T08:36:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "41b607de0fa8472700c46520d3859928": {
-      "matchup": "Bryn\u00e4s IF @ Malm\u00f6 Redhawks",
-      "sport": "icehockey_sweden_hockey_league",
-      "label": "SHL Sweden",
-      "group": "hockey",
-      "commence_time": "2026-12-03T18:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "fcb4d44c4cb420f6069bea9ee9541b6b": {
-      "matchup": "Djurg\u00e5rdens IF @ IF Bj\u00f6rkl\u00f6ven",
-      "sport": "icehockey_sweden_hockey_league",
-      "label": "SHL Sweden",
-      "group": "hockey",
-      "commence_time": "2026-12-03T18:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "073063ebe4a8a364affa04f8d1a402c0": {
-      "matchup": "Timr\u00e5 IK @ Fr\u00f6lunda HC",
-      "sport": "icehockey_sweden_hockey_league",
-      "label": "SHL Sweden",
-      "group": "hockey",
-      "commence_time": "2026-12-03T18:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "d162a1bb254ce97c5d3133b0ecd86fdb": {
-      "matchup": "F\u00e4rjestad BK @ Link\u00f6ping HC",
-      "sport": "icehockey_sweden_hockey_league",
-      "label": "SHL Sweden",
-      "group": "hockey",
-      "commence_time": "2026-12-03T18:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "3f96c1a5d0f5b8057cb52a7c402c900b": {
-      "matchup": "Skellefte\u00e5 AIK @ HV71",
-      "sport": "icehockey_sweden_hockey_league",
-      "label": "SHL Sweden",
-      "group": "hockey",
-      "commence_time": "2026-12-03T18:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "7f259b4054d36abbd4b3788d34cd6418": {
-      "matchup": "Lule\u00e5 HF @ \u00d6rebro HK",
-      "sport": "icehockey_sweden_hockey_league",
-      "label": "SHL Sweden",
-      "group": "hockey",
-      "commence_time": "2026-12-03T18:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "4fe389e628dff5b4d16ef4ac4afb0295": {
-      "matchup": "V\u00e4xj\u00f6 Lakers @ R\u00f6gle BK",
-      "sport": "icehockey_sweden_hockey_league",
-      "label": "SHL Sweden",
-      "group": "hockey",
-      "commence_time": "2026-12-03T18:00:00Z",
       "game_total": null,
       "team_totals": {}
     },
