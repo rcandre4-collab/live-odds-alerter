@@ -531,24 +531,6 @@
       "game_total": null,
       "team_totals": {}
     },
-    "2e58ab9bd0828b5cb63a7266c832313e": {
-      "matchup": "Calgary Wranglers @ Ontario Reign",
-      "sport": "icehockey_ahl",
-      "label": "AHL",
-      "group": "hockey",
-      "commence_time": "2026-12-03T03:00:00Z",
-      "game_total": 5.5,
-      "team_totals": {}
-    },
-    "82d1f3253495c606af21fe2da43804cb": {
-      "matchup": "Tucson Roadrunners @ Coachella Valley Firebirds",
-      "sport": "icehockey_ahl",
-      "label": "AHL",
-      "group": "hockey",
-      "commence_time": "2026-12-03T03:00:00Z",
-      "game_total": 5.5,
-      "team_totals": {}
-    },
     "41b607de0fa8472700c46520d3859928": {
       "matchup": "Bryn\u00e4s IF @ Malm\u00f6 Redhawks",
       "sport": "icehockey_sweden_hockey_league",
@@ -610,24 +592,6 @@
       "group": "hockey",
       "commence_time": "2026-12-03T18:00:00Z",
       "game_total": null,
-      "team_totals": {}
-    },
-    "3774e9d166bf244dff3b36a77d128780": {
-      "matchup": "Los Angeles FC @ St. Louis City SC",
-      "sport": "soccer_usa_mls",
-      "label": "MLS",
-      "group": "soccer",
-      "commence_time": "2026-12-03T01:30:00Z",
-      "game_total": 2.5,
-      "team_totals": {}
-    },
-    "a6702828a0bbc145fc7bbe318f0896a5": {
-      "matchup": "Houston Dynamo @ San Jose Earthquakes",
-      "sport": "soccer_usa_mls",
-      "label": "MLS",
-      "group": "soccer",
-      "commence_time": "2026-12-03T03:00:00Z",
-      "game_total": 2.5,
       "team_totals": {}
     },
     "27758f2fbeb9ab2951a5af9572fa4047": {
@@ -1935,30 +1899,6 @@
       "game_total": null,
       "team_totals": {}
     },
-    "8a7c76b3c978cbf6c99ae29602b9aae8": {
-      "matchup": "Pittsburgh Penguins @ St Louis Blues",
-      "sport": "icehockey_nhl",
-      "label": "NHL",
-      "group": "hockey",
-      "commence_time": "2026-12-03T01:10:00Z",
-      "game_total": 6.5,
-      "team_totals": {
-        "Pittsburgh Penguins": 2.5,
-        "St Louis Blues": 3.5
-      }
-    },
-    "acc75cbc94e4d331aecc8fbaef409406": {
-      "matchup": "Winnipeg Jets @ Utah Mammoth",
-      "sport": "icehockey_nhl",
-      "label": "NHL",
-      "group": "hockey",
-      "commence_time": "2026-12-03T02:40:00Z",
-      "game_total": 6.5,
-      "team_totals": {
-        "Utah Mammoth": 3.5,
-        "Winnipeg Jets": 2.5
-      }
-    },
     "01548e41e7ba5318bb25c9bc2a32f73d": {
       "matchup": "Minnesota Vikings @ New England Patriots",
       "sport": "americanfootball_nfl",
@@ -2003,54 +1943,6 @@
       "commence_time": "2026-12-13T18:00:00Z",
       "game_total": null,
       "team_totals": {}
-    },
-    "a1e6de342c0d254c35fc6761f75bde99": {
-      "matchup": "Ohio State Buckeyes @ Nebraska Cornhuskers",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-03T01:30:00Z",
-      "game_total": 152.0,
-      "team_totals": {
-        "Nebraska Cornhuskers": 79.5,
-        "Ohio State Buckeyes": 71.5
-      }
-    },
-    "313873fe11a1d53d5bd7012191be870b": {
-      "matchup": "Alabama Crimson Tide @ Miami Hurricanes",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-03T02:15:00Z",
-      "game_total": 168.5,
-      "team_totals": {
-        "Alabama Crimson Tide": 81.5,
-        "Miami Hurricanes": 87.5
-      }
-    },
-    "c901d08d08f0da33f21fa3237f6dc2af": {
-      "matchup": "Georgia Tech Yellow Jackets @ Mississippi St Bulldogs",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-03T02:15:00Z",
-      "game_total": 160.5,
-      "team_totals": {
-        "Georgia Tech Yellow Jackets": 73.5,
-        "Mississippi St Bulldogs": 86.5
-      }
-    },
-    "20caafb28642d5facde418736bf29eee": {
-      "matchup": "Stanford Cardinal @ Texas A&M Aggies",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-03T02:15:00Z",
-      "game_total": 155.5,
-      "team_totals": {
-        "Stanford Cardinal": 72.5,
-        "Texas A&M Aggies": 84.5
-      }
     },
     "74ac3126d3063f0454ed283c8db033ad": {
       "matchup": "Washington Huskies @ USC Trojans",
@@ -2154,102 +2046,6 @@
       "game_total": null,
       "team_totals": {}
     },
-    "bf315790dcd58cba0c9302282215b439": {
-      "matchup": "Tulane Green Wave @ Southern Miss Golden Eagles",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-03T01:30:00Z",
-      "game_total": 149.0,
-      "team_totals": {
-        "Southern Miss Golden Eagles": 76.5,
-        "Tulane Green Wave": 74.5
-      }
-    },
-    "221eee6f882cfef32ec1dfc3b0ba780c": {
-      "matchup": "Austin Peay Governors @ Wyoming Cowboys",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-03T02:00:00Z",
-      "game_total": 149.0,
-      "team_totals": {
-        "Austin Peay Governors": 67.5,
-        "Wyoming Cowboys": 80.5
-      }
-    },
-    "3acd5ec39419a358617ff6c83ffd146d": {
-      "matchup": "California Golden Bears @ Utah Utes",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-03T02:00:00Z",
-      "game_total": 141.5,
-      "team_totals": {
-        "California Golden Bears": 70.5,
-        "Utah Utes": 70.5
-      }
-    },
-    "dd8d5ceab13a05b5987d0ca0b9eda3a7": {
-      "matchup": "Fresno St Bulldogs @ Santa Clara Broncos",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-03T03:00:00Z",
-      "game_total": 161.0,
-      "team_totals": {
-        "Fresno St Bulldogs": 73.5,
-        "Santa Clara Broncos": 86.5
-      }
-    },
-    "b907929fdd00ef3bb1cc03617b96f91b": {
-      "matchup": "Pacific Tigers @ Nevada Wolf Pack",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-03T03:00:00Z",
-      "game_total": 140.0,
-      "team_totals": {
-        "Nevada Wolf Pack": 75.5,
-        "Pacific Tigers": 64.5
-      }
-    },
-    "731b34ee84e8f0c21c88545e287b0fd9": {
-      "matchup": "UNLV Rebels @ San Francisco Dons",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-03T03:00:00Z",
-      "game_total": 152.5,
-      "team_totals": {
-        "San Francisco Dons": 76.5,
-        "UNLV Rebels": 74.5
-      }
-    },
-    "08eea00093454e2dd82966653810392e": {
-      "matchup": "Brooklyn Nets @ Oklahoma City Thunder",
-      "sport": "basketball_nba",
-      "label": "NBA",
-      "group": "big",
-      "commence_time": "2026-12-03T01:10:00Z",
-      "game_total": 223.0,
-      "team_totals": {
-        "Brooklyn Nets": 104.5,
-        "Oklahoma City Thunder": 116.5
-      }
-    },
-    "f329f72e7960849140f1eff6f520faec": {
-      "matchup": "Orlando Magic @ Dallas Mavericks",
-      "sport": "basketball_nba",
-      "label": "NBA",
-      "group": "big",
-      "commence_time": "2026-12-03T01:10:00Z",
-      "game_total": 218.0,
-      "team_totals": {
-        "Dallas Mavericks": 109.5,
-        "Orlando Magic": 108.5
-      }
-    },
     "ba18ea085685f086bce56cf732b934c3": {
       "matchup": "Colorado Eagles @ Charlotte Checkers",
       "sport": "icehockey_ahl",
@@ -2286,66 +2082,6 @@
       "game_total": 2.0,
       "team_totals": {}
     },
-    "d89cd439ff435e1db83d44923cf86a8b": {
-      "matchup": "Indiana Pacers @ Atlanta Hawks",
-      "sport": "basketball_nba",
-      "label": "NBA",
-      "group": "big",
-      "commence_time": "2026-12-03T01:10:00Z",
-      "game_total": 227.0,
-      "team_totals": {
-        "Atlanta Hawks": 115.5,
-        "Indiana Pacers": 110.5
-      }
-    },
-    "f2b7cc0c36071ee24feaa580d5eb84d5": {
-      "matchup": "Los Angeles Lakers @ New Orleans Pelicans",
-      "sport": "basketball_nba",
-      "label": "NBA",
-      "group": "big",
-      "commence_time": "2026-12-03T01:10:00Z",
-      "game_total": 229.5,
-      "team_totals": {
-        "Los Angeles Lakers": 119.5,
-        "New Orleans Pelicans": 109.5
-      }
-    },
-    "4e780cd917acc3de4a557ee4e415de25": {
-      "matchup": "New York Knicks @ Milwaukee Bucks",
-      "sport": "basketball_nba",
-      "label": "NBA",
-      "group": "big",
-      "commence_time": "2026-12-03T01:10:00Z",
-      "game_total": 223.0,
-      "team_totals": {
-        "Milwaukee Bucks": 106.5,
-        "New York Knicks": 113.5
-      }
-    },
-    "f25c768a00d5a173b1e5e22a7176427c": {
-      "matchup": "Toronto Raptors @ San Antonio Spurs",
-      "sport": "basketball_nba",
-      "label": "NBA",
-      "group": "big",
-      "commence_time": "2026-12-03T01:10:00Z",
-      "game_total": 214.0,
-      "team_totals": {
-        "San Antonio Spurs": 114.5,
-        "Toronto Raptors": 101.5
-      }
-    },
-    "be2d10da3652e53c2cbb8a42c29a9e3e": {
-      "matchup": "Sacramento Kings @ Phoenix Suns",
-      "sport": "basketball_nba",
-      "label": "NBA",
-      "group": "big",
-      "commence_time": "2026-12-03T02:10:00Z",
-      "game_total": 221.5,
-      "team_totals": {
-        "Phoenix Suns": 115.5,
-        "Sacramento Kings": 105.5
-      }
-    },
     "5766d2e354a9bec31d848846edcf899e": {
       "matchup": "Minnesota Timberwolves @ Los Angeles Clippers",
       "sport": "basketball_nba",
@@ -2357,24 +2093,6 @@
         "Los Angeles Clippers": 104.5,
         "Minnesota Timberwolves": 109.5
       }
-    },
-    "01ed501188bc3c6b7d0df7ef4c33be2d": {
-      "matchup": "Georgia Bulldogs @ SMU Mustangs",
-      "sport": "basketball_wncaab",
-      "label": "WNCAAB Women",
-      "group": "big",
-      "commence_time": "2026-12-03T02:15:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "40ae36ad2434abce35c82b81f953addc": {
-      "matchup": "Louisville Cardinals @ Texas Longhorns",
-      "sport": "basketball_wncaab",
-      "label": "WNCAAB Women",
-      "group": "big",
-      "commence_time": "2026-12-03T02:15:00Z",
-      "game_total": null,
-      "team_totals": {}
     },
     "74a492badcfb5a143c15071563f351b9": {
       "matchup": "Columbus Blue Jackets @ Carolina Hurricanes",
