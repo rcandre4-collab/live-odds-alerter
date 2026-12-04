@@ -414,42 +414,6 @@
       "game_total": null,
       "team_totals": {}
     },
-    "d896b28c29cd81f60519041d67cd1361": {
-      "matchup": "Paris Basketball @ FC Bayern M\u00fcnchen",
-      "sport": "basketball_euroleague",
-      "label": "EuroLeague",
-      "group": "big",
-      "commence_time": "2026-12-03T19:00:00Z",
-      "game_total": 186.5,
-      "team_totals": {}
-    },
-    "9fdd609365f95acc1e8ef70d8826f910": {
-      "matchup": "FC Barcelona B\u00e0squet @ Real Madrid",
-      "sport": "basketball_euroleague",
-      "label": "EuroLeague",
-      "group": "big",
-      "commence_time": "2026-12-03T19:45:00Z",
-      "game_total": 183.5,
-      "team_totals": {}
-    },
-    "1541d25fb5afda8a9ce685cb59af2ac6": {
-      "matchup": "KK Partizan NIS @ Virtus Segafredo Bologna",
-      "sport": "basketball_euroleague",
-      "label": "EuroLeague",
-      "group": "big",
-      "commence_time": "2026-12-03T20:00:00Z",
-      "game_total": 167.0,
-      "team_totals": {}
-    },
-    "7a79498f7d917143e130d512d0521bbe": {
-      "matchup": "Maccabi Tel Aviv @ Saski Baskonia",
-      "sport": "basketball_euroleague",
-      "label": "EuroLeague",
-      "group": "big",
-      "commence_time": "2026-12-03T20:00:00Z",
-      "game_total": 175.5,
-      "team_totals": {}
-    },
     "019d35864041ace9e783a4c6afa43b22": {
       "matchup": "Panathinaikos @ Be\u015fikta\u015f J.K.",
       "sport": "basketball_euroleague",
@@ -502,15 +466,6 @@
       "group": "soccer",
       "commence_time": "2026-12-06T17:00:00Z",
       "game_total": 3.5,
-      "team_totals": {}
-    },
-    "0c1ccc010b185ada698661a21316696c": {
-      "matchup": "Fulham @ Tottenham Hotspur",
-      "sport": "soccer_epl",
-      "label": "EPL England",
-      "group": "soccer",
-      "commence_time": "2026-12-03T20:00:00Z",
-      "game_total": 2.5,
       "team_totals": {}
     },
     "04d179c8e39e54b01cb2a4477a92b5f5": {
