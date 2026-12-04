@@ -504,15 +504,6 @@
       "game_total": null,
       "team_totals": {}
     },
-    "18f7faea53bd7c34cf9fe86fdee452c6": {
-      "matchup": "Perth Wildcats @ Brisbane Bullets",
-      "sport": "basketball_nbl",
-      "label": "NBL Australia",
-      "group": "big",
-      "commence_time": "2026-12-03T09:06:00Z",
-      "game_total": 193.5,
-      "team_totals": {}
-    },
     "1e7144a085f33dbfeb61f671e3a1a02c": {
       "matchup": "Melbourne United @ New Zealand Breakers",
       "sport": "basketball_nbl",
@@ -1809,24 +1800,6 @@
       "game_total": 2.5,
       "team_totals": {}
     },
-    "a8ddd8ea1a2ef2bac6ca6bae934e61a9": {
-      "matchup": "Al-Ettifaq @ Al-Shabab",
-      "sport": "soccer_saudi_arabia_pro_league",
-      "label": "Pro League Saudi Arabia",
-      "group": "soccer",
-      "commence_time": "2026-12-03T14:40:00Z",
-      "game_total": 3.0,
-      "team_totals": {}
-    },
-    "b830563e091ad5d2e3799ec51202825a": {
-      "matchup": "Abha Club @ Al-Taawoun",
-      "sport": "soccer_saudi_arabia_pro_league",
-      "label": "Pro League Saudi Arabia",
-      "group": "soccer",
-      "commence_time": "2026-12-03T14:45:00Z",
-      "game_total": 2.5,
-      "team_totals": {}
-    },
     "c985f1de7582c30c0c957430ad806502": {
       "matchup": "Diriyah Club @ Al-Hilal",
       "sport": "soccer_saudi_arabia_pro_league",
@@ -2388,15 +2361,6 @@
       "label": "NCAAB Men",
       "group": "big",
       "commence_time": "2026-12-04T03:30:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "eb703cd244b584a74f7224bed1e84800": {
-      "matchup": "JYP @ Tappara",
-      "sport": "icehockey_liiga",
-      "label": "Liiga Finland",
-      "group": "hockey",
-      "commence_time": "2026-12-03T16:30:00Z",
       "game_total": null,
       "team_totals": {}
     },
