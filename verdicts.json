@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-04T02:29:06Z",
+ "updated_at": "2026-12-04T06:22:00Z",
  "verdicts": {
   "120fc94554e50c8a69e40fc70338d29d": {
    "matchup": "Valencia Basket @ Anadolu Efes",
@@ -141,6 +141,25 @@
    "commence_time": "2026-12-04T03:00:00Z",
    "generated_at": "2026-12-04T02:29:06Z",
    "source": "pregame-hour-analysis 2026-12-03 21:29 EST",
+   "elements": {
+    "game_total": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "over",
+      "money": "not found",
+      "experts": "over"
+     }
+    }
+   }
+  },
+  "1e7144a085f33dbfeb61f671e3a1a02c": {
+   "matchup": "Melbourne United @ New Zealand Breakers",
+   "league": "NBL Australia",
+   "commence_time": "2026-12-04T06:36:00Z",
+   "generated_at": "2026-12-04T06:22:00Z",
+   "source": "pregame-hour-analysis 2026-12-04 12:59 AM EST",
    "elements": {
     "game_total": {
      "direction": "over",
