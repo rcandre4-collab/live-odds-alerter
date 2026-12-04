@@ -414,24 +414,6 @@
       "game_total": null,
       "team_totals": {}
     },
-    "120fc94554e50c8a69e40fc70338d29d": {
-      "matchup": "Valencia Basket @ Anadolu Efes",
-      "sport": "basketball_euroleague",
-      "label": "EuroLeague",
-      "group": "big",
-      "commence_time": "2026-12-03T17:30:00Z",
-      "game_total": 179.5,
-      "team_totals": {}
-    },
-    "00b8c7596dd7b18c072df1738fde833d": {
-      "matchup": "KK Crvena zvezda @ Fenerbahce SK",
-      "sport": "basketball_euroleague",
-      "label": "EuroLeague",
-      "group": "big",
-      "commence_time": "2026-12-03T17:45:00Z",
-      "game_total": 164.0,
-      "team_totals": {}
-    },
     "cf4c707a81b0eb33eadb7432a6dea13c": {
       "matchup": "Pallacanestro Olimpia Milano @ Hapoel Tel Aviv",
       "sport": "basketball_euroleague",
@@ -1798,15 +1780,6 @@
       "group": "soccer",
       "commence_time": "2026-12-06T05:00:00Z",
       "game_total": 2.5,
-      "team_totals": {}
-    },
-    "c985f1de7582c30c0c957430ad806502": {
-      "matchup": "Diriyah Club @ Al-Hilal",
-      "sport": "soccer_saudi_arabia_pro_league",
-      "label": "Pro League Saudi Arabia",
-      "group": "soccer",
-      "commence_time": "2026-12-03T17:30:00Z",
-      "game_total": 3.5,
       "team_totals": {}
     },
     "74b65cf63e1898644fa9e4f80b752562": {
