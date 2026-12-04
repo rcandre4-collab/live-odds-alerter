@@ -1,45 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-04T00:29:06Z",
+ "updated_at": "2026-12-04T02:29:06Z",
  "verdicts": {
-  "0d391388425ed0aef7921cc3879e6671": {
-   "matchup": "Charleston Cougars @ Charlotte 49ers",
-   "league": "NCAAB Men",
-   "commence_time": "2026-12-03T01:00:00Z",
-   "generated_at": "2026-12-03T00:29:06Z",
-   "source": "pregame-hour-analysis 2026-12-02 19:29 EST",
-   "elements": {
-    "game_total": {
-     "direction": "under",
-     "strong": true,
-     "signals": {
-      "models": "under",
-      "ai": "under",
-      "money": "under",
-      "experts": "mixed"
-     }
-    }
-   }
-  },
-  "dd384d568ec7a3b3d2346ee81b5077af": {
-   "matchup": "Houston Christian Huskies @ Louisiana Ragin' Cajuns",
-   "league": "NCAAB Men",
-   "commence_time": "2026-12-03T01:00:00Z",
-   "generated_at": "2026-12-03T00:29:06Z",
-   "source": "pregame-hour-analysis 2026-12-02 19:29 EST",
-   "elements": {
-    "game_total": {
-     "direction": "over",
-     "strong": true,
-     "signals": {
-      "models": "over",
-      "ai": "over",
-      "money": "over",
-      "experts": "over"
-     }
-    }
-   }
-  },
   "120fc94554e50c8a69e40fc70338d29d": {
    "matchup": "Valencia Basket @ Anadolu Efes",
    "league": "EuroLeague",
@@ -149,6 +111,44 @@
       "models": "over",
       "ai": "over",
       "money": "over",
+      "experts": "over"
+     }
+    }
+   }
+  },
+  "23b633245bbe06d66ab847708b80de95": {
+   "matchup": "Sacramento St Hornets @ CSU Fullerton Titans",
+   "league": "NCAAB Men",
+   "commence_time": "2026-12-04T03:00:00Z",
+   "generated_at": "2026-12-04T02:29:06Z",
+   "source": "pregame-hour-analysis 2026-12-03 21:29 EST",
+   "elements": {
+    "game_total": {
+     "direction": "under",
+     "strong": true,
+     "signals": {
+      "models": "under",
+      "ai": "under",
+      "money": "not found",
+      "experts": "under"
+     }
+    }
+   }
+  },
+  "f9252b8d5b3b08ec4eb8cebf42bb5bec": {
+   "matchup": "Utah Valley Wolverines @ Long Beach St 49ers",
+   "league": "NCAAB Men",
+   "commence_time": "2026-12-04T03:00:00Z",
+   "generated_at": "2026-12-04T02:29:06Z",
+   "source": "pregame-hour-analysis 2026-12-03 21:29 EST",
+   "elements": {
+    "game_total": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "over",
+      "money": "not found",
       "experts": "over"
      }
     }
