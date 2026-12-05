@@ -402,15 +402,6 @@
       "game_total": null,
       "team_totals": {}
     },
-    "c806ad81afcad6c844a1b6f9e3da693d": {
-      "matchup": "ASVEL Lyon Villeurbanne @ Olympiacos",
-      "sport": "basketball_euroleague",
-      "label": "EuroLeague",
-      "group": "big",
-      "commence_time": "2026-12-04T19:15:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
     "27758f2fbeb9ab2951a5af9572fa4047": {
       "matchup": "FC Cincinnati @ Charlotte FC",
       "sport": "soccer_usa_mls",
@@ -690,15 +681,6 @@
       "game_total": 2.25,
       "team_totals": {}
     },
-    "7a3763ed676aa657abff78f841bb851c": {
-      "matchup": "AS Roma @ Bologna",
-      "sport": "soccer_italy_serie_a",
-      "label": "Serie A Italy",
-      "group": "soccer",
-      "commence_time": "2026-12-04T19:45:00Z",
-      "game_total": 2.75,
-      "team_totals": {}
-    },
     "a57d8cacc423d2a63545b240790dcdba": {
       "matchup": "Como @ Monza",
       "sport": "soccer_italy_serie_a",
@@ -870,15 +852,6 @@
       "game_total": 3.0,
       "team_totals": {}
     },
-    "4535d59d6670cc8342d5e6b40ce76fb4": {
-      "matchup": "SC Paderborn @ Bayern Munich",
-      "sport": "soccer_germany_bundesliga",
-      "label": "Bundesliga Germany",
-      "group": "soccer",
-      "commence_time": "2026-12-04T19:30:00Z",
-      "game_total": 4.0,
-      "team_totals": {}
-    },
     "5089643216359c9456d425930e6c57d9": {
       "matchup": "1. FC K\u00f6ln @ Augsburg",
       "sport": "soccer_germany_bundesliga",
@@ -1029,15 +1002,6 @@
       "label": "Bundesliga Germany",
       "group": "soccer",
       "commence_time": "2026-12-13T18:30:00Z",
-      "game_total": 3.25,
-      "team_totals": {}
-    },
-    "2d7a5b011f0c4376e6b5ecf66eb23c38": {
-      "matchup": "Paris Saint Germain @ Toulouse",
-      "sport": "soccer_france_ligue_one",
-      "label": "Ligue 1 France",
-      "group": "soccer",
-      "commence_time": "2026-12-04T19:45:00Z",
       "game_total": 3.25,
       "team_totals": {}
     },
