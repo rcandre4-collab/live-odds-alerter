@@ -1,64 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-04T06:22:00Z",
+ "updated_at": "2026-12-05T00:29:06Z",
  "verdicts": {
-  "120fc94554e50c8a69e40fc70338d29d": {
-   "matchup": "Valencia Basket @ Anadolu Efes",
-   "league": "EuroLeague",
-   "commence_time": "2026-12-03T17:30:00Z",
-   "generated_at": "2026-12-03T16:59:06Z",
-   "source": "pregame-hour-analysis 2026-12-03 11:59 EST",
-   "elements": {
-    "team_total:Valencia Basket": {
-     "direction": "under",
-     "strong": true,
-     "signals": {
-      "models": "under",
-      "ai": "under",
-      "money": "not found",
-      "experts": "under"
-     }
-    }
-   }
-  },
-  "9fdd609365f95acc1e8ef70d8826f910": {
-   "matchup": "FC Barcelona B\u00e0squet @ Real Madrid",
-   "league": "EuroLeague",
-   "commence_time": "2026-12-03T19:45:00Z",
-   "generated_at": "2026-12-03T18:59:06Z",
-   "source": "pregame-hour-analysis 2026-12-03 13:59 EST",
-   "elements": {
-    "game_total": {
-     "direction": "under",
-     "strong": true,
-     "signals": {
-      "models": "under",
-      "ai": "under",
-      "money": "not found",
-      "experts": "under"
-     }
-    }
-   }
-  },
-  "0469ce9d4fa1c43e1fa013744e045631": {
-   "matchup": "James Madison Dukes @ Elon Phoenix",
-   "league": "NCAAB Men",
-   "commence_time": "2026-12-04T00:00:00Z",
-   "generated_at": "2026-12-03T23:29:06Z",
-   "source": "pregame-hour-analysis 2026-12-03 18:29 EST",
-   "elements": {
-    "game_total": {
-     "direction": "over",
-     "strong": true,
-     "signals": {
-      "models": "over",
-      "ai": "over",
-      "money": "over",
-      "experts": "under"
-     }
-    }
-   }
-  },
   "82cce98545aaab9a51634895ec0b346d": {
    "matchup": "Wright St Raiders @ Milwaukee Panthers",
    "league": "NCAAB Men",
@@ -162,6 +105,35 @@
    "source": "pregame-hour-analysis 2026-12-04 12:59 AM EST",
    "elements": {
     "game_total": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "over",
+      "money": "not found",
+      "experts": "over"
+     }
+    }
+   }
+  },
+  "f88bd531ffad85e814601239984360c9": {
+   "matchup": "Texas Tech Red Raiders @ Utah Utes",
+   "league": "NCAAF",
+   "commence_time": "2026-12-05T01:00:00Z",
+   "generated_at": "2026-12-05T00:29:06Z",
+   "source": "pregame-hour-analysis 2026-12-04 19:29 EST",
+   "elements": {
+    "game_total": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "under",
+      "ai": "over",
+      "money": "over",
+      "experts": "over"
+     }
+    },
+    "team_total:Utah Utes": {
      "direction": "over",
      "strong": true,
      "signals": {
