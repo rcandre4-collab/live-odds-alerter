@@ -402,15 +402,6 @@
       "game_total": null,
       "team_totals": {}
     },
-    "0a61deda5ba5cf557f9e60fcb2241c6c": {
-      "matchup": "Dubai Basketball @ \u017dalgiris",
-      "sport": "basketball_euroleague",
-      "label": "EuroLeague",
-      "group": "big",
-      "commence_time": "2026-12-04T18:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
     "c806ad81afcad6c844a1b6f9e3da693d": {
       "matchup": "ASVEL Lyon Villeurbanne @ Olympiacos",
       "sport": "basketball_euroleague",
