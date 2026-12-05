@@ -402,15 +402,6 @@
       "game_total": null,
       "team_totals": {}
     },
-    "019d35864041ace9e783a4c6afa43b22": {
-      "matchup": "Panathinaikos @ Be\u015fikta\u015f J.K.",
-      "sport": "basketball_euroleague",
-      "label": "EuroLeague",
-      "group": "big",
-      "commence_time": "2026-12-04T17:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
     "0a61deda5ba5cf557f9e60fcb2241c6c": {
       "matchup": "Dubai Basketball @ \u017dalgiris",
       "sport": "basketball_euroleague",
@@ -1626,15 +1617,6 @@
       "game_total": 2.5,
       "team_totals": {}
     },
-    "d133fa5b326e55af1529ff6a397b5e76": {
-      "matchup": "Al-Qadsiah @ Al-Nassr",
-      "sport": "soccer_saudi_arabia_pro_league",
-      "label": "Pro League Saudi Arabia",
-      "group": "soccer",
-      "commence_time": "2026-12-04T17:30:00Z",
-      "game_total": 3.5,
-      "team_totals": {}
-    },
     "4d1031653e876314ca14961f81440662": {
       "matchup": "Al-Fateh @ Al-Fayha",
       "sport": "soccer_saudi_arabia_pro_league",
@@ -1849,24 +1831,6 @@
       "group": "hockey",
       "commence_time": "2026-12-06T00:00:00Z",
       "game_total": 5.5,
-      "team_totals": {}
-    },
-    "173e073647ef64460700902ae1a5709f": {
-      "matchup": "KooKoo @ HIFK",
-      "sport": "icehockey_liiga",
-      "label": "Liiga Finland",
-      "group": "hockey",
-      "commence_time": "2026-12-04T17:30:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "5031321fe45a2fa0de14d545388fc372": {
-      "matchup": "K\u00e4rp\u00e4t @ Lukko",
-      "sport": "icehockey_liiga",
-      "label": "Liiga Finland",
-      "group": "hockey",
-      "commence_time": "2026-12-04T17:30:00Z",
-      "game_total": null,
       "team_totals": {}
     },
     "f79f3c999c89a9f3ce12a0b2a52bf832": {
