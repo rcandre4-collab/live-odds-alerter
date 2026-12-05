@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-05T01:34:28Z",
+ "updated_at": "2026-12-05T02:20:00Z",
  "verdicts": {
   "23b633245bbe06d66ab847708b80de95": {
    "matchup": "Sacramento St Hornets @ CSU Fullerton Titans",
@@ -102,6 +102,25 @@
       "models": "over",
       "ai": "over",
       "money": "over",
+      "experts": "under"
+     }
+    }
+   }
+  },
+  "efc7c7c4a8de1f77ebb8ecd5d7282038": {
+   "matchup": "San Antonio Spurs @ Dallas Mavericks",
+   "league": "NBA",
+   "commence_time": "2026-12-05T02:40:00Z",
+   "generated_at": "2026-12-05T02:20:00Z",
+   "source": "pregame-hour-analysis 2026-12-04 20:59 EST",
+   "elements": {
+    "game_total": {
+     "direction": "under",
+     "strong": true,
+     "signals": {
+      "models": "under",
+      "ai": "under",
+      "money": "under",
       "experts": "under"
      }
     }
