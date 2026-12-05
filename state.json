@@ -429,24 +429,6 @@
       "game_total": null,
       "team_totals": {}
     },
-    "1e7144a085f33dbfeb61f671e3a1a02c": {
-      "matchup": "Melbourne United @ New Zealand Breakers",
-      "sport": "basketball_nbl",
-      "label": "NBL Australia",
-      "group": "big",
-      "commence_time": "2026-12-04T06:36:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "41c5bb139b8fa5d66b5f1119414e8482": {
-      "matchup": "Sydney Kings @ Illawarra Hawks",
-      "sport": "basketball_nbl",
-      "label": "NBL Australia",
-      "group": "big",
-      "commence_time": "2026-12-04T08:36:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
     "27758f2fbeb9ab2951a5af9572fa4047": {
       "matchup": "FC Cincinnati @ Charlotte FC",
       "sport": "soccer_usa_mls",
@@ -1509,15 +1491,6 @@
       "game_total": 3.0,
       "team_totals": {}
     },
-    "997eab2ac86cc2f2880afe2c5b23b328": {
-      "matchup": "Kawasaki Frontale @ FC Tokyo",
-      "sport": "soccer_japan_j_league",
-      "label": "J League Japan",
-      "group": "soccer",
-      "commence_time": "2026-12-04T09:30:00Z",
-      "game_total": 3.0,
-      "team_totals": {}
-    },
     "c32e8794ff5142bb271408a42d6bc6a8": {
       "matchup": "Kashima Antlers @ JEF United Chiba",
       "sport": "soccer_japan_j_league",
@@ -1651,33 +1624,6 @@
       "group": "soccer",
       "commence_time": "2026-12-06T05:00:00Z",
       "game_total": 2.5,
-      "team_totals": {}
-    },
-    "74b65cf63e1898644fa9e4f80b752562": {
-      "matchup": "Al-Kholood @ Neom",
-      "sport": "soccer_saudi_arabia_pro_league",
-      "label": "Pro League Saudi Arabia",
-      "group": "soccer",
-      "commence_time": "2026-12-04T12:40:00Z",
-      "game_total": 2.75,
-      "team_totals": {}
-    },
-    "45622786ca375d98de11e12e76769b21": {
-      "matchup": "Al-Ittihad @ Al-Khaleej",
-      "sport": "soccer_saudi_arabia_pro_league",
-      "label": "Pro League Saudi Arabia",
-      "group": "soccer",
-      "commence_time": "2026-12-04T12:55:00Z",
-      "game_total": 3.0,
-      "team_totals": {}
-    },
-    "31960ea09a441400013b9d62ee3d7925": {
-      "matchup": "Al-Faisaly KSA FC @ Al-Ahli",
-      "sport": "soccer_saudi_arabia_pro_league",
-      "label": "Pro League Saudi Arabia",
-      "group": "soccer",
-      "commence_time": "2026-12-04T15:15:00Z",
-      "game_total": 3.25,
       "team_totals": {}
     },
     "d133fa5b326e55af1529ff6a397b5e76": {
@@ -1903,33 +1849,6 @@
       "group": "hockey",
       "commence_time": "2026-12-06T00:00:00Z",
       "game_total": 5.5,
-      "team_totals": {}
-    },
-    "76807700adb14c65b5b64fe968fdaf68": {
-      "matchup": "SaiPa @ Jukurit",
-      "sport": "icehockey_liiga",
-      "label": "Liiga Finland",
-      "group": "hockey",
-      "commence_time": "2026-12-04T16:30:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "17ceaf8591b9224ec89c8881e05b662d": {
-      "matchup": "KalPa @ Sport",
-      "sport": "icehockey_liiga",
-      "label": "Liiga Finland",
-      "group": "hockey",
-      "commence_time": "2026-12-04T16:30:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "a362a5ac37cde5bcc1fa105e3e0fe4d3": {
-      "matchup": "\u00c4ss\u00e4t @ TPS",
-      "sport": "icehockey_liiga",
-      "label": "Liiga Finland",
-      "group": "hockey",
-      "commence_time": "2026-12-04T16:30:00Z",
-      "game_total": null,
       "team_totals": {}
     },
     "173e073647ef64460700902ae1a5709f": {
