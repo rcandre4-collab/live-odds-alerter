@@ -24,18 +24,6 @@
         "Wake Forest Demon Deacons": 27.5
       }
     },
-    "06e52a676b516186989e3b181a37c8a7": {
-      "matchup": "Kansas City Chiefs @ Los Angeles Rams",
-      "sport": "americanfootball_nfl",
-      "label": "NFL",
-      "group": "big",
-      "commence_time": "2026-12-04T01:15:00Z",
-      "game_total": 42.5,
-      "team_totals": {
-        "Kansas City Chiefs": 22.5,
-        "Los Angeles Rams": 20.5
-      }
-    },
     "c94419ba8fb818fc36a5b21b526aab75": {
       "matchup": "Detroit Lions @ Atlanta Falcons",
       "sport": "americanfootball_nfl",
@@ -1899,54 +1887,6 @@
       "game_total": 2.0,
       "team_totals": {}
     },
-    "b0d35d8982ac56723695d78784afab02": {
-      "matchup": "New York Islanders @ Philadelphia Flyers",
-      "sport": "icehockey_nhl",
-      "label": "NHL",
-      "group": "hockey",
-      "commence_time": "2026-12-04T00:40:00Z",
-      "game_total": 6.0,
-      "team_totals": {
-        "New York Islanders": 2.5,
-        "Philadelphia Flyers": 2.5
-      }
-    },
-    "b41e3393a8af7e5ec563d7c3022020ad": {
-      "matchup": "Buffalo Sabres @ Calgary Flames",
-      "sport": "icehockey_nhl",
-      "label": "NHL",
-      "group": "hockey",
-      "commence_time": "2026-12-04T01:10:00Z",
-      "game_total": 6.5,
-      "team_totals": {
-        "Buffalo Sabres": 3.5,
-        "Calgary Flames": 2.5
-      }
-    },
-    "3c9c12dd09fa11bfd64e53f0d52dcb58": {
-      "matchup": "Chicago Blackhawks @ Nashville Predators",
-      "sport": "icehockey_nhl",
-      "label": "NHL",
-      "group": "hockey",
-      "commence_time": "2026-12-04T01:10:00Z",
-      "game_total": 6.0,
-      "team_totals": {
-        "Chicago Blackhawks": 2.5,
-        "Nashville Predators": 3.5
-      }
-    },
-    "dd28115fbbeed2d203efbb2758f54bbe": {
-      "matchup": "Washington Capitals @ Edmonton Oilers",
-      "sport": "icehockey_nhl",
-      "label": "NHL",
-      "group": "hockey",
-      "commence_time": "2026-12-04T01:10:00Z",
-      "game_total": 6.5,
-      "team_totals": {
-        "Edmonton Oilers": 3.5,
-        "Washington Capitals": 3.5
-      }
-    },
     "f4c392afa60ccead6063cc2a8f466541": {
       "matchup": "Dallas Stars @ Seattle Kraken",
       "sport": "icehockey_nhl",
@@ -1996,78 +1936,6 @@
       "group": "hockey",
       "commence_time": "2026-12-06T00:00:00Z",
       "game_total": 5.5,
-      "team_totals": {}
-    },
-    "1da39d7e24c1d975b058e9c6517b9acb": {
-      "matchup": "Northern Illinois Huskies @ Green Bay Phoenix",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-04T00:30:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "0d94905509f29660a9414b272d0c3dea": {
-      "matchup": "Missouri St Bears @ Arkansas St Red Wolves",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-04T01:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "480582e9f9baea8b1243628ffd2dc426": {
-      "matchup": "Idaho Vandals @ N Colorado Bears",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-04T01:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "82cce98545aaab9a51634895ec0b346d": {
-      "matchup": "Wright St Raiders @ Milwaukee Panthers",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-04T01:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "e0e4f3acf2f23455ec41316417e46018": {
-      "matchup": "Montana Grizzlies @ Northern Arizona Lumberjacks",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-04T01:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "80ae13a61e00df7bfed432daae8d5806": {
-      "matchup": "UC Davis Aggies @ North Dakota St Bison",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-04T01:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "e429ae49c9b35b02a5e6eeb274b881cc": {
-      "matchup": "Washington St Cougars @ Southern Illinois Salukis",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-04T01:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "198b524f47711bdbc9d006e0e29e9b32": {
-      "matchup": "Idaho State Bengals @ Southern Utah Thunderbirds",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-04T01:30:00Z",
-      "game_total": null,
       "team_totals": {}
     },
     "3843d31106f0dc89164b1b0ab271a9ac": {
