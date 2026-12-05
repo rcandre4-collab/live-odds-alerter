@@ -501,15 +501,6 @@
       "game_total": 2.5,
       "team_totals": {}
     },
-    "ae879dadcd548f1a496b6751b4d85bff": {
-      "matchup": "Espanyol @ Alav\u00e9s",
-      "sport": "soccer_spain_la_liga",
-      "label": "La Liga Spain",
-      "group": "soccer",
-      "commence_time": "2026-12-04T20:00:00Z",
-      "game_total": 2.25,
-      "team_totals": {}
-    },
     "48c892928774ec33befa04f76c52cb4a": {
       "matchup": "Deportivo La Coru\u00f1a @ Real Racing Club de Santander",
       "sport": "soccer_spain_la_liga",
