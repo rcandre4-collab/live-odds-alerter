@@ -1887,39 +1887,6 @@
       "game_total": 2.0,
       "team_totals": {}
     },
-    "f4c392afa60ccead6063cc2a8f466541": {
-      "matchup": "Dallas Stars @ Seattle Kraken",
-      "sport": "icehockey_nhl",
-      "label": "NHL",
-      "group": "hockey",
-      "commence_time": "2026-12-04T03:10:00Z",
-      "game_total": 6.0,
-      "team_totals": {
-        "Dallas Stars": 3.5,
-        "Seattle Kraken": 2.5
-      }
-    },
-    "be46d52cc91b6cd762b10638d00b664e": {
-      "matchup": "Minnesota Wild @ Los Angeles Kings",
-      "sport": "icehockey_nhl",
-      "label": "NHL",
-      "group": "hockey",
-      "commence_time": "2026-12-04T03:10:00Z",
-      "game_total": 6.0,
-      "team_totals": {
-        "Los Angeles Kings": 2.5,
-        "Minnesota Wild": 3.5
-      }
-    },
-    "886cd34ea2a2246465c928c58db9bf31": {
-      "matchup": "Utah Mammoth @ Vegas Golden Knights",
-      "sport": "icehockey_nhl",
-      "label": "NHL",
-      "group": "hockey",
-      "commence_time": "2026-12-04T03:10:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
     "dc7f66a087ff3f59b94a94f0e30b6915": {
       "matchup": "Texas Stars @ San Jose Barracuda",
       "sport": "icehockey_ahl",
@@ -1936,60 +1903,6 @@
       "group": "hockey",
       "commence_time": "2026-12-06T00:00:00Z",
       "game_total": 5.5,
-      "team_totals": {}
-    },
-    "23b633245bbe06d66ab847708b80de95": {
-      "matchup": "Sacramento St Hornets @ CSU Fullerton Titans",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-04T03:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "f45a80ef26ed18e359c290916be3cdf5": {
-      "matchup": "Cal Poly Mustangs @ CSU Northridge Matadors",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-04T03:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "e8132cfc495cfcf6534d1d94af28b6b6": {
-      "matchup": "Eastern Washington Eagles @ Portland St Vikings",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-04T03:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "f9252b8d5b3b08ec4eb8cebf42bb5bec": {
-      "matchup": "Utah Valley Wolverines @ Long Beach St 49ers",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-04T03:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "39fd59d3f5d176ba1cecb09ce2d5708c": {
-      "matchup": "UC Riverside Highlanders @ UC Irvine Anteaters",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-04T03:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "8a82a396529aeff45dfd8adb28ef024d": {
-      "matchup": "Cal Baptist Lancers @ UC San Diego Tritons",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-04T03:30:00Z",
-      "game_total": null,
       "team_totals": {}
     },
     "76807700adb14c65b5b64fe968fdaf68": {
