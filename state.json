@@ -1899,66 +1899,6 @@
       "game_total": 2.0,
       "team_totals": {}
     },
-    "74a492badcfb5a143c15071563f351b9": {
-      "matchup": "Columbus Blue Jackets @ Carolina Hurricanes",
-      "sport": "icehockey_nhl",
-      "label": "NHL",
-      "group": "hockey",
-      "commence_time": "2026-12-04T00:10:00Z",
-      "game_total": 6.0,
-      "team_totals": {
-        "Carolina Hurricanes": 3.5,
-        "Columbus Blue Jackets": 2.5
-      }
-    },
-    "57b5563dd51547861c24c8e51ee66c8e": {
-      "matchup": "Colorado Avalanche @ Detroit Red Wings",
-      "sport": "icehockey_nhl",
-      "label": "NHL",
-      "group": "hockey",
-      "commence_time": "2026-12-04T00:10:00Z",
-      "game_total": 6.0,
-      "team_totals": {
-        "Colorado Avalanche": 3.5,
-        "Detroit Red Wings": 2.5
-      }
-    },
-    "235055b9975e567062ba6e5a554560c6": {
-      "matchup": "Florida Panthers @ Toronto Maple Leafs",
-      "sport": "icehockey_nhl",
-      "label": "NHL",
-      "group": "hockey",
-      "commence_time": "2026-12-04T00:10:00Z",
-      "game_total": 6.5,
-      "team_totals": {
-        "Florida Panthers": 3.5,
-        "Toronto Maple Leafs": 2.5
-      }
-    },
-    "0375b6f5d1e52ad15dad40ecb78c8fa1": {
-      "matchup": "New Jersey Devils @ Ottawa Senators",
-      "sport": "icehockey_nhl",
-      "label": "NHL",
-      "group": "hockey",
-      "commence_time": "2026-12-04T00:10:00Z",
-      "game_total": 6.0,
-      "team_totals": {
-        "New Jersey Devils": 2.5,
-        "Ottawa Senators": 3.5
-      }
-    },
-    "08840057371e7c21d1357486985e47c3": {
-      "matchup": "San Jose Sharks @ New York Rangers",
-      "sport": "icehockey_nhl",
-      "label": "NHL",
-      "group": "hockey",
-      "commence_time": "2026-12-04T00:10:00Z",
-      "game_total": 6.0,
-      "team_totals": {
-        "New York Rangers": 3.5,
-        "San Jose Sharks": 2.5
-      }
-    },
     "b0d35d8982ac56723695d78784afab02": {
       "matchup": "New York Islanders @ Philadelphia Flyers",
       "sport": "icehockey_nhl",
@@ -2056,15 +1996,6 @@
       "group": "hockey",
       "commence_time": "2026-12-06T00:00:00Z",
       "game_total": 5.5,
-      "team_totals": {}
-    },
-    "0469ce9d4fa1c43e1fa013744e045631": {
-      "matchup": "James Madison Dukes @ Elon Phoenix",
-      "sport": "basketball_ncaab",
-      "label": "NCAAB Men",
-      "group": "big",
-      "commence_time": "2026-12-04T00:00:00Z",
-      "game_total": null,
       "team_totals": {}
     },
     "1da39d7e24c1d975b058e9c6517b9acb": {
