@@ -180,18 +180,6 @@
         "Seattle Seahawks": 29.5
       }
     },
-    "b1917ee07022b77bfd3b3d8be9123f28": {
-      "matchup": "Jacksonville State Gamecocks @ Liberty Flames",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-12-04T23:00:00Z",
-      "game_total": 51.0,
-      "team_totals": {
-        "Jacksonville State Gamecocks": 18.5,
-        "Liberty Flames": 33.5
-      }
-    },
     "948338a4774b4264af4f2c4b4d603099": {
       "matchup": "Louisiana Tech Bulldogs @ Georgia Southern Eagles",
       "sport": "americanfootball_ncaaf",
