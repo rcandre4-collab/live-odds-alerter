@@ -1350,24 +1350,6 @@
       "game_total": 3.0,
       "team_totals": {}
     },
-    "a5fd47a7ec2e6c8376cc9c79763c7a89": {
-      "matchup": "Kyoto Purple Sanga @ Tokyo Verdy",
-      "sport": "soccer_japan_j_league",
-      "label": "J League Japan",
-      "group": "soccer",
-      "commence_time": "2026-12-05T05:00:00Z",
-      "game_total": 2.25,
-      "team_totals": {}
-    },
-    "23fc6dbae30708d768371ade17cb97e7": {
-      "matchup": "Nagoya Grampus @ Urawa Red Diamonds",
-      "sport": "soccer_japan_j_league",
-      "label": "J League Japan",
-      "group": "soccer",
-      "commence_time": "2026-12-05T05:00:00Z",
-      "game_total": 2.75,
-      "team_totals": {}
-    },
     "85a58bf1ad106922870f469c688e8c96": {
       "matchup": "Mito HollyHock @ Cerezo Osaka",
       "sport": "soccer_japan_j_league",
@@ -1420,33 +1402,6 @@
       "group": "soccer",
       "commence_time": "2026-12-06T07:00:00Z",
       "game_total": 2.5,
-      "team_totals": {}
-    },
-    "b0838c9292016d503ca2331722f6205d": {
-      "matchup": "Bucheon FC 1995 @ Jeju United FC",
-      "sport": "soccer_korea_kleague1",
-      "label": "K League 1 Korea",
-      "group": "soccer",
-      "commence_time": "2026-12-05T05:00:00Z",
-      "game_total": 2.5,
-      "team_totals": {}
-    },
-    "d10ad91d0d614791669843e53973b6d0": {
-      "matchup": "Gwangju FC @ FC Anyang",
-      "sport": "soccer_korea_kleague1",
-      "label": "K League 1 Korea",
-      "group": "soccer",
-      "commence_time": "2026-12-05T05:00:00Z",
-      "game_total": 2.75,
-      "team_totals": {}
-    },
-    "df570796ed038c846f613831ed404617": {
-      "matchup": "Pohang Steelers @ Sangju Sangmu FC",
-      "sport": "soccer_korea_kleague1",
-      "label": "K League 1 Korea",
-      "group": "soccer",
-      "commence_time": "2026-12-05T05:00:00Z",
-      "game_total": 2.25,
       "team_totals": {}
     },
     "93a0b6d4f6358a9dc7795c940bacc0f7": {
