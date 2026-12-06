@@ -306,15 +306,6 @@
       "game_total": null,
       "team_totals": {}
     },
-    "efc7c7c4a8de1f77ebb8ecd5d7282038": {
-      "matchup": "San Antonio Spurs @ Dallas Mavericks",
-      "sport": "basketball_nba",
-      "label": "NBA",
-      "group": "big",
-      "commence_time": "2026-12-05T02:40:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
     "660e53501179ad96e6e960f9b259529e": {
       "matchup": "Boston Celtics @ Detroit Pistons",
       "sport": "basketball_nba",
@@ -1672,15 +1663,6 @@
       "group": "soccer",
       "commence_time": "2026-12-07T01:00:00Z",
       "game_total": 2.0,
-      "team_totals": {}
-    },
-    "dc7f66a087ff3f59b94a94f0e30b6915": {
-      "matchup": "Texas Stars @ San Jose Barracuda",
-      "sport": "icehockey_ahl",
-      "label": "AHL",
-      "group": "hockey",
-      "commence_time": "2026-12-05T03:00:00Z",
-      "game_total": 5.5,
       "team_totals": {}
     },
     "1667d30885c505444626afe00bfbf6ce": {
