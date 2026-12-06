@@ -333,51 +333,6 @@
       "game_total": 3.5,
       "team_totals": {}
     },
-    "04d179c8e39e54b01cb2a4477a92b5f5": {
-      "matchup": "Liverpool @ Chelsea",
-      "sport": "soccer_epl",
-      "label": "EPL England",
-      "group": "soccer",
-      "commence_time": "2026-12-05T12:30:00Z",
-      "game_total": 3.0,
-      "team_totals": {}
-    },
-    "c1b32a69a95876364c09e6c6fbae8a18": {
-      "matchup": "Crystal Palace @ Aston Villa",
-      "sport": "soccer_epl",
-      "label": "EPL England",
-      "group": "soccer",
-      "commence_time": "2026-12-05T15:00:00Z",
-      "game_total": 3.0,
-      "team_totals": {}
-    },
-    "88d35821624d281c227d9e8d6aa4e2b8": {
-      "matchup": "Hull City @ Bournemouth",
-      "sport": "soccer_epl",
-      "label": "EPL England",
-      "group": "soccer",
-      "commence_time": "2026-12-05T15:00:00Z",
-      "game_total": 3.0,
-      "team_totals": {}
-    },
-    "fead8c029f933d58e55e0bd36236e87e": {
-      "matchup": "Coventry City @ Manchester United",
-      "sport": "soccer_epl",
-      "label": "EPL England",
-      "group": "soccer",
-      "commence_time": "2026-12-05T15:00:00Z",
-      "game_total": 3.25,
-      "team_totals": {}
-    },
-    "d9b748c2294aa4a1c25edef3545c3dc1": {
-      "matchup": "Ipswich Town @ Leeds United",
-      "sport": "soccer_epl",
-      "label": "EPL England",
-      "group": "soccer",
-      "commence_time": "2026-12-05T15:00:00Z",
-      "game_total": 2.75,
-      "team_totals": {}
-    },
     "dfaf905afe62b3d0dbfe1757da362f21": {
       "matchup": "Brighton and Hove Albion @ Nottingham Forest",
       "sport": "soccer_epl",
@@ -421,24 +376,6 @@
       "group": "soccer",
       "commence_time": "2026-12-06T16:30:00Z",
       "game_total": 2.5,
-      "team_totals": {}
-    },
-    "48c892928774ec33befa04f76c52cb4a": {
-      "matchup": "Deportivo La Coru\u00f1a @ Real Racing Club de Santander",
-      "sport": "soccer_spain_la_liga",
-      "label": "La Liga Spain",
-      "group": "soccer",
-      "commence_time": "2026-12-05T13:00:00Z",
-      "game_total": 3.25,
-      "team_totals": {}
-    },
-    "188e30796d25595e117480df1cfb19b8": {
-      "matchup": "Levante @ Rayo Vallecano",
-      "sport": "soccer_spain_la_liga",
-      "label": "La Liga Spain",
-      "group": "soccer",
-      "commence_time": "2026-12-05T15:15:00Z",
-      "game_total": 2.75,
       "team_totals": {}
     },
     "378d4432ce400c83859123281c1189de": {
@@ -592,15 +529,6 @@
       "group": "soccer",
       "commence_time": "2026-12-14T20:00:00Z",
       "game_total": 2.25,
-      "team_totals": {}
-    },
-    "a57d8cacc423d2a63545b240790dcdba": {
-      "matchup": "Como @ Monza",
-      "sport": "soccer_italy_serie_a",
-      "label": "Serie A Italy",
-      "group": "soccer",
-      "commence_time": "2026-12-05T14:00:00Z",
-      "game_total": 3.0,
       "team_totals": {}
     },
     "11e1b8546651036ec5c70eb8e91bb622": {
@@ -765,51 +693,6 @@
       "game_total": 3.0,
       "team_totals": {}
     },
-    "5089643216359c9456d425930e6c57d9": {
-      "matchup": "1. FC K\u00f6ln @ Augsburg",
-      "sport": "soccer_germany_bundesliga",
-      "label": "Bundesliga Germany",
-      "group": "soccer",
-      "commence_time": "2026-12-05T14:30:00Z",
-      "game_total": 3.25,
-      "team_totals": {}
-    },
-    "a7ef7acc0225e0ff03816f515299f248": {
-      "matchup": "Borussia Monchengladbach @ Bayer Leverkusen",
-      "sport": "soccer_germany_bundesliga",
-      "label": "Bundesliga Germany",
-      "group": "soccer",
-      "commence_time": "2026-12-05T14:30:00Z",
-      "game_total": 3.75,
-      "team_totals": {}
-    },
-    "cd71180a378c01105112f52d2764b922": {
-      "matchup": "FSV Mainz 05 @ RB Leipzig",
-      "sport": "soccer_germany_bundesliga",
-      "label": "Bundesliga Germany",
-      "group": "soccer",
-      "commence_time": "2026-12-05T14:30:00Z",
-      "game_total": 3.5,
-      "team_totals": {}
-    },
-    "08bc048e18105e5b3e41fae5d67a0500": {
-      "matchup": "Hamburger SV @ Union Berlin",
-      "sport": "soccer_germany_bundesliga",
-      "label": "Bundesliga Germany",
-      "group": "soccer",
-      "commence_time": "2026-12-05T14:30:00Z",
-      "game_total": 2.75,
-      "team_totals": {}
-    },
-    "2d1c66b6eb335336d2dd0739e090ed37": {
-      "matchup": "TSG Hoffenheim @ SC Freiburg",
-      "sport": "soccer_germany_bundesliga",
-      "label": "Bundesliga Germany",
-      "group": "soccer",
-      "commence_time": "2026-12-05T14:30:00Z",
-      "game_total": 3.25,
-      "team_totals": {}
-    },
     "550c0c298df8a95f8c64eba817ec8f55": {
       "matchup": "Werder Bremen @ Eintracht Frankfurt",
       "sport": "soccer_germany_bundesliga",
@@ -916,15 +799,6 @@
       "group": "soccer",
       "commence_time": "2026-12-13T18:30:00Z",
       "game_total": 3.25,
-      "team_totals": {}
-    },
-    "0664eb46841c1e73a465bfca504b9b54": {
-      "matchup": "Auxerre @ Lille",
-      "sport": "soccer_france_ligue_one",
-      "label": "Ligue 1 France",
-      "group": "soccer",
-      "commence_time": "2026-12-05T16:15:00Z",
-      "game_total": 2.5,
       "team_totals": {}
     },
     "2d7cee4a6e6a6632dd46f252c9e379f2": {
@@ -1233,15 +1107,6 @@
       "game_total": 3.25,
       "team_totals": {}
     },
-    "ceb0a94664f262f7ced8bac36a0c1dd2": {
-      "matchup": "Perth Glory @ Western Sydney Wanderers",
-      "sport": "soccer_australia_aleague",
-      "label": "A-League Australia",
-      "group": "soccer",
-      "commence_time": "2026-12-05T08:40:00Z",
-      "game_total": 3.25,
-      "team_totals": {}
-    },
     "daa2d8e38f345b1acfa782fe1b6bb2e2": {
       "matchup": "Adelaide United @ Wellington Phoenix FC",
       "sport": "soccer_australia_aleague",
@@ -1350,24 +1215,6 @@
       "game_total": 3.0,
       "team_totals": {}
     },
-    "85a58bf1ad106922870f469c688e8c96": {
-      "matchup": "Mito HollyHock @ Cerezo Osaka",
-      "sport": "soccer_japan_j_league",
-      "label": "J League Japan",
-      "group": "soccer",
-      "commence_time": "2026-12-05T06:00:00Z",
-      "game_total": 2.75,
-      "team_totals": {}
-    },
-    "9909cc02529f7ec891c25cffe0c509a0": {
-      "matchup": "Shimizu S Pulse @ V-Varen Nagasaki",
-      "sport": "soccer_japan_j_league",
-      "label": "J League Japan",
-      "group": "soccer",
-      "commence_time": "2026-12-05T06:00:00Z",
-      "game_total": 2.25,
-      "team_totals": {}
-    },
     "0abe5a8ab5643dfb2bff7e85719b59d2": {
       "matchup": "Vissel Kobe @ Hiroshima Sanfrecce FC",
       "sport": "soccer_japan_j_league",
@@ -1428,24 +1275,6 @@
       "label": "K League 1 Korea",
       "group": "soccer",
       "commence_time": "2026-12-06T05:00:00Z",
-      "game_total": 2.5,
-      "team_totals": {}
-    },
-    "4d1031653e876314ca14961f81440662": {
-      "matchup": "Al-Fateh @ Al-Fayha",
-      "sport": "soccer_saudi_arabia_pro_league",
-      "label": "Pro League Saudi Arabia",
-      "group": "soccer",
-      "commence_time": "2026-12-05T12:15:00Z",
-      "game_total": 2.75,
-      "team_totals": {}
-    },
-    "4a9bf6befbd0e8fa2211b7ecff16f8af": {
-      "matchup": "Al-Hazem @ Al-Riyadh",
-      "sport": "soccer_saudi_arabia_pro_league",
-      "label": "Pro League Saudi Arabia",
-      "group": "soccer",
-      "commence_time": "2026-12-05T14:40:00Z",
       "game_total": 2.5,
       "team_totals": {}
     },
@@ -1618,15 +1447,6 @@
       "group": "hockey",
       "commence_time": "2026-12-06T00:00:00Z",
       "game_total": 5.5,
-      "team_totals": {}
-    },
-    "f79f3c999c89a9f3ce12a0b2a52bf832": {
-      "matchup": "Jokerit @ Pelicans",
-      "sport": "icehockey_liiga",
-      "label": "Liiga Finland",
-      "group": "hockey",
-      "commence_time": "2026-12-05T16:30:00Z",
-      "game_total": null,
       "team_totals": {}
     }
   },
