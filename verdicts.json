@@ -1,64 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-05T02:20:00Z",
+ "updated_at": "2026-12-06T00:40:00Z",
  "verdicts": {
-  "23b633245bbe06d66ab847708b80de95": {
-   "matchup": "Sacramento St Hornets @ CSU Fullerton Titans",
-   "league": "NCAAB Men",
-   "commence_time": "2026-12-04T03:00:00Z",
-   "generated_at": "2026-12-04T02:29:06Z",
-   "source": "pregame-hour-analysis 2026-12-03 21:29 EST",
-   "elements": {
-    "game_total": {
-     "direction": "under",
-     "strong": true,
-     "signals": {
-      "models": "under",
-      "ai": "under",
-      "money": "not found",
-      "experts": "under"
-     }
-    }
-   }
-  },
-  "f9252b8d5b3b08ec4eb8cebf42bb5bec": {
-   "matchup": "Utah Valley Wolverines @ Long Beach St 49ers",
-   "league": "NCAAB Men",
-   "commence_time": "2026-12-04T03:00:00Z",
-   "generated_at": "2026-12-04T02:29:06Z",
-   "source": "pregame-hour-analysis 2026-12-03 21:29 EST",
-   "elements": {
-    "game_total": {
-     "direction": "over",
-     "strong": true,
-     "signals": {
-      "models": "over",
-      "ai": "over",
-      "money": "not found",
-      "experts": "over"
-     }
-    }
-   }
-  },
-  "1e7144a085f33dbfeb61f671e3a1a02c": {
-   "matchup": "Melbourne United @ New Zealand Breakers",
-   "league": "NBL Australia",
-   "commence_time": "2026-12-04T06:36:00Z",
-   "generated_at": "2026-12-04T06:22:00Z",
-   "source": "pregame-hour-analysis 2026-12-04 12:59 AM EST",
-   "elements": {
-    "game_total": {
-     "direction": "over",
-     "strong": true,
-     "signals": {
-      "models": "over",
-      "ai": "over",
-      "money": "not found",
-      "experts": "over"
-     }
-    }
-   }
-  },
   "f88bd531ffad85e814601239984360c9": {
    "matchup": "Texas Tech Red Raiders @ Utah Utes",
    "league": "NCAAF",
@@ -121,6 +64,25 @@
       "models": "under",
       "ai": "under",
       "money": "under",
+      "experts": "under"
+     }
+    }
+   }
+  },
+  "95fd102b4a525d900e4ef4991a705bba": {
+   "matchup": "UCLA Bruins @ Indiana Hoosiers",
+   "league": "NCAAF",
+   "commence_time": "2026-12-06T01:00:00Z",
+   "generated_at": "2026-12-06T00:40:00Z",
+   "source": "pregame-hour-analysis 2026-12-05 19:29 EST",
+   "elements": {
+    "game_total": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "over",
+      "money": "over",
       "experts": "under"
      }
     }
