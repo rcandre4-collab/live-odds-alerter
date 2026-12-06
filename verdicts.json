@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T17:20:38Z",
+  "updated_at": "2026-12-06T20:34:00Z",
   "verdicts": {
     "95fd102b4a525d900e4ef4991a705bba": {
       "matchup": "UCLA Bruins @ Indiana Hoosiers",
@@ -54,6 +54,44 @@
             "models": "over",
             "ai": "over",
             "money": "over",
+            "experts": "under"
+          }
+        }
+      }
+    },
+    "f4897f48a5351881280f7598bd826408": {
+      "matchup": "Philadelphia Eagles @ Arizona Cardinals",
+      "league": "NFL",
+      "commence_time": "2026-12-06T21:05:00Z",
+      "generated_at": "2026-12-06T20:34:00Z",
+      "source": "pregame-hour-analysis 2026-12-06 15:29 EST",
+      "elements": {
+        "game_total": {
+          "direction": "over",
+          "strong": true,
+          "signals": {
+            "models": "over",
+            "ai": "over",
+            "money": "over",
+            "experts": "mixed"
+          }
+        }
+      }
+    },
+    "c186c605febd6370b292469c9151cfb3": {
+      "matchup": "Carolina Panthers @ Minnesota Vikings",
+      "league": "NFL",
+      "commence_time": "2026-12-06T21:25:00Z",
+      "generated_at": "2026-12-06T20:34:00Z",
+      "source": "pregame-hour-analysis 2026-12-06 15:29 EST",
+      "elements": {
+        "game_total": {
+          "direction": "under",
+          "strong": true,
+          "signals": {
+            "models": "under",
+            "ai": "under",
+            "money": "not found",
             "experts": "under"
           }
         }
