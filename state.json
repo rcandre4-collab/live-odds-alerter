@@ -201,24 +201,6 @@
       "game_total": null,
       "team_totals": {}
     },
-    "0d0ca6ac489c884b69a98f283819f535": {
-      "matchup": "Harvard Crimson @ Montana State Bobcats",
-      "sport": "americanfootball_ncaaf_fcs",
-      "label": "NCAAF FCS",
-      "group": "big",
-      "commence_time": "2026-12-05T20:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "7f9c524b4a1766d51bc362af62786e27": {
-      "matchup": "Weber State Wildcats @ South Dakota State Jackrabbits",
-      "sport": "americanfootball_ncaaf_fcs",
-      "label": "NCAAF FCS",
-      "group": "big",
-      "commence_time": "2026-12-05T20:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
     "db521a893ac00fc7027debdc0801fede": {
       "matchup": "Montana Grizzlies @ Tarleton State Texans",
       "sport": "americanfootball_ncaaf_fcs",
@@ -264,15 +246,6 @@
       "game_total": 3.5,
       "team_totals": {}
     },
-    "0914c4bf6d6a0d17ddd946b34b4e8912": {
-      "matchup": "Manchester City @ Brentford",
-      "sport": "soccer_epl",
-      "label": "EPL England",
-      "group": "soccer",
-      "commence_time": "2026-12-05T20:00:00Z",
-      "game_total": 3.0,
-      "team_totals": {}
-    },
     "b8725d38e30dcd0b3f19e689a65387d9": {
       "matchup": "Fulham @ Everton",
       "sport": "soccer_epl",
@@ -298,15 +271,6 @@
       "group": "soccer",
       "commence_time": "2026-12-06T16:30:00Z",
       "game_total": 2.5,
-      "team_totals": {}
-    },
-    "a6378d2226c38068085412dcfe6ed2c9": {
-      "matchup": "Celta Vigo @ Barcelona",
-      "sport": "soccer_spain_la_liga",
-      "label": "La Liga Spain",
-      "group": "soccer",
-      "commence_time": "2026-12-05T20:00:00Z",
-      "game_total": 4.0,
       "team_totals": {}
     },
     "b3ecf4f05571a5c613459857c9b3f7b0": {
