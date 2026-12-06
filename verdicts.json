@@ -1,63 +1,63 @@
 {
- "version": 1,
- "updated_at": "2026-12-06T02:37:38Z",
- "verdicts": {
-  "efc7c7c4a8de1f77ebb8ecd5d7282038": {
-   "matchup": "San Antonio Spurs @ Dallas Mavericks",
-   "league": "NBA",
-   "commence_time": "2026-12-05T02:40:00Z",
-   "generated_at": "2026-12-05T02:20:00Z",
-   "source": "pregame-hour-analysis 2026-12-04 20:59 EST",
-   "elements": {
-    "game_total": {
-     "direction": "under",
-     "strong": true,
-     "signals": {
-      "models": "under",
-      "ai": "under",
-      "money": "under",
-      "experts": "under"
-     }
+  "version": 1,
+  "updated_at": "2026-12-06T17:20:38Z",
+  "verdicts": {
+    "95fd102b4a525d900e4ef4991a705bba": {
+      "matchup": "UCLA Bruins @ Indiana Hoosiers",
+      "league": "NCAAF",
+      "commence_time": "2026-12-06T01:00:00Z",
+      "generated_at": "2026-12-06T00:40:00Z",
+      "source": "pregame-hour-analysis 2026-12-05 19:29 EST",
+      "elements": {
+        "game_total": {
+          "direction": "over",
+          "strong": true,
+          "signals": {
+            "models": "over",
+            "ai": "over",
+            "money": "over",
+            "experts": "under"
+          }
+        }
+      }
+    },
+    "c831f17ecf92e2899770e70dd077daad": {
+      "matchup": "Memphis Grizzlies @ Portland Trail Blazers",
+      "league": "NBA",
+      "commence_time": "2026-12-06T03:10:00Z",
+      "generated_at": "2026-12-06T02:37:38Z",
+      "source": "pregame-hour-analysis 2026-12-05 21:29 EST",
+      "elements": {
+        "game_total": {
+          "direction": "under",
+          "strong": true,
+          "signals": {
+            "models": "under",
+            "ai": "over",
+            "money": "under",
+            "experts": "under"
+          }
+        }
+      }
+    },
+    "1ccb61b811b7aae4270df22a67e6459f": {
+      "matchup": "Green Bay Packers @ New Orleans Saints",
+      "league": "NFL",
+      "commence_time": "2026-12-06T18:00:00Z",
+      "generated_at": "2026-12-06T17:20:38Z",
+      "source": "pregame-hour-analysis 2026-12-06 12:20 EST",
+      "elements": {
+        "game_total": {
+          "direction": "over",
+          "strong": true,
+          "signals": {
+            "models": "over",
+            "ai": "over",
+            "money": "over",
+            "experts": "under"
+          }
+        }
+      }
     }
-   }
-  },
-  "95fd102b4a525d900e4ef4991a705bba": {
-   "matchup": "UCLA Bruins @ Indiana Hoosiers",
-   "league": "NCAAF",
-   "commence_time": "2026-12-06T01:00:00Z",
-   "generated_at": "2026-12-06T00:40:00Z",
-   "source": "pregame-hour-analysis 2026-12-05 19:29 EST",
-   "elements": {
-    "game_total": {
-     "direction": "over",
-     "strong": true,
-     "signals": {
-      "models": "over",
-      "ai": "over",
-      "money": "over",
-      "experts": "under"
-     }
-    }
-   }
-  },
-  "c831f17ecf92e2899770e70dd077daad": {
-   "matchup": "Memphis Grizzlies @ Portland Trail Blazers",
-   "league": "NBA",
-   "commence_time": "2026-12-06T03:10:00Z",
-   "generated_at": "2026-12-06T02:37:38Z",
-   "source": "pregame-hour-analysis 2026-12-05 21:29 EST",
-   "elements": {
-    "game_total": {
-     "direction": "under",
-     "strong": true,
-     "signals": {
-      "models": "under",
-      "ai": "over",
-      "money": "under",
-      "experts": "under"
-     }
-    }
-   }
   }
- }
 }
