@@ -156,18 +156,6 @@
         "Seattle Seahawks": 29.5
       }
     },
-    "10779f897a0eba5e7c3d5805ba179cdf": {
-      "matchup": "Texas Longhorns @ Georgia Bulldogs",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-12-05T21:00:00Z",
-      "game_total": 44.5,
-      "team_totals": {
-        "Georgia Bulldogs": 27.5,
-        "Texas Longhorns": 16.5
-      }
-    },
     "95fd102b4a525d900e4ef4991a705bba": {
       "matchup": "UCLA Bruins @ Indiana Hoosiers",
       "sport": "americanfootball_ncaaf",
@@ -198,15 +186,6 @@
       "label": "NCAAF",
       "group": "big",
       "commence_time": "2026-12-12T20:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "db521a893ac00fc7027debdc0801fede": {
-      "matchup": "Montana Grizzlies @ Tarleton State Texans",
-      "sport": "americanfootball_ncaaf_fcs",
-      "label": "NCAAF FCS",
-      "group": "big",
-      "commence_time": "2026-12-05T21:00:00Z",
       "game_total": null,
       "team_totals": {}
     },
@@ -957,30 +936,12 @@
       "game_total": 2.25,
       "team_totals": {}
     },
-    "e5e60770c049609adc2a44a0dec8cb8c": {
-      "matchup": "Audax Italiano @ La Serena",
-      "sport": "soccer_chile_campeonato",
-      "label": "Primera Division Chile",
-      "group": "soccer",
-      "commence_time": "2026-12-05T21:00:00Z",
-      "game_total": 2.75,
-      "team_totals": {}
-    },
     "52fea933e5f92b01faead915e711adb0": {
       "matchup": "Deportes Concepci\u00f3n @ Deportes Limache",
       "sport": "soccer_chile_campeonato",
       "label": "Primera Division Chile",
       "group": "soccer",
       "commence_time": "2026-12-05T23:30:00Z",
-      "game_total": 2.75,
-      "team_totals": {}
-    },
-    "094c2e23b9b8b7aed94b8590f74a9a57": {
-      "matchup": "Everton de Vi\u00f1a del Mar @ Palestino",
-      "sport": "soccer_chile_campeonato",
-      "label": "Primera Division Chile",
-      "group": "soccer",
-      "commence_time": "2026-12-05T21:00:00Z",
       "game_total": 2.75,
       "team_totals": {}
     },
