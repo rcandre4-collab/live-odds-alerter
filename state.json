@@ -210,33 +210,6 @@
       "game_total": null,
       "team_totals": {}
     },
-    "44d0af2fdb95f24f6c2f2ee88aeba17a": {
-      "matchup": "Alabama A&M Bulldogs @ Prairie View A&M Panthers",
-      "sport": "americanfootball_ncaaf_fcs",
-      "label": "NCAAF FCS",
-      "group": "big",
-      "commence_time": "2026-12-05T19:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "669cfcf836d06d538b99650b5dfd6242": {
-      "matchup": "Austin Peay Governors @ Lamar Cardinals",
-      "sport": "americanfootball_ncaaf_fcs",
-      "label": "NCAAF FCS",
-      "group": "big",
-      "commence_time": "2026-12-05T19:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "35b3bc1852194de75065b0045dea9982": {
-      "matchup": "Lehigh Mountain Hawks @ Stephen F. Austin Lumberjacks",
-      "sport": "americanfootball_ncaaf_fcs",
-      "label": "NCAAF FCS",
-      "group": "big",
-      "commence_time": "2026-12-05T19:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
     "7f9c524b4a1766d51bc362af62786e27": {
       "matchup": "Weber State Wildcats @ South Dakota State Jackrabbits",
       "sport": "americanfootball_ncaaf_fcs",
@@ -469,15 +442,6 @@
       "group": "soccer",
       "commence_time": "2026-12-14T20:00:00Z",
       "game_total": 2.25,
-      "team_totals": {}
-    },
-    "7d32e6e9bbd769e7d505467971c4d7ca": {
-      "matchup": "Lecce @ Napoli",
-      "sport": "soccer_italy_serie_a",
-      "label": "Serie A Italy",
-      "group": "soccer",
-      "commence_time": "2026-12-05T19:45:00Z",
-      "game_total": 3.0,
       "team_totals": {}
     },
     "388c70bbc3bc49af4a2245b4caebd730": {
@@ -721,42 +685,6 @@
       "group": "soccer",
       "commence_time": "2026-12-13T18:30:00Z",
       "game_total": 3.25,
-      "team_totals": {}
-    },
-    "2d7cee4a6e6a6632dd46f252c9e379f2": {
-      "matchup": "Angers @ AS Monaco",
-      "sport": "soccer_france_ligue_one",
-      "label": "Ligue 1 France",
-      "group": "soccer",
-      "commence_time": "2026-12-05T19:45:00Z",
-      "game_total": 3.0,
-      "team_totals": {}
-    },
-    "162927041eba2297840966c6f7955053": {
-      "matchup": "Le Havre @ RC Lens",
-      "sport": "soccer_france_ligue_one",
-      "label": "Ligue 1 France",
-      "group": "soccer",
-      "commence_time": "2026-12-05T19:45:00Z",
-      "game_total": 3.25,
-      "team_totals": {}
-    },
-    "ebe354c9e9e99226e30939d97baeca99": {
-      "matchup": "Le Mans FC @ Paris FC",
-      "sport": "soccer_france_ligue_one",
-      "label": "Ligue 1 France",
-      "group": "soccer",
-      "commence_time": "2026-12-05T19:45:00Z",
-      "game_total": 3.0,
-      "team_totals": {}
-    },
-    "219b1f7a6a968c14cb9777d7b994cdb9": {
-      "matchup": "Lorient @ Strasbourg",
-      "sport": "soccer_france_ligue_one",
-      "label": "Ligue 1 France",
-      "group": "soccer",
-      "commence_time": "2026-12-05T19:45:00Z",
-      "game_total": 2.5,
       "team_totals": {}
     },
     "f518a80f5839eb0ed1dbb7a3a786b5ce": {
