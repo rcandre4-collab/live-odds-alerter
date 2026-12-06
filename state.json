@@ -1,17 +1,5 @@
 {
   "pregame": {
-    "7343d0c535f8836e761813fdfa88c9f1": {
-      "matchup": "Wake Forest Demon Deacons @ Miami Hurricanes",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-12-05T17:00:00Z",
-      "game_total": 57.5,
-      "team_totals": {
-        "Miami Hurricanes": 30.5,
-        "Wake Forest Demon Deacons": 27.5
-      }
-    },
     "c94419ba8fb818fc36a5b21b526aab75": {
       "matchup": "Detroit Lions @ Atlanta Falcons",
       "sport": "americanfootball_nfl",
@@ -168,18 +156,6 @@
         "Seattle Seahawks": 29.5
       }
     },
-    "b068208fbe9e48086225135cd7490938": {
-      "matchup": "Toledo Rockets @ Buffalo Bulls",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-12-05T17:00:00Z",
-      "game_total": 50.0,
-      "team_totals": {
-        "Buffalo Bulls": 20.5,
-        "Toledo Rockets": 29.5
-      }
-    },
     "10779f897a0eba5e7c3d5805ba179cdf": {
       "matchup": "Texas Longhorns @ Georgia Bulldogs",
       "sport": "americanfootball_ncaaf",
@@ -225,30 +201,12 @@
       "game_total": null,
       "team_totals": {}
     },
-    "eb6f5b9fd456d8726a952eb835794c7d": {
-      "matchup": "North Dakota Fighting Hawks @ Mercer Bears",
-      "sport": "americanfootball_ncaaf_fcs",
-      "label": "NCAAF FCS",
-      "group": "big",
-      "commence_time": "2026-12-05T17:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
     "0d0ca6ac489c884b69a98f283819f535": {
       "matchup": "Harvard Crimson @ Montana State Bobcats",
       "sport": "americanfootball_ncaaf_fcs",
       "label": "NCAAF FCS",
       "group": "big",
       "commence_time": "2026-12-05T20:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "54f8689804c13104929c7d7403c7ec91": {
-      "matchup": "Tennessee Tech Golden Eagles @ Youngstown St Penguins",
-      "sport": "americanfootball_ncaaf_fcs",
-      "label": "NCAAF FCS",
-      "group": "big",
-      "commence_time": "2026-12-05T17:01:00Z",
       "game_total": null,
       "team_totals": {}
     },
@@ -333,15 +291,6 @@
       "game_total": 3.5,
       "team_totals": {}
     },
-    "dfaf905afe62b3d0dbfe1757da362f21": {
-      "matchup": "Brighton and Hove Albion @ Nottingham Forest",
-      "sport": "soccer_epl",
-      "label": "EPL England",
-      "group": "soccer",
-      "commence_time": "2026-12-05T17:30:00Z",
-      "game_total": 2.5,
-      "team_totals": {}
-    },
     "0914c4bf6d6a0d17ddd946b34b4e8912": {
       "matchup": "Manchester City @ Brentford",
       "sport": "soccer_epl",
@@ -376,15 +325,6 @@
       "group": "soccer",
       "commence_time": "2026-12-06T16:30:00Z",
       "game_total": 2.5,
-      "team_totals": {}
-    },
-    "378d4432ce400c83859123281c1189de": {
-      "matchup": "Real Sociedad @ Villarreal",
-      "sport": "soccer_spain_la_liga",
-      "label": "La Liga Spain",
-      "group": "soccer",
-      "commence_time": "2026-12-05T17:30:00Z",
-      "game_total": 3.25,
       "team_totals": {}
     },
     "a6378d2226c38068085412dcfe6ed2c9": {
@@ -529,15 +469,6 @@
       "group": "soccer",
       "commence_time": "2026-12-14T20:00:00Z",
       "game_total": 2.25,
-      "team_totals": {}
-    },
-    "11e1b8546651036ec5c70eb8e91bb622": {
-      "matchup": "Inter Milan @ Frosinone",
-      "sport": "soccer_italy_serie_a",
-      "label": "Serie A Italy",
-      "group": "soccer",
-      "commence_time": "2026-12-05T17:00:00Z",
-      "game_total": 4.0,
       "team_totals": {}
     },
     "7d32e6e9bbd769e7d505467971c4d7ca": {
@@ -691,15 +622,6 @@
       "group": "soccer",
       "commence_time": "2026-12-14T19:45:00Z",
       "game_total": 3.0,
-      "team_totals": {}
-    },
-    "550c0c298df8a95f8c64eba817ec8f55": {
-      "matchup": "Werder Bremen @ Eintracht Frankfurt",
-      "sport": "soccer_germany_bundesliga",
-      "label": "Bundesliga Germany",
-      "group": "soccer",
-      "commence_time": "2026-12-05T17:30:00Z",
-      "game_total": 3.25,
       "team_totals": {}
     },
     "cd4d6b19f7f06ffc538fbbb6984fb4c4": {
