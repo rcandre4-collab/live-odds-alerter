@@ -165,24 +165,6 @@
       "game_total": null,
       "team_totals": {}
     },
-    "d67da03e037863bd897fd2475204c5f2": {
-      "matchup": "Northern Arizona Lumberjacks @ South Dakota Coyotes",
-      "sport": "americanfootball_ncaaf_fcs",
-      "label": "NCAAF FCS",
-      "group": "big",
-      "commence_time": "2026-12-06T03:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "c831f17ecf92e2899770e70dd077daad": {
-      "matchup": "Memphis Grizzlies @ Portland Trail Blazers",
-      "sport": "basketball_nba",
-      "label": "NBA",
-      "group": "big",
-      "commence_time": "2026-12-06T03:10:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
     "27758f2fbeb9ab2951a5af9572fa4047": {
       "matchup": "FC Cincinnati @ Charlotte FC",
       "sport": "soccer_usa_mls",
