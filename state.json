@@ -1,41 +1,5 @@
 {
   "pregame": {
-    "c94419ba8fb818fc36a5b21b526aab75": {
-      "matchup": "Detroit Lions @ Atlanta Falcons",
-      "sport": "americanfootball_nfl",
-      "label": "NFL",
-      "group": "big",
-      "commence_time": "2026-12-06T18:00:00Z",
-      "game_total": 55.0,
-      "team_totals": {
-        "Atlanta Falcons": 23.5,
-        "Detroit Lions": 28.5
-      }
-    },
-    "0236f9aa68d65ea03bd1ca025b749c20": {
-      "matchup": "Jacksonville Jaguars @ Chicago Bears",
-      "sport": "americanfootball_nfl",
-      "label": "NFL",
-      "group": "big",
-      "commence_time": "2026-12-06T18:00:00Z",
-      "game_total": 46.0,
-      "team_totals": {
-        "Chicago Bears": 27.5,
-        "Jacksonville Jaguars": 22.5
-      }
-    },
-    "b447fab53534af892f98a74eae26c1c6": {
-      "matchup": "Cincinnati Bengals @ Cleveland Browns",
-      "sport": "americanfootball_nfl",
-      "label": "NFL",
-      "group": "big",
-      "commence_time": "2026-12-06T18:00:00Z",
-      "game_total": 43.0,
-      "team_totals": {
-        "Cincinnati Bengals": 25.5,
-        "Cleveland Browns": 16.5
-      }
-    },
     "9a55467e1cd6310ae2af20d8154612e1": {
       "matchup": "Miami Dolphins @ Denver Broncos",
       "sport": "americanfootball_nfl",
@@ -46,54 +10,6 @@
       "team_totals": {
         "Denver Broncos": 27.5,
         "Miami Dolphins": 10.5
-      }
-    },
-    "1ccb61b811b7aae4270df22a67e6459f": {
-      "matchup": "Green Bay Packers @ New Orleans Saints",
-      "sport": "americanfootball_nfl",
-      "label": "NFL",
-      "group": "big",
-      "commence_time": "2026-12-06T18:00:00Z",
-      "game_total": 43.0,
-      "team_totals": {
-        "Green Bay Packers": 26.5,
-        "New Orleans Saints": 19.5
-      }
-    },
-    "f8a92363386bd337975650879086cca6": {
-      "matchup": "Los Angeles Chargers @ Tampa Bay Buccaneers",
-      "sport": "americanfootball_nfl",
-      "label": "NFL",
-      "group": "big",
-      "commence_time": "2026-12-06T18:00:00Z",
-      "game_total": 40.5,
-      "team_totals": {
-        "Los Angeles Chargers": 16.5,
-        "Tampa Bay Buccaneers": 23.5
-      }
-    },
-    "a5495c3360b3bb13da76ba23a675c9ef": {
-      "matchup": "San Francisco 49ers @ New York Giants",
-      "sport": "americanfootball_nfl",
-      "label": "NFL",
-      "group": "big",
-      "commence_time": "2026-12-06T18:00:00Z",
-      "game_total": 46.0,
-      "team_totals": {
-        "New York Giants": 19.5,
-        "San Francisco 49ers": 26.5
-      }
-    },
-    "ae3429e95ee704c7fd001cade20072d0": {
-      "matchup": "Washington Commanders @ Tennessee Titans",
-      "sport": "americanfootball_nfl",
-      "label": "NFL",
-      "group": "big",
-      "commence_time": "2026-12-06T18:00:00Z",
-      "game_total": 45.0,
-      "team_totals": {
-        "Tennessee Titans": 21.5,
-        "Washington Commanders": 27.5
       }
     },
     "f4897f48a5351881280f7598bd826408": {
@@ -163,24 +79,6 @@
       "group": "big",
       "commence_time": "2026-12-12T20:00:00Z",
       "game_total": null,
-      "team_totals": {}
-    },
-    "27758f2fbeb9ab2951a5af9572fa4047": {
-      "matchup": "FC Cincinnati @ Charlotte FC",
-      "sport": "soccer_usa_mls",
-      "label": "MLS",
-      "group": "soccer",
-      "commence_time": "2026-12-06T17:00:00Z",
-      "game_total": 3.5,
-      "team_totals": {}
-    },
-    "93deed2cc6f80d75270abbb13437c51c": {
-      "matchup": "Valencia @ Getafe",
-      "sport": "soccer_spain_la_liga",
-      "label": "La Liga Spain",
-      "group": "soccer",
-      "commence_time": "2026-12-06T17:30:00Z",
-      "game_total": 2.0,
       "team_totals": {}
     },
     "24d5861f7f820bd4e070deaaa063fac9": {
@@ -289,15 +187,6 @@
       "group": "soccer",
       "commence_time": "2026-12-14T20:00:00Z",
       "game_total": 2.25,
-      "team_totals": {}
-    },
-    "7c5bfc26c8bcf7406d9ef8aa7dda19f1": {
-      "matchup": "Udinese @ Juventus",
-      "sport": "soccer_italy_serie_a",
-      "label": "Serie A Italy",
-      "group": "soccer",
-      "commence_time": "2026-12-06T17:00:00Z",
-      "game_total": 2.75,
       "team_totals": {}
     },
     "c392b1fa1b32963c5daf3a415a0dfc2a": {
