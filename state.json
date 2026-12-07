@@ -1,53 +1,5 @@
 {
   "pregame": {
-    "9a55467e1cd6310ae2af20d8154612e1": {
-      "matchup": "Miami Dolphins @ Denver Broncos",
-      "sport": "americanfootball_nfl",
-      "label": "NFL",
-      "group": "big",
-      "commence_time": "2026-12-06T21:05:00Z",
-      "game_total": 36.5,
-      "team_totals": {
-        "Denver Broncos": 27.5,
-        "Miami Dolphins": 10.5
-      }
-    },
-    "f4897f48a5351881280f7598bd826408": {
-      "matchup": "Philadelphia Eagles @ Arizona Cardinals",
-      "sport": "americanfootball_nfl",
-      "label": "NFL",
-      "group": "big",
-      "commence_time": "2026-12-06T21:05:00Z",
-      "game_total": 38.0,
-      "team_totals": {
-        "Arizona Cardinals": 17.5,
-        "Philadelphia Eagles": 20.5
-      }
-    },
-    "4116dbff75ab7957b69c2152f204b74d": {
-      "matchup": "Buffalo Bills @ New England Patriots",
-      "sport": "americanfootball_nfl",
-      "label": "NFL",
-      "group": "big",
-      "commence_time": "2026-12-06T21:25:00Z",
-      "game_total": 43.5,
-      "team_totals": {
-        "Buffalo Bills": 27.5,
-        "New England Patriots": 16.5
-      }
-    },
-    "c186c605febd6370b292469c9151cfb3": {
-      "matchup": "Carolina Panthers @ Minnesota Vikings",
-      "sport": "americanfootball_nfl",
-      "label": "NFL",
-      "group": "big",
-      "commence_time": "2026-12-06T21:25:00Z",
-      "game_total": 43.5,
-      "team_totals": {
-        "Carolina Panthers": 17.5,
-        "Minnesota Vikings": 24.5
-      }
-    },
     "26bf8e165d2d273ed0772a355f07ab16": {
       "matchup": "Houston Texans @ Pittsburgh Steelers",
       "sport": "americanfootball_nfl",
@@ -610,33 +562,6 @@
       "group": "soccer",
       "commence_time": "2026-12-09T20:00:00Z",
       "game_total": 3.25,
-      "team_totals": {}
-    },
-    "f5f8dc60efd3eda399f4a3b377a03e19": {
-      "matchup": "Colo Colo @ Cobresal",
-      "sport": "soccer_chile_campeonato",
-      "label": "Primera Division Chile",
-      "group": "soccer",
-      "commence_time": "2026-12-06T21:00:00Z",
-      "game_total": 3.25,
-      "team_totals": {}
-    },
-    "3d4de21de976803d6e8dd83b5f35da3d": {
-      "matchup": "Coquimbo Unido @ O'Higgins",
-      "sport": "soccer_chile_campeonato",
-      "label": "Primera Division Chile",
-      "group": "soccer",
-      "commence_time": "2026-12-06T21:00:00Z",
-      "game_total": 2.5,
-      "team_totals": {}
-    },
-    "a2873f24796f6ee102de87031a12e6d7": {
-      "matchup": "Union La Calera @ Universidad de Chile",
-      "sport": "soccer_chile_campeonato",
-      "label": "Primera Division Chile",
-      "group": "soccer",
-      "commence_time": "2026-12-06T21:00:00Z",
-      "game_total": 2.75,
       "team_totals": {}
     },
     "d84bf17ca31482b6b20feaa5aa30a394": {
