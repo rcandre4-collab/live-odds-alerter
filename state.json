@@ -708,15 +708,6 @@
       "game_total": null,
       "team_totals": {}
     },
-    "74213de060c2514b935490f8a0250357": {
-      "matchup": "Independiente @ River Plate",
-      "sport": "soccer_argentina_primera_division",
-      "label": "Primera Division Argentina",
-      "group": "soccer",
-      "commence_time": "2026-12-06T22:00:00Z",
-      "game_total": 2.5,
-      "team_totals": {}
-    },
     "19c45728502706e35a83345865846755": {
       "matchup": "Boca Juniors @ Rosario Central",
       "sport": "soccer_argentina_primera_division",
