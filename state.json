@@ -81,15 +81,6 @@
       "game_total": null,
       "team_totals": {}
     },
-    "24d5861f7f820bd4e070deaaa063fac9": {
-      "matchup": "Real Betis @ Atl\u00e9tico Madrid",
-      "sport": "soccer_spain_la_liga",
-      "label": "La Liga Spain",
-      "group": "soccer",
-      "commence_time": "2026-12-06T20:00:00Z",
-      "game_total": 3.0,
-      "team_totals": {}
-    },
     "dce7c3c907eb304c1884dc9f87ecda2f": {
       "matchup": "M\u00e1laga @ Sevilla",
       "sport": "soccer_spain_la_liga",
