@@ -894,15 +894,6 @@
       "game_total": 3.0,
       "team_totals": {}
     },
-    "0abe5a8ab5643dfb2bff7e85719b59d2": {
-      "matchup": "Vissel Kobe @ Hiroshima Sanfrecce FC",
-      "sport": "soccer_japan_j_league",
-      "label": "J League Japan",
-      "group": "soccer",
-      "commence_time": "2026-12-06T05:00:00Z",
-      "game_total": 3.0,
-      "team_totals": {}
-    },
     "9b218de86e6d0c26138426f64c0624ad": {
       "matchup": "Yokohama F Marinos @ Gamba Osaka",
       "sport": "soccer_japan_j_league",
@@ -927,33 +918,6 @@
       "label": "J League Japan",
       "group": "soccer",
       "commence_time": "2026-12-06T07:00:00Z",
-      "game_total": 2.5,
-      "team_totals": {}
-    },
-    "93a0b6d4f6358a9dc7795c940bacc0f7": {
-      "matchup": "Ulsan Hyundai FC @ Daejeon Citizen",
-      "sport": "soccer_korea_kleague1",
-      "label": "K League 1 Korea",
-      "group": "soccer",
-      "commence_time": "2026-12-06T05:00:00Z",
-      "game_total": 3.0,
-      "team_totals": {}
-    },
-    "215eae1339cce61b89b72ce4c487fc4c": {
-      "matchup": "FC Seoul @ Gangwon FC",
-      "sport": "soccer_korea_kleague1",
-      "label": "K League 1 Korea",
-      "group": "soccer",
-      "commence_time": "2026-12-06T05:00:00Z",
-      "game_total": 2.75,
-      "team_totals": {}
-    },
-    "56ffd2eb28e3322e034fcaeb1207d95e": {
-      "matchup": "Incheon United @ Jeonbuk Hyundai Motors",
-      "sport": "soccer_korea_kleague1",
-      "label": "K League 1 Korea",
-      "group": "soccer",
-      "commence_time": "2026-12-06T05:00:00Z",
       "game_total": 2.5,
       "team_totals": {}
     },
