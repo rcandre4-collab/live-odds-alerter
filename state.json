@@ -552,15 +552,6 @@
       "game_total": 3.25,
       "team_totals": {}
     },
-    "d84bf17ca31482b6b20feaa5aa30a394": {
-      "matchup": "Al-Kholood @ Abha Club",
-      "sport": "soccer_saudi_arabia_pro_league",
-      "label": "Pro League Saudi Arabia",
-      "group": "soccer",
-      "commence_time": "2026-12-07T13:40:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
     "01548e41e7ba5318bb25c9bc2a32f73d": {
       "matchup": "Minnesota Vikings @ New England Patriots",
       "sport": "americanfootball_nfl",
