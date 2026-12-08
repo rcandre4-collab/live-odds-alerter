@@ -1,17 +1,5 @@
 {
   "pregame": {
-    "26bf8e165d2d273ed0772a355f07ab16": {
-      "matchup": "Houston Texans @ Pittsburgh Steelers",
-      "sport": "americanfootball_nfl",
-      "label": "NFL",
-      "group": "big",
-      "commence_time": "2026-12-07T01:20:00Z",
-      "game_total": 39.0,
-      "team_totals": {
-        "Houston Texans": 22.5,
-        "Pittsburgh Steelers": 19.5
-      }
-    },
     "0db4646c964ecdff19957373fe707546": {
       "matchup": "Dallas Cowboys @ Seattle Seahawks",
       "sport": "americanfootball_nfl",
@@ -706,15 +694,6 @@
       "group": "big",
       "commence_time": "2026-12-15T01:15:00Z",
       "game_total": null,
-      "team_totals": {}
-    },
-    "19c45728502706e35a83345865846755": {
-      "matchup": "Boca Juniors @ Rosario Central",
-      "sport": "soccer_argentina_primera_division",
-      "label": "Primera Division Argentina",
-      "group": "soccer",
-      "commence_time": "2026-12-07T01:00:00Z",
-      "game_total": 2.0,
       "team_totals": {}
     }
   },
