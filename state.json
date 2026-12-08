@@ -21,15 +21,6 @@
       "game_total": null,
       "team_totals": {}
     },
-    "dce7c3c907eb304c1884dc9f87ecda2f": {
-      "matchup": "M\u00e1laga @ Sevilla",
-      "sport": "soccer_spain_la_liga",
-      "label": "La Liga Spain",
-      "group": "soccer",
-      "commence_time": "2026-12-07T20:00:00Z",
-      "game_total": 2.5,
-      "team_totals": {}
-    },
     "47bfe91f9fbf172b58a05ba2416f2f32": {
       "matchup": "Sevilla @ Elche CF",
       "sport": "soccer_spain_la_liga",
@@ -118,15 +109,6 @@
       "group": "soccer",
       "commence_time": "2026-12-14T20:00:00Z",
       "game_total": 2.25,
-      "team_totals": {}
-    },
-    "e14f8c52d44db0f33abb0c108145fb09": {
-      "matchup": "Cagliari @ Fiorentina",
-      "sport": "soccer_italy_serie_a",
-      "label": "Serie A Italy",
-      "group": "soccer",
-      "commence_time": "2026-12-07T19:45:00Z",
-      "game_total": 2.75,
       "team_totals": {}
     },
     "1b63a3566be0565c98f62582f98a34e3": {
