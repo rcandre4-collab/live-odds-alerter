@@ -351,24 +351,6 @@
       "game_total": 3.0,
       "team_totals": {}
     },
-    "85c1782488b30523109ebc391efbd6b0": {
-      "matchup": "Feyenoord @ Viking FK",
-      "sport": "soccer_uefa_champs_league",
-      "label": "Champions League",
-      "group": "soccer",
-      "commence_time": "2026-12-08T17:45:00Z",
-      "game_total": 3.5,
-      "team_totals": {}
-    },
-    "0e4ac9baa85b97d437b08b2f6a66e633": {
-      "matchup": "Sabah FK @ Villarreal",
-      "sport": "soccer_uefa_champs_league",
-      "label": "Champions League",
-      "group": "soccer",
-      "commence_time": "2026-12-08T17:45:00Z",
-      "game_total": 3.75,
-      "team_totals": {}
-    },
     "9aeb221243f84003c1857479e76c7c09": {
       "matchup": "Galatasaray @ AEK Athens",
       "sport": "soccer_uefa_champs_league",
