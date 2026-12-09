@@ -1,17 +1,5 @@
 {
   "pregame": {
-    "0db4646c964ecdff19957373fe707546": {
-      "matchup": "Dallas Cowboys @ Seattle Seahawks",
-      "sport": "americanfootball_nfl",
-      "label": "NFL",
-      "group": "big",
-      "commence_time": "2026-12-08T01:15:00Z",
-      "game_total": 51.5,
-      "team_totals": {
-        "Dallas Cowboys": 22.5,
-        "Seattle Seahawks": 29.5
-      }
-    },
     "ea19c798fc1f9c5f8c38a3a60be9448f": {
       "matchup": "Navy Midshipmen @ Army Black Knights",
       "sport": "americanfootball_ncaaf",
