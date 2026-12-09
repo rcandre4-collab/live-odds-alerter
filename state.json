@@ -351,69 +351,6 @@
       "game_total": 3.0,
       "team_totals": {}
     },
-    "9aeb221243f84003c1857479e76c7c09": {
-      "matchup": "Galatasaray @ AEK Athens",
-      "sport": "soccer_uefa_champs_league",
-      "label": "Champions League",
-      "group": "soccer",
-      "commence_time": "2026-12-08T20:00:00Z",
-      "game_total": 3.25,
-      "team_totals": {}
-    },
-    "c9c3058395e023c35505d79c505f7c23": {
-      "matchup": "Sporting Lisbon @ AS Roma",
-      "sport": "soccer_uefa_champs_league",
-      "label": "Champions League",
-      "group": "soccer",
-      "commence_time": "2026-12-08T20:00:00Z",
-      "game_total": 3.25,
-      "team_totals": {}
-    },
-    "c37eddcccf96c6e365db48d92361243e": {
-      "matchup": "Paris Saint Germain @ Aston Villa",
-      "sport": "soccer_uefa_champs_league",
-      "label": "Champions League",
-      "group": "soccer",
-      "commence_time": "2026-12-08T20:00:00Z",
-      "game_total": 3.25,
-      "team_totals": {}
-    },
-    "2f13c5da1a2d2a94e4ceb59feca66992": {
-      "matchup": "Manchester City @ Barcelona",
-      "sport": "soccer_uefa_champs_league",
-      "label": "Champions League",
-      "group": "soccer",
-      "commence_time": "2026-12-08T20:00:00Z",
-      "game_total": 4.0,
-      "team_totals": {}
-    },
-    "87632464088d5ba058a6778feb2dc1a7": {
-      "matchup": "Slavia Praha @ Bayern Munich",
-      "sport": "soccer_uefa_champs_league",
-      "label": "Champions League",
-      "group": "soccer",
-      "commence_time": "2026-12-08T20:00:00Z",
-      "game_total": 3.75,
-      "team_totals": {}
-    },
-    "be2b45def43d95fa2344420b4290e22c": {
-      "matchup": "Club Brugge @ Napoli",
-      "sport": "soccer_uefa_champs_league",
-      "label": "Champions League",
-      "group": "soccer",
-      "commence_time": "2026-12-08T20:00:00Z",
-      "game_total": 3.25,
-      "team_totals": {}
-    },
-    "afc6d69dfe736e86d3cab235f91c2c27": {
-      "matchup": "RB Leipzig @ Manchester United",
-      "sport": "soccer_uefa_champs_league",
-      "label": "Champions League",
-      "group": "soccer",
-      "commence_time": "2026-12-08T20:00:00Z",
-      "game_total": 3.5,
-      "team_totals": {}
-    },
     "8742d72bd33f03a724809542a766f7d4": {
       "matchup": "Como @ Real Betis",
       "sport": "soccer_uefa_champs_league",
