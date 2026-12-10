@@ -1,35 +1,92 @@
 {
-  "version": 1,
-  "updated_at": "2026-12-10T17:38:00Z",
-  "verdicts": {
-    "zalgiris_baskonia_euroleague_2026-12-10": {
-      "matchup": "BC Zalgiris Kaunas vs Kosner Baskonia Vitoria-Gasteiz",
-      "league": "EuroLeague",
-      "commence_time": "2026-12-10T18:00:00Z",
-      "generated_at": "2026-12-10T17:38:00Z",
-      "source": "pregame-hour-analysis 2026-12-10 12:29 PM EST",
-      "elements": {
-        "game_total": {
-          "direction": "over",
-          "strong": true,
-          "signals": {
-            "models": "over",
-            "ai": "over",
-            "money": "not found",
-            "experts": "over"
-          }
-        },
-        "team_total:Kosner Baskonia Vitoria-Gasteiz": {
-          "direction": "over",
-          "strong": true,
-          "signals": {
-            "models": "over",
-            "ai": "over",
-            "money": "not found",
-            "experts": "over"
-          }
-        }
-      }
+ "version": 1,
+ "updated_at": "2026-12-10T23:37:00Z",
+ "verdicts": {
+  "zalgiris_baskonia_euroleague_2026-12-10": {
+   "matchup": "BC Zalgiris Kaunas vs Kosner Baskonia Vitoria-Gasteiz",
+   "league": "EuroLeague",
+   "commence_time": "2026-12-10T18:00:00Z",
+   "generated_at": "2026-12-10T17:38:00Z",
+   "source": "pregame-hour-analysis 2026-12-10 12:29 PM EST",
+   "elements": {
+    "game_total": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "over",
+      "money": "not found",
+      "experts": "over"
+     }
+    },
+    "team_total:Kosner Baskonia Vitoria-Gasteiz": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "over",
+      "money": "not found",
+      "experts": "over"
+     }
     }
+   }
+  },
+  "fallback_20261210_1900_knicks_hornets_nba": {
+   "matchup": "New York Knicks @ Charlotte Hornets",
+   "league": "NBA",
+   "commence_time": "2026-12-11T00:00:00Z",
+   "generated_at": "2026-12-10T23:37:00Z",
+   "source": "pregame-hour-analysis 2026-12-10 18:29 EST",
+   "elements": {
+    "game_total": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "over",
+      "money": "over",
+      "experts": "mixed"
+     }
+    }
+   }
+  },
+  "fallback_20261210_1900_bulls_magic_nba": {
+   "matchup": "Chicago Bulls @ Orlando Magic",
+   "league": "NBA",
+   "commence_time": "2026-12-11T00:00:00Z",
+   "generated_at": "2026-12-10T23:37:00Z",
+   "source": "pregame-hour-analysis 2026-12-10 18:29 EST",
+   "elements": {
+    "game_total": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "over",
+      "money": "over",
+      "experts": "mixed"
+     }
+    }
+   }
+  },
+  "fallback_20261210_1900_pacers_wizards_nba": {
+   "matchup": "Indiana Pacers @ Washington Wizards",
+   "league": "NBA",
+   "commence_time": "2026-12-11T00:00:00Z",
+   "generated_at": "2026-12-10T23:37:00Z",
+   "source": "pregame-hour-analysis 2026-12-10 18:29 EST",
+   "elements": {
+    "game_total": {
+     "direction": "under",
+     "strong": true,
+     "signals": {
+      "models": "under",
+      "ai": "under",
+      "money": "not found",
+      "experts": "under"
+     }
+    }
+   }
   }
+ }
 }
