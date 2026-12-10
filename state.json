@@ -351,24 +351,6 @@
       "game_total": 3.0,
       "team_totals": {}
     },
-    "8742d72bd33f03a724809542a766f7d4": {
-      "matchup": "Como @ Real Betis",
-      "sport": "soccer_uefa_champs_league",
-      "label": "Champions League",
-      "group": "soccer",
-      "commence_time": "2026-12-09T17:45:00Z",
-      "game_total": 3.0,
-      "team_totals": {}
-    },
-    "02ef18ded1d7ed2c53c83802f1b260a4": {
-      "matchup": "Shakhtar Donetsk @ \u0160K Slovan Bratislava",
-      "sport": "soccer_uefa_champs_league",
-      "label": "Champions League",
-      "group": "soccer",
-      "commence_time": "2026-12-09T17:45:00Z",
-      "game_total": 3.0,
-      "team_totals": {}
-    },
     "90941f0ac4b961cf3e119d5dce65ccfa": {
       "matchup": "Real Madrid @ Arsenal",
       "sport": "soccer_uefa_champs_league",
