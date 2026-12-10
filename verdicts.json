@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T23:05:33Z",
+  "updated_at": "2026-12-10T17:38:00Z",
   "verdicts": {
-    "fallback_20261208_2300_bucknell_umbc": {
-      "matchup": "Bucknell Bison @ UMBC Retrievers",
-      "league": "NCAAB",
-      "commence_time": "2026-12-08T23:00:00Z",
-      "generated_at": "2026-12-08T22:34:00Z",
-      "source": "pregame-hour-analysis 2026-12-08 5:29 PM EST",
+    "zalgiris_baskonia_euroleague_2026-12-10": {
+      "matchup": "BC Zalgiris Kaunas vs Kosner Baskonia Vitoria-Gasteiz",
+      "league": "EuroLeague",
+      "commence_time": "2026-12-10T18:00:00Z",
+      "generated_at": "2026-12-10T17:38:00Z",
+      "source": "pregame-hour-analysis 2026-12-10 12:29 PM EST",
       "elements": {
         "game_total": {
           "direction": "over",
@@ -15,27 +15,18 @@
           "signals": {
             "models": "over",
             "ai": "over",
-            "money": "under",
+            "money": "not found",
             "experts": "over"
           }
-        }
-      }
-    },
-    "fallback_20261208_2330_denver_kansascity": {
-      "matchup": "Denver Pioneers @ Kansas City Roos",
-      "league": "NCAAB",
-      "commence_time": "2026-12-08T23:30:00Z",
-      "generated_at": "2026-12-08T23:05:33Z",
-      "source": "pregame-hour-analysis 2026-12-08 5:59 PM EST",
-      "elements": {
-        "game_total": {
+        },
+        "team_total:Kosner Baskonia Vitoria-Gasteiz": {
           "direction": "over",
           "strong": true,
           "signals": {
             "models": "over",
             "ai": "over",
-            "money": "over",
-            "experts": "not found"
+            "money": "not found",
+            "experts": "over"
           }
         }
       }
