@@ -351,69 +351,6 @@
       "game_total": 3.0,
       "team_totals": {}
     },
-    "90941f0ac4b961cf3e119d5dce65ccfa": {
-      "matchup": "Real Madrid @ Arsenal",
-      "sport": "soccer_uefa_champs_league",
-      "label": "Champions League",
-      "group": "soccer",
-      "commence_time": "2026-12-09T20:00:00Z",
-      "game_total": 3.0,
-      "team_totals": {}
-    },
-    "30e99708798a975dc6d3c7ae8f72062f": {
-      "matchup": "Atl\u00e9tico Madrid @ PSV Eindhoven",
-      "sport": "soccer_uefa_champs_league",
-      "label": "Champions League",
-      "group": "soccer",
-      "commence_time": "2026-12-09T20:00:00Z",
-      "game_total": 3.5,
-      "team_totals": {}
-    },
-    "a0b196dc9126e2ff5b24e07f0b7cbad1": {
-      "matchup": "Bod\u00f8/Glimt @ RC Lens",
-      "sport": "soccer_uefa_champs_league",
-      "label": "Champions League",
-      "group": "soccer",
-      "commence_time": "2026-12-09T20:00:00Z",
-      "game_total": 3.5,
-      "team_totals": {}
-    },
-    "035ff956c73ea2a9700fef5aaa880268": {
-      "matchup": "Inter Milan @ Borussia Dortmund",
-      "sport": "soccer_uefa_champs_league",
-      "label": "Champions League",
-      "group": "soccer",
-      "commence_time": "2026-12-09T20:00:00Z",
-      "game_total": 3.25,
-      "team_totals": {}
-    },
-    "1acb765b628f5ee04071df556d5fe842": {
-      "matchup": "Fenerbahce @ LASK",
-      "sport": "soccer_uefa_champs_league",
-      "label": "Champions League",
-      "group": "soccer",
-      "commence_time": "2026-12-09T20:00:00Z",
-      "game_total": 3.25,
-      "team_totals": {}
-    },
-    "2de9daab886f1298c62e23c7439b5a81": {
-      "matchup": "Lille @ VfB Stuttgart",
-      "sport": "soccer_uefa_champs_league",
-      "label": "Champions League",
-      "group": "soccer",
-      "commence_time": "2026-12-09T20:00:00Z",
-      "game_total": 3.25,
-      "team_totals": {}
-    },
-    "d4ac366d8f949adc772695474ea5487e": {
-      "matchup": "Porto @ Liverpool",
-      "sport": "soccer_uefa_champs_league",
-      "label": "Champions League",
-      "group": "soccer",
-      "commence_time": "2026-12-09T20:00:00Z",
-      "game_total": 3.25,
-      "team_totals": {}
-    },
     "01548e41e7ba5318bb25c9bc2a32f73d": {
       "matchup": "Minnesota Vikings @ New England Patriots",
       "sport": "americanfootball_nfl",
