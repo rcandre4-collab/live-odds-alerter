@@ -1,36 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-11T16:34:20Z",
+ "updated_at": "2026-12-11T23:32:00Z",
  "verdicts": {
-  "zalgiris_baskonia_euroleague_2026-12-10": {
-   "matchup": "BC Zalgiris Kaunas vs Kosner Baskonia Vitoria-Gasteiz",
-   "league": "EuroLeague",
-   "commence_time": "2026-12-10T18:00:00Z",
-   "generated_at": "2026-12-10T17:38:00Z",
-   "source": "pregame-hour-analysis 2026-12-10 12:29 PM EST",
-   "elements": {
-    "game_total": {
-     "direction": "over",
-     "strong": true,
-     "signals": {
-      "models": "over",
-      "ai": "over",
-      "money": "not found",
-      "experts": "over"
-     }
-    },
-    "team_total:Kosner Baskonia Vitoria-Gasteiz": {
-     "direction": "over",
-     "strong": true,
-     "signals": {
-      "models": "over",
-      "ai": "over",
-      "money": "not found",
-      "experts": "over"
-     }
-    }
-   }
-  },
   "fallback_20261210_1900_knicks_hornets_nba": {
    "matchup": "New York Knicks @ Charlotte Hornets",
    "league": "NBA",
@@ -121,6 +92,25 @@
       "models": "under",
       "ai": "under",
       "money": "mixed",
+      "experts": "under"
+     }
+    }
+   }
+  },
+  "fallback_20261211_1900_army_columbia": {
+   "matchup": "Army Black Knights @ Columbia Lions",
+   "league": "NCAAB",
+   "commence_time": "2026-12-12T00:00:00Z",
+   "generated_at": "2026-12-11T23:32:00Z",
+   "source": "pregame-hour-analysis 2026-12-11 6:29 PM EST",
+   "elements": {
+    "game_total": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "over",
+      "money": "over",
       "experts": "under"
      }
     }
