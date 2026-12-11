@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-11T15:34:10Z",
+ "updated_at": "2026-12-11T16:34:20Z",
  "verdicts": {
   "zalgiris_baskonia_euroleague_2026-12-10": {
    "matchup": "BC Zalgiris Kaunas vs Kosner Baskonia Vitoria-Gasteiz",
@@ -103,6 +103,25 @@
       "ai": "over",
       "money": "not found",
       "experts": "over"
+     }
+    }
+   }
+  },
+  "fallback_20261211_1200_denver_utsa": {
+   "matchup": "Denver Pioneers @ UTSA Roadrunners",
+   "league": "NCAAB",
+   "commence_time": "2026-12-11T17:00:00Z",
+   "generated_at": "2026-12-11T16:34:20Z",
+   "source": "pregame-hour-analysis 2026-12-11 11:29 AM EST",
+   "elements": {
+    "game_total": {
+     "direction": "under",
+     "strong": true,
+     "signals": {
+      "models": "under",
+      "ai": "under",
+      "money": "mixed",
+      "experts": "under"
      }
     }
    }
