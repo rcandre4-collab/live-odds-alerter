@@ -9,15 +9,6 @@
       "game_total": null,
       "team_totals": {}
     },
-    "47bfe91f9fbf172b58a05ba2416f2f32": {
-      "matchup": "Sevilla @ Elche CF",
-      "sport": "soccer_spain_la_liga",
-      "label": "La Liga Spain",
-      "group": "soccer",
-      "commence_time": "2026-12-11T20:00:00Z",
-      "game_total": 2.5,
-      "team_totals": {}
-    },
     "1f5686124b17d6802d5f8ed5cbbfa1b1": {
       "matchup": "Alav\u00e9s @ Levante",
       "sport": "soccer_spain_la_liga",
@@ -97,15 +88,6 @@
       "group": "soccer",
       "commence_time": "2026-12-14T20:00:00Z",
       "game_total": 2.25,
-      "team_totals": {}
-    },
-    "1b63a3566be0565c98f62582f98a34e3": {
-      "matchup": "Frosinone @ Udinese",
-      "sport": "soccer_italy_serie_a",
-      "label": "Serie A Italy",
-      "group": "soccer",
-      "commence_time": "2026-12-11T19:45:00Z",
-      "game_total": 3.0,
       "team_totals": {}
     },
     "e7d99229906cb5415e41b96f3e1319bc": {
@@ -189,15 +171,6 @@
       "game_total": 3.0,
       "team_totals": {}
     },
-    "dd58d91fd38ea068041fc37be366c5eb": {
-      "matchup": "FC Schalke 04 @ Hamburger SV",
-      "sport": "soccer_germany_bundesliga",
-      "label": "Bundesliga Germany",
-      "group": "soccer",
-      "commence_time": "2026-12-11T19:30:00Z",
-      "game_total": 2.75,
-      "team_totals": {}
-    },
     "3baadc83020fffc88db62884a1069b73": {
       "matchup": "RB Leipzig @ 1. FC K\u00f6ln",
       "sport": "soccer_germany_bundesliga",
@@ -268,15 +241,6 @@
       "group": "soccer",
       "commence_time": "2026-12-13T18:30:00Z",
       "game_total": 3.25,
-      "team_totals": {}
-    },
-    "04006bf5491b1c28063fcc8f2dfeda90": {
-      "matchup": "Toulouse @ Auxerre",
-      "sport": "soccer_france_ligue_one",
-      "label": "Ligue 1 France",
-      "group": "soccer",
-      "commence_time": "2026-12-11T19:45:00Z",
-      "game_total": 2.5,
       "team_totals": {}
     },
     "8355d2b362515c39c6512b7ae68a9ee1": {
