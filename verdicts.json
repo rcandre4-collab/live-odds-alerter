@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-12T17:59:06Z",
+ "updated_at": "2026-12-12T18:36:00Z",
  "verdicts": {
   "fallback_20261211_1900_army_columbia": {
    "matchup": "Army Black Knights @ Columbia Lions",
@@ -68,6 +68,35 @@
      }
     },
     "team_total:LIU Sharks": {
+     "direction": "under",
+     "strong": true,
+     "signals": {
+      "models": "under",
+      "ai": "under",
+      "money": "not found",
+      "experts": "under"
+     }
+    }
+   }
+  },
+  "fallback_20261212_1400_westgeorgia_vanderbilt": {
+   "matchup": "West Georgia Wolves @ Vanderbilt Commodores",
+   "league": "NCAAB",
+   "commence_time": "2026-12-12T19:00:00Z",
+   "generated_at": "2026-12-12T18:36:00Z",
+   "source": "pregame-hour-analysis 2026-12-12 1:29 PM EST",
+   "elements": {
+    "game_total": {
+     "direction": "under",
+     "strong": true,
+     "signals": {
+      "models": "under",
+      "ai": "under",
+      "money": "under",
+      "experts": "under"
+     }
+    },
+    "team_total:Vanderbilt Commodores": {
      "direction": "under",
      "strong": true,
      "signals": {
