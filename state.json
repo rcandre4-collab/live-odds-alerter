@@ -351,15 +351,6 @@
       "game_total": 3.0,
       "team_totals": {}
     },
-    "01548e41e7ba5318bb25c9bc2a32f73d": {
-      "matchup": "Minnesota Vikings @ New England Patriots",
-      "sport": "americanfootball_nfl",
-      "label": "NFL",
-      "group": "big",
-      "commence_time": "2026-12-11T01:15:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
     "bec99e2f2b4c80e345731d69ee38d831": {
       "matchup": "Tampa Bay Buccaneers @ Baltimore Ravens",
       "sport": "americanfootball_nfl",
