@@ -9,24 +9,6 @@
       "game_total": null,
       "team_totals": {}
     },
-    "1f5686124b17d6802d5f8ed5cbbfa1b1": {
-      "matchup": "Alav\u00e9s @ Levante",
-      "sport": "soccer_spain_la_liga",
-      "label": "La Liga Spain",
-      "group": "soccer",
-      "commence_time": "2026-12-12T13:00:00Z",
-      "game_total": 2.5,
-      "team_totals": {}
-    },
-    "b98705db1a69c7166527803c3fb333fb": {
-      "matchup": "Rayo Vallecano @ Villarreal",
-      "sport": "soccer_spain_la_liga",
-      "label": "La Liga Spain",
-      "group": "soccer",
-      "commence_time": "2026-12-12T15:15:00Z",
-      "game_total": 3.0,
-      "team_totals": {}
-    },
     "a0779dbc294bff027431b9ab20c1ef45": {
       "matchup": "Barcelona @ M\u00e1laga",
       "sport": "soccer_spain_la_liga",
@@ -88,24 +70,6 @@
       "group": "soccer",
       "commence_time": "2026-12-14T20:00:00Z",
       "game_total": 2.25,
-      "team_totals": {}
-    },
-    "e7d99229906cb5415e41b96f3e1319bc": {
-      "matchup": "Venezia @ Cagliari",
-      "sport": "soccer_italy_serie_a",
-      "label": "Serie A Italy",
-      "group": "soccer",
-      "commence_time": "2026-12-12T14:00:00Z",
-      "game_total": 2.5,
-      "team_totals": {}
-    },
-    "56d607f7a2c1f59158ac8ebddcad0d49": {
-      "matchup": "Sassuolo @ Lecce",
-      "sport": "soccer_italy_serie_a",
-      "label": "Serie A Italy",
-      "group": "soccer",
-      "commence_time": "2026-12-12T17:00:00Z",
-      "game_total": 2.5,
       "team_totals": {}
     },
     "2b8890e5bd604e0c0a81a306d2e26db5": {
@@ -171,42 +135,6 @@
       "game_total": 3.0,
       "team_totals": {}
     },
-    "3baadc83020fffc88db62884a1069b73": {
-      "matchup": "RB Leipzig @ 1. FC K\u00f6ln",
-      "sport": "soccer_germany_bundesliga",
-      "label": "Bundesliga Germany",
-      "group": "soccer",
-      "commence_time": "2026-12-12T14:30:00Z",
-      "game_total": 3.5,
-      "team_totals": {}
-    },
-    "d8cb57580af2597eaa8fff65dce6c22f": {
-      "matchup": "Augsburg @ Borussia Dortmund",
-      "sport": "soccer_germany_bundesliga",
-      "label": "Bundesliga Germany",
-      "group": "soccer",
-      "commence_time": "2026-12-12T14:30:00Z",
-      "game_total": 3.5,
-      "team_totals": {}
-    },
-    "d99f5a9ff1888d50bbdd89c9f4ea22b2": {
-      "matchup": "Elversberg @ SC Paderborn",
-      "sport": "soccer_germany_bundesliga",
-      "label": "Bundesliga Germany",
-      "group": "soccer",
-      "commence_time": "2026-12-12T14:30:00Z",
-      "game_total": 3.0,
-      "team_totals": {}
-    },
-    "86f732609723b7b8d7aceda97a57073f": {
-      "matchup": "Union Berlin @ VfB Stuttgart",
-      "sport": "soccer_germany_bundesliga",
-      "label": "Bundesliga Germany",
-      "group": "soccer",
-      "commence_time": "2026-12-12T14:30:00Z",
-      "game_total": 3.5,
-      "team_totals": {}
-    },
     "0ee7d2de961840b4b4d87dbb1ba3655f": {
       "matchup": "Eintracht Frankfurt @ Borussia Monchengladbach",
       "sport": "soccer_germany_bundesliga",
@@ -240,15 +168,6 @@
       "label": "Bundesliga Germany",
       "group": "soccer",
       "commence_time": "2026-12-13T18:30:00Z",
-      "game_total": 3.25,
-      "team_totals": {}
-    },
-    "8355d2b362515c39c6512b7ae68a9ee1": {
-      "matchup": "Paris FC @ Paris Saint Germain",
-      "sport": "soccer_france_ligue_one",
-      "label": "Ligue 1 France",
-      "group": "soccer",
-      "commence_time": "2026-12-12T16:15:00Z",
       "game_total": 3.25,
       "team_totals": {}
     },
