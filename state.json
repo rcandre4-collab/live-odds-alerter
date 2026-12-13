@@ -1,23 +1,5 @@
 {
   "pregame": {
-    "ea19c798fc1f9c5f8c38a3a60be9448f": {
-      "matchup": "Navy Midshipmen @ Army Black Knights",
-      "sport": "americanfootball_ncaaf",
-      "label": "NCAAF",
-      "group": "big",
-      "commence_time": "2026-12-12T20:00:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "52a005e23716872fc40b6471bdfcc80f": {
-      "matchup": "Real Racing Club de Santander @ Real Betis",
-      "sport": "soccer_spain_la_liga",
-      "label": "La Liga Spain",
-      "group": "soccer",
-      "commence_time": "2026-12-12T20:00:00Z",
-      "game_total": 3.75,
-      "team_totals": {}
-    },
     "6bcb14fbbc5d27f1c5554eacb02fb46e": {
       "matchup": "Valencia @ Atl\u00e9tico Madrid",
       "sport": "soccer_spain_la_liga",
@@ -61,15 +43,6 @@
       "group": "soccer",
       "commence_time": "2026-12-14T20:00:00Z",
       "game_total": 2.25,
-      "team_totals": {}
-    },
-    "2b8890e5bd604e0c0a81a306d2e26db5": {
-      "matchup": "Bologna @ Como",
-      "sport": "soccer_italy_serie_a",
-      "label": "Serie A Italy",
-      "group": "soccer",
-      "commence_time": "2026-12-12T19:45:00Z",
-      "game_total": 2.75,
       "team_totals": {}
     },
     "e13b3fcbc90c658c72551d15ac24dbff": {
@@ -151,42 +124,6 @@
       "group": "soccer",
       "commence_time": "2026-12-13T18:30:00Z",
       "game_total": 3.25,
-      "team_totals": {}
-    },
-    "937d5d2a271843f9e36240ad5adde19d": {
-      "matchup": "Strasbourg @ Angers",
-      "sport": "soccer_france_ligue_one",
-      "label": "Ligue 1 France",
-      "group": "soccer",
-      "commence_time": "2026-12-12T19:45:00Z",
-      "game_total": 2.75,
-      "team_totals": {}
-    },
-    "a8e014bd2e0d084e5f8aacd32f7e046f": {
-      "matchup": "Troyes @ Brest",
-      "sport": "soccer_france_ligue_one",
-      "label": "Ligue 1 France",
-      "group": "soccer",
-      "commence_time": "2026-12-12T19:45:00Z",
-      "game_total": 2.5,
-      "team_totals": {}
-    },
-    "3a0779ac46ba3e73bb7dda80861e555d": {
-      "matchup": "Le Mans FC @ Le Havre",
-      "sport": "soccer_france_ligue_one",
-      "label": "Ligue 1 France",
-      "group": "soccer",
-      "commence_time": "2026-12-12T19:45:00Z",
-      "game_total": 2.75,
-      "team_totals": {}
-    },
-    "bec1ad503aced23244a12656112a1292": {
-      "matchup": "RC Lens @ Nice",
-      "sport": "soccer_france_ligue_one",
-      "label": "Ligue 1 France",
-      "group": "soccer",
-      "commence_time": "2026-12-12T19:45:00Z",
-      "game_total": 2.75,
       "team_totals": {}
     },
     "3403ebd7d24ba00a0205b0cca08611cf": {
