@@ -1,14 +1,5 @@
 {
   "pregame": {
-    "b0e098cb07f4916a905fbc0863b15492": {
-      "matchup": "CA Osasuna @ Real Madrid",
-      "sport": "soccer_spain_la_liga",
-      "label": "La Liga Spain",
-      "group": "soccer",
-      "commence_time": "2026-12-13T20:00:00Z",
-      "game_total": 3.75,
-      "team_totals": {}
-    },
     "1d1a2c119065ac2e071edcbb245bed65": {
       "matchup": "Celta Vigo @ Espanyol",
       "sport": "soccer_spain_la_liga",
@@ -16,15 +7,6 @@
       "group": "soccer",
       "commence_time": "2026-12-14T20:00:00Z",
       "game_total": 2.25,
-      "team_totals": {}
-    },
-    "39dfae8b536841370e74bd5579c9808b": {
-      "matchup": "AC Milan @ Napoli",
-      "sport": "soccer_italy_serie_a",
-      "label": "Serie A Italy",
-      "group": "soccer",
-      "commence_time": "2026-12-13T19:45:00Z",
-      "game_total": 2.5,
       "team_totals": {}
     },
     "782e788027c3b83404872cc28710d661": {
@@ -42,15 +24,6 @@
       "label": "Serie A Italy",
       "group": "soccer",
       "commence_time": "2026-12-14T19:45:00Z",
-      "game_total": 3.0,
-      "team_totals": {}
-    },
-    "db66ca98c55cc867b1bec7b9522dd070": {
-      "matchup": "Marseille @ Lyon",
-      "sport": "soccer_france_ligue_one",
-      "label": "Ligue 1 France",
-      "group": "soccer",
-      "commence_time": "2026-12-13T19:45:00Z",
       "game_total": 3.0,
       "team_totals": {}
     },
