@@ -1,14 +1,5 @@
 {
   "pregame": {
-    "b3903b03cf419718be3c7cdb35cc803d": {
-      "matchup": "Getafe @ Real Sociedad",
-      "sport": "soccer_spain_la_liga",
-      "label": "La Liga Spain",
-      "group": "soccer",
-      "commence_time": "2026-12-13T17:30:00Z",
-      "game_total": 2.75,
-      "team_totals": {}
-    },
     "b0e098cb07f4916a905fbc0863b15492": {
       "matchup": "CA Osasuna @ Real Madrid",
       "sport": "soccer_spain_la_liga",
@@ -25,15 +16,6 @@
       "group": "soccer",
       "commence_time": "2026-12-14T20:00:00Z",
       "game_total": 2.25,
-      "team_totals": {}
-    },
-    "f6f4ca507cfce97686f1805091e6e4d2": {
-      "matchup": "Fiorentina @ Parma",
-      "sport": "soccer_italy_serie_a",
-      "label": "Serie A Italy",
-      "group": "soccer",
-      "commence_time": "2026-12-13T17:00:00Z",
-      "game_total": 2.75,
       "team_totals": {}
     },
     "39dfae8b536841370e74bd5579c9808b": {
@@ -63,15 +45,6 @@
       "game_total": 3.0,
       "team_totals": {}
     },
-    "5f1e91629baa58dae637cf7083427401": {
-      "matchup": "Bayern Munich @ TSG Hoffenheim",
-      "sport": "soccer_germany_bundesliga",
-      "label": "Bundesliga Germany",
-      "group": "soccer",
-      "commence_time": "2026-12-13T16:30:00Z",
-      "game_total": 4.0,
-      "team_totals": {}
-    },
     "142ab5c4e101ef1b5f5213d6d686ef2e": {
       "matchup": "Bayer Leverkusen @ Werder Bremen",
       "sport": "soccer_germany_bundesliga",
@@ -79,15 +52,6 @@
       "group": "soccer",
       "commence_time": "2026-12-13T18:30:00Z",
       "game_total": 3.25,
-      "team_totals": {}
-    },
-    "1500f530acbfb0418a5b192d23c0fb31": {
-      "matchup": "AS Monaco @ Rennes",
-      "sport": "soccer_france_ligue_one",
-      "label": "Ligue 1 France",
-      "group": "soccer",
-      "commence_time": "2026-12-13T16:15:00Z",
-      "game_total": 3.0,
       "team_totals": {}
     },
     "db66ca98c55cc867b1bec7b9522dd070": {
