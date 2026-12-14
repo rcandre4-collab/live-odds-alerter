@@ -27,33 +27,6 @@
       "game_total": 3.0,
       "team_totals": {}
     },
-    "484c491dc1dee090d740ba077b7d9709": {
-      "matchup": "Los Angeles Chargers @ Las Vegas Raiders",
-      "sport": "americanfootball_nfl",
-      "label": "NFL",
-      "group": "big",
-      "commence_time": "2026-12-13T21:05:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "6174916c7e2df8d1b80a88cfbd259d44": {
-      "matchup": "Los Angeles Rams @ San Francisco 49ers",
-      "sport": "americanfootball_nfl",
-      "label": "NFL",
-      "group": "big",
-      "commence_time": "2026-12-13T21:25:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
-    "f5ab9d8455daf9e2a6c4c443fe0cd19f": {
-      "matchup": "New York Giants @ Seattle Seahawks",
-      "sport": "americanfootball_nfl",
-      "label": "NFL",
-      "group": "big",
-      "commence_time": "2026-12-13T21:25:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
     "c4877c048defcb80e0ab37c0688f37f6": {
       "matchup": "Buffalo Bills @ Green Bay Packers",
       "sport": "americanfootball_nfl",
