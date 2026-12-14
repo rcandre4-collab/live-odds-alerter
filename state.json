@@ -1,23 +1,5 @@
 {
   "pregame": {
-    "6bcb14fbbc5d27f1c5554eacb02fb46e": {
-      "matchup": "Valencia @ Atl\u00e9tico Madrid",
-      "sport": "soccer_spain_la_liga",
-      "label": "La Liga Spain",
-      "group": "soccer",
-      "commence_time": "2026-12-13T13:00:00Z",
-      "game_total": 2.75,
-      "team_totals": {}
-    },
-    "fa2083aa036ed501e5e8290041f38046": {
-      "matchup": "Athletic Bilbao @ Deportivo La Coru\u00f1a",
-      "sport": "soccer_spain_la_liga",
-      "label": "La Liga Spain",
-      "group": "soccer",
-      "commence_time": "2026-12-13T15:15:00Z",
-      "game_total": 2.5,
-      "team_totals": {}
-    },
     "b3903b03cf419718be3c7cdb35cc803d": {
       "matchup": "Getafe @ Real Sociedad",
       "sport": "soccer_spain_la_liga",
@@ -43,24 +25,6 @@
       "group": "soccer",
       "commence_time": "2026-12-14T20:00:00Z",
       "game_total": 2.25,
-      "team_totals": {}
-    },
-    "e13b3fcbc90c658c72551d15ac24dbff": {
-      "matchup": "AS Roma @ Lazio",
-      "sport": "soccer_italy_serie_a",
-      "label": "Serie A Italy",
-      "group": "soccer",
-      "commence_time": "2026-12-13T11:30:00Z",
-      "game_total": 3.0,
-      "team_totals": {}
-    },
-    "a58eaac8980a07528ed33f8cca1c581b": {
-      "matchup": "Torino @ Inter Milan",
-      "sport": "soccer_italy_serie_a",
-      "label": "Serie A Italy",
-      "group": "soccer",
-      "commence_time": "2026-12-13T14:00:00Z",
-      "game_total": 3.25,
       "team_totals": {}
     },
     "f6f4ca507cfce97686f1805091e6e4d2": {
@@ -99,15 +63,6 @@
       "game_total": 3.0,
       "team_totals": {}
     },
-    "dba24353ff38d17b5b91f4394c6fbec9": {
-      "matchup": "SC Freiburg @ FSV Mainz 05",
-      "sport": "soccer_germany_bundesliga",
-      "label": "Bundesliga Germany",
-      "group": "soccer",
-      "commence_time": "2026-12-13T14:30:00Z",
-      "game_total": 2.75,
-      "team_totals": {}
-    },
     "5f1e91629baa58dae637cf7083427401": {
       "matchup": "Bayern Munich @ TSG Hoffenheim",
       "sport": "soccer_germany_bundesliga",
@@ -124,15 +79,6 @@
       "group": "soccer",
       "commence_time": "2026-12-13T18:30:00Z",
       "game_total": 3.25,
-      "team_totals": {}
-    },
-    "3403ebd7d24ba00a0205b0cca08611cf": {
-      "matchup": "Lille @ Lorient",
-      "sport": "soccer_france_ligue_one",
-      "label": "Ligue 1 France",
-      "group": "soccer",
-      "commence_time": "2026-12-13T14:00:00Z",
-      "game_total": 2.25,
       "team_totals": {}
     },
     "1500f530acbfb0418a5b192d23c0fb31": {
