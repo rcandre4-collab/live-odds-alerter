@@ -27,15 +27,6 @@
       "game_total": 3.0,
       "team_totals": {}
     },
-    "c4877c048defcb80e0ab37c0688f37f6": {
-      "matchup": "Buffalo Bills @ Green Bay Packers",
-      "sport": "americanfootball_nfl",
-      "label": "NFL",
-      "group": "big",
-      "commence_time": "2026-12-14T01:20:00Z",
-      "game_total": null,
-      "team_totals": {}
-    },
     "690e2ee2ed5f0875f7cbaecdc51373f5": {
       "matchup": "Pittsburgh Steelers @ Jacksonville Jaguars",
       "sport": "americanfootball_nfl",
