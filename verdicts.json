@@ -1,1 +1,44 @@
-{"version": 1, "updated_at": "2026-12-14T23:44:53Z", "verdicts": {"fallback_20261214_1900_76ers_magic": {"matchup": "Philadelphia 76ers @ Orlando Magic", "league": "NBA", "commence_time": "2026-12-15T00:00:00Z", "generated_at": "2026-12-14T23:44:53Z", "source": "pregame-hour-analysis 2026-12-14 18:29 EST", "elements": {"game_total": {"direction": "over", "strong": true, "signals": {"models": "over", "ai": "over", "money": "over", "experts": "over"}}}}}}
+{
+ "version": 1,
+ "updated_at": "2026-12-15T01:42:00Z",
+ "verdicts": {
+  "fallback_20261214_1900_76ers_magic": {
+   "matchup": "Philadelphia 76ers @ Orlando Magic",
+   "league": "NBA",
+   "commence_time": "2026-12-15T00:00:00Z",
+   "generated_at": "2026-12-14T23:44:53Z",
+   "source": "pregame-hour-analysis 2026-12-14 18:29 EST",
+   "elements": {
+    "game_total": {
+     "direction": "over",
+     "strong": true,
+     "signals": {
+      "models": "over",
+      "ai": "over",
+      "money": "over",
+      "experts": "over"
+     }
+    }
+   }
+  },
+  "fallback_20261214_2100_timberwolves_jazz": {
+   "matchup": "Minnesota Timberwolves @ Utah Jazz",
+   "league": "NBA",
+   "commence_time": "2026-12-15T02:00:00Z",
+   "generated_at": "2026-12-15T01:42:00Z",
+   "source": "pregame-hour-analysis 2026-12-14 20:29 EST",
+   "elements": {
+    "game_total": {
+     "direction": "under",
+     "strong": true,
+     "signals": {
+      "models": "under",
+      "ai": "under",
+      "money": "over",
+      "experts": "under"
+     }
+    }
+   }
+  }
+ }
+}
