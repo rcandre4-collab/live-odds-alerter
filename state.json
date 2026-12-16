@@ -1,15 +1,5 @@
 {
-  "pregame": {
-    "690e2ee2ed5f0875f7cbaecdc51373f5": {
-      "matchup": "Pittsburgh Steelers @ Jacksonville Jaguars",
-      "sport": "americanfootball_nfl",
-      "label": "NFL",
-      "group": "big",
-      "commence_time": "2026-12-15T01:15:00Z",
-      "game_total": null,
-      "team_totals": {}
-    }
-  },
+  "pregame": {},
   "alerted": [
     "b1abd9ff77f5dc5c376c08041fae20ea_game_total_near",
     "b1abd9ff77f5dc5c376c08041fae20ea_game_total_hit",
